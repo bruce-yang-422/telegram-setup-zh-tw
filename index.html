@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telegram 安裝教學與繁體中文設定</title>
+  <style>
+    :root {
+      --bg: #dfeaf4;
+      --bg-soft: #edf5fb;
+      --card: rgba(255, 255, 255, 0.88);
+      --text: #182533;
+      --muted: #61758a;
+      --line: rgba(129, 156, 181, 0.26);
+      --brand: #2aabee;
+      --brand-dark: #2296d2;
+      --brand-deep: #1f7fb0;
+      --accent: #dff2ff;
+      --green: #e8f8df;
+      --green-border: #cfeec0;
+      --shadow: 0 18px 50px rgba(30, 71, 108, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(255, 255, 255, 0.75) 0, transparent 24%),
+        linear-gradient(180deg, #d7e5f1 0%, var(--bg) 100%);
+      line-height: 1.7;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+        radial-gradient(rgba(42, 171, 238, 0.06) 1px, transparent 1px);
+      background-position: 0 0, 18px 18px;
+      background-size: 36px 36px;
+      pointer-events: none;
+      opacity: 0.7;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(244, 250, 255, 0.9) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 30px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-topbar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 26px;
+      color: #fff;
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
+      box-shadow: 0 10px 24px rgba(42, 171, 238, 0.28);
+    }
+
+    .hero-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .hero-name {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .hero-status {
+      margin: 2px 0 0;
+      color: var(--brand-deep);
+      font-size: 14px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--brand-deep);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.18;
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .hero-bubble {
+      margin-top: 22px;
+      max-width: 760px;
+      padding: 18px 20px;
+      border-radius: 22px 22px 22px 8px;
+      background: linear-gradient(180deg, #ffffff 0%, #f5fbff 100%);
+      border: 1px solid rgba(178, 214, 236, 0.8);
+      box-shadow: 0 12px 32px rgba(52, 112, 161, 0.1);
+      color: var(--muted);
+    }
+
+    .version-note {
+      margin-top: 22px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 28px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .info-card,
+    .section {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .info-card {
+      padding: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .info-card::after {
+      content: "";
+      position: absolute;
+      top: -24px;
+      right: -24px;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(42, 171, 238, 0.14) 0%, transparent 68%);
+    }
+
+    .info-card h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    .info-card p,
+    .info-card li,
+    .section p,
+    .section li {
+      color: var(--muted);
+    }
+
+    .section {
+      margin-top: 24px;
+      padding: 28px;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 28px;
+    }
+
+    h3 {
+      margin: 22px 0 10px;
+      font-size: 20px;
+    }
+
+    ul,
+    ol {
+      margin: 12px 0 0 22px;
+      padding: 0;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    a {
+      color: var(--brand-deep);
+      word-break: break-all;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .link-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .link-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+      border: 1px solid var(--line);
+      position: relative;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .link-item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(42, 171, 238, 0.32);
+      box-shadow: 0 14px 28px rgba(42, 171, 238, 0.1);
+    }
+
+    .link-item strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .steps {
+      display: grid;
+      gap: 16px;
+    }
+
+    .step {
+      padding: 18px 20px;
+      border-radius: 22px 22px 22px 8px;
+      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+      border: 1px solid var(--line);
+    }
+
+    .step-title {
+      margin: 0 0 8px;
+      color: var(--brand-deep);
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .quick-share {
+      padding: 20px;
+      border-radius: 22px 22px 8px 22px;
+      background: linear-gradient(180deg, #dff5c9 0%, #d4efbb 100%);
+      color: #28412d;
+      border: 1px solid var(--green-border);
+      overflow-x: auto;
+      white-space: pre-wrap;
+      font-size: 15px;
+      box-shadow: 0 14px 28px rgba(113, 163, 87, 0.12);
+    }
+
+    .quick-share-wrap {
+      display: grid;
+      gap: 14px;
+    }
+
+    .quick-share-actions {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .copy-button {
+      border: 0;
+      border-radius: 999px;
+      padding: 11px 18px;
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(42, 171, 238, 0.22);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .copy-button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 28px rgba(42, 171, 238, 0.28);
+      filter: brightness(1.02);
+    }
+
+    .copy-status {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding: 20px 14px 48px;
+      }
+
+      .hero,
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-topbar">
+        <div class="hero-avatar" aria-hidden="true">✈</div>
+        <div class="hero-meta">
+          <p class="hero-name">Telegram 教學助手</p>
+          <p class="hero-status">online</p>
+        </div>
+      </div>
+      <span class="eyebrow">Telegram 教學</span>
+      <h1>Telegram 安裝教學：Windows、Android、iPhone 與 Web 版下載，附繁體中文設定方式</h1>
+      <p class="lead">
+        如果你剛準備開始使用 Telegram，最常遇到的問題通常是要去哪裡下載，以及安裝後要怎麼切換成繁體中文。這個頁面整理了各平台下載入口、登入方式與繁體中文語言包設定步驟，照著操作即可完成。
+      </p>
+      <div class="hero-bubble">
+        不論是自己第一次安裝，或是要快速把下載連結與繁體中文設定方式分享給別人，這一頁都可以直接使用。
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="info-card">
+        <h2>適合誰看</h2>
+        <ul>
+          <li>第一次使用 Telegram 的新手</li>
+          <li>想幫家人朋友快速完成設定的人</li>
+          <li>需要整理下載與語言設定資訊的人</li>
+        </ul>
+      </article>
+      <article class="info-card">
+        <h2>這頁會告訴你</h2>
+        <ul>
+          <li>Windows、Android、iPhone、Web 版下載連結</li>
+          <li>如何登入 Telegram 帳號</li>
+          <li>如何切換成繁體中文介面</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>Telegram 下載連結</h2>
+      <p>Telegram 支援多個平台，可以依照手上的裝置選擇對應版本下載或直接使用網頁版。</p>
+      <div class="link-list">
+        <div class="link-item">
+          <strong>Windows Desktop</strong>
+          <a href="https://desktop.telegram.org/" target="_blank" rel="noreferrer">https://desktop.telegram.org/</a>
+        </div>
+        <div class="link-item">
+          <strong>Android（Google Play）</strong>
+          <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noreferrer">https://play.google.com/store/apps/details?id=org.telegram.messenger</a>
+        </div>
+        <div class="link-item">
+          <strong>iPhone / iOS（App Store）</strong>
+          <a href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" rel="noreferrer">https://apps.apple.com/app/telegram-messenger/id686449807</a>
+        </div>
+        <div class="link-item">
+          <strong>Web（免安裝）</strong>
+          <a href="https://web.telegram.org/" target="_blank" rel="noreferrer">https://web.telegram.org/</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>繁體中文語言包</h2>
+      <p>Telegram 的繁體中文通常透過語言包套用，常見有穩定版與更新較快的 Beta 版兩種選擇。</p>
+      <div class="link-list">
+        <div class="link-item">
+          <strong>台灣繁體（穩定）</strong>
+          <a href="https://t.me/setlanguage/taiwan" target="_blank" rel="noreferrer">https://t.me/setlanguage/taiwan</a>
+        </div>
+        <div class="link-item">
+          <strong>繁體中文 Beta（更新較快）</strong>
+          <a href="https://t.me/setlanguage/zh-hant-beta" target="_blank" rel="noreferrer">https://t.me/setlanguage/zh-hant-beta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>安裝與設定步驟</h2>
+      <div class="steps">
+        <article class="step">
+          <p class="step-title">Step 1：安裝 Telegram</p>
+          <ul>
+            <li>Windows：下載並執行桌面版安裝程式</li>
+            <li>Android / iPhone：透過應用程式商店安裝</li>
+            <li>Web：直接開啟網址即可使用</li>
+          </ul>
+        </article>
+        <article class="step">
+          <p class="step-title">Step 2：登入帳號</p>
+          <ul>
+            <li>輸入手機號碼，例如台灣常見為 <code>+886</code> 開頭</li>
+            <li>收取驗證碼後完成登入</li>
+            <li>Desktop / Web 版也可使用手機掃描 QR Code 登入</li>
+          </ul>
+        </article>
+        <article class="step">
+          <p class="step-title">Step 3：切換繁體中文</p>
+          <ol>
+            <li>點擊繁體中文語言包連結</li>
+            <li>開啟 Telegram</li>
+            <li>點擊 <code>Apply</code> 或 <code>Change</code></li>
+            <li>介面即會切換為繁體中文</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>補充說明</h2>
+      <h3>語言包特性</h3>
+      <ul>
+        <li>由 Telegram 官方翻譯平台提供，並非所有版本都預設內建</li>
+        <li>同一帳號套用後，通常其他裝置也會同步顯示繁體中文</li>
+        <li>程式更新後，可能有少量新介面暫時尚未完全翻譯</li>
+      </ul>
+
+      <h3>各平台差異</h3>
+      <ul>
+        <li>Desktop / App 版功能通常較完整</li>
+        <li>Web 版較輕量，適合臨時登入使用</li>
+        <li>部分進階功能在 Web 版可能較精簡</li>
+      </ul>
+
+      <h3>建議選擇</h3>
+      <ul>
+        <li>重視穩定性：選擇 <code>taiwan</code></li>
+        <li>想優先使用較新的翻譯內容：選擇 <code>zh-hant-beta</code></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>快速分享版</h2>
+      <div class="quick-share-wrap">
+        <div class="quick-share-actions">
+          <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+          <button class="copy-button" id="copyShareButton" type="button">複製到剪貼簿</button>
+        </div>
+        <div class="quick-share" id="quickShareText">Telegram 下載：
+Windows：https://desktop.telegram.org/
+Android：https://play.google.com/store/apps/details?id=org.telegram.messenger
+iPhone / iOS：https://apps.apple.com/app/telegram-messenger/id686449807
+Web：https://web.telegram.org/
+
+繁體中文：
+https://t.me/setlanguage/taiwan
+https://t.me/setlanguage/zh-hant-beta</div>
+      </div>
+    </section>
+    <div class="version-note">版本時間：2026-04-15</div>
+  </main>
+  <script>
+    const copyButton = document.getElementById("copyShareButton");
+    const copyStatus = document.getElementById("copyStatus");
+    const quickShareText = document.getElementById("quickShareText");
+
+    copyButton.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(quickShareText.textContent.trim());
+        copyStatus.textContent = "已複製到剪貼簿";
+        copyButton.textContent = "已複製";
+        setTimeout(() => {
+          copyStatus.textContent = "";
+          copyButton.textContent = "複製到剪貼簿";
+        }, 2000);
+      } catch (error) {
+        copyStatus.textContent = "複製失敗，請手動選取文字";
+      }
+    });
+  </script>
+</body>
+</html>
