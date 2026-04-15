@@ -76,13 +76,16 @@
     .hero-avatar {
       width: 52px;
       height: 52px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 26px;
-      color: #fff;
-      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
-      box-shadow: 0 10px 24px rgba(42, 171, 238, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-avatar img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
     }
 
     .hero-meta {
@@ -320,6 +323,22 @@
       font-size: 14px;
     }
 
+    .source-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .source-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+      border: 1px solid var(--line);
+    }
+
+    .source-item p {
+      margin: 6px 0 0;
+    }
+
     footer {
       margin-top: 28px;
       text-align: center;
@@ -343,7 +362,13 @@
   <main class="wrap">
     <section class="hero">
       <div class="hero-topbar">
-        <div class="hero-avatar" aria-hidden="true">✈</div>
+        <div class="hero-avatar">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
+            alt="Telegram logo"
+            loading="eager"
+          >
+        </div>
         <div class="hero-meta">
           <p class="hero-name">Telegram 教學助手</p>
           <p class="hero-status">online</p>
@@ -468,6 +493,24 @@
         <li>重視穩定性：選擇 <code>taiwan</code></li>
         <li>想優先使用較新的翻譯內容：選擇 <code>zh-hant-beta</code></li>
       </ul>
+    </section>
+
+    <section class="section">
+      <h2>官方與來源</h2>
+      <div class="source-list">
+        <div class="source-item">
+          <strong>原始碼庫</strong>
+          <p>
+            <a href="https://github.com/telegramdesktop/tdesktop" target="_blank" rel="noreferrer">github.com/telegramdesktop/tdesktop</a>
+          </p>
+        </div>
+        <div class="source-item">
+          <strong>官網</strong>
+          <p>
+            <a href="https://telegram.org/" target="_blank" rel="noreferrer">https://telegram.org/</a>
+          </p>
+        </div>
+      </div>
     </section>
 
     <section class="section">
