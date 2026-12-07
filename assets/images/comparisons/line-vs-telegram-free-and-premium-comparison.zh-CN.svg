@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-CN" width="1600" height="1581" viewBox="0 0 1600 1581" role="img" aria-labelledby="title description">
+  <title id="title">LINE 与 Telegram：免费版和付费版对比</title>
+  <desc id="description">中国台湾地区定价 · 核对日期：2026 年 12 月 1 日</desc>
+  <style>
+    text { font-family: system-ui, "Noto Sans Thai", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif; fill: #14344D; }
+    .title { font-size: 42px; font-weight: 750; }
+    .meta { font-size: 22px; fill: #47647B; }
+    .label { font-size: 22px; font-weight: 700; }
+    .body { font-size: 22px; }
+    .section { font-size: 28px; font-weight: 750; }
+  </style>
+  <rect width="1600" height="1581" fill="#E8F1F9"/>
+  <text x="50" y="64" class="title"><tspan x="50" dy="0">LINE 与 Telegram：免费版和付费版对比</tspan></text>
+  <text x="50" y="103" class="meta"><tspan x="50" dy="0">中国台湾地区定价 · 核对日期：2026 年 12 月 1 日</tspan></text>
+  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
+  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
+  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
+  <text x="70" y="157" class="label"><tspan x="70" dy="0">对比项目</tspan></text>
+  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE 免费版</tspan></text>
+  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram 免费版</tspan></text>
+  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <rect x="50" y="175" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="206" class="label"><tspan x="70" dy="0">每月订阅费</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="640" y="206" class="body"><tspan x="640" dy="0">NT$165/月，首月免费</tspan></text>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
+  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">约 NT$150～160/月（4.</tspan><tspan x="1260" dy="31">99 美元，通过官方机器人</tspan><tspan x="1260" dy="31">订阅更便宜）</tspan></text>
+  <rect x="50" y="290" width="1500" height="84" fill="#F1F7FC"/>
+  <text x="70" y="321" class="label"><tspan x="70" dy="0">云存储与文件</tspan></text>
+  <text x="330" y="321" class="body"><tspan x="330" dy="0">仅基础文字备份，照片和文</tspan><tspan x="330" dy="31">件会过期</tspan></text>
+  <text x="640" y="321" class="body"><tspan x="640" dy="0">100 GB，支持实时同步备</tspan><tspan x="640" dy="31">份</tspan></text>
+  <text x="950" y="321" class="body"><tspan x="950" dy="0">不限云存储容量，文件和媒</tspan><tspan x="950" dy="31">体不会过期，单文件 2 GB</tspan></text>
+  <text x="1260" y="321" class="body"><tspan x="1260" dy="0">不限云存储容量，单文件上</tspan><tspan x="1260" dy="31">传上限 4 GB</tspan></text>
+  <rect x="50" y="374" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="405" class="label"><tspan x="70" dy="0">跨系统换机</tspan></text>
+  <text x="330" y="405" class="body"><tspan x="330" dy="0">iOS 与 Android 互换时仅</tspan><tspan x="330" dy="31">保留 14 天聊天记录</tspan></text>
+  <text x="640" y="405" class="body"><tspan x="640" dy="0">通过付费云备份完整恢复跨</tspan><tspan x="640" dy="31">系统聊天记录</tspan></text>
+  <text x="950" y="405" class="body"><tspan x="950" dy="0">全平台实时云同步，在新手</tspan><tspan x="950" dy="31">机登录即可</tspan></text>
+  <text x="1260" y="405" class="body"><tspan x="1260" dy="0">实时云同步，支持多设备同</tspan><tspan x="1260" dy="31">时在线</tspan></text>
+  <rect x="50" y="458" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="489" class="label"><tspan x="70" dy="0">照片与视频画质</tspan></text>
+  <text x="330" y="489" class="body"><tspan x="330" dy="0">压缩画质，相册和视频数量</tspan><tspan x="330" dy="31">有限</tspan></text>
+  <text x="640" y="489" class="body"><tspan x="640" dy="0">支持原画质，每个相册最多</tspan><tspan x="640" dy="31">100 段视频，最多 1,000</tspan><tspan x="640" dy="31">个相册</tspan></text>
+  <text x="950" y="489" class="body"><tspan x="950" dy="0">免费以文件形式发送原画质</tspan><tspan x="950" dy="31">媒体，无总数上限</tspan></text>
+  <text x="1260" y="489" class="body"><tspan x="1260" dy="0">支持原画质，解除账号端下</tspan><tspan x="1260" dy="31">载限速</tspan></text>
+  <rect x="50" y="573" width="1500" height="58" fill="#FFFFFF"/>
+  <text x="70" y="604" class="label"><tspan x="70" dy="0">编辑已发送消息</tspan></text>
+  <text x="330" y="604" class="body"><tspan x="330" dy="0">不支持</tspan></text>
+  <text x="640" y="604" class="body"><tspan x="640" dy="0">Premium 专享</tspan></text>
+  <text x="950" y="604" class="body"><tspan x="950" dy="0">免费提供</tspan></text>
+  <text x="1260" y="604" class="body"><tspan x="1260" dy="0">支持</tspan></text>
+  <rect x="50" y="631" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="662" class="label"><tspan x="70" dy="0">撤回或删除消息</tspan></text>
+  <text x="330" y="662" class="body"><tspan x="330" dy="0">普通聊天限 1 小时，社群</tspan><tspan x="330" dy="31">限 24 小时，会显示撤回提</tspan><tspan x="330" dy="31">示</tspan></text>
+  <text x="640" y="662" class="body"><tspan x="640" dy="0">普通聊天限 7 天，未读消</tspan><tspan x="640" dy="31">息可无痕撤回，社群限 24</tspan><tspan x="640" dy="31">小时</tspan></text>
+  <text x="950" y="662" class="body"><tspan x="950" dy="0">私聊可不限时为双方删除消</tspan><tspan x="950" dy="31">息，不显示删除提示</tspan></text>
+  <text x="1260" y="662" class="body"><tspan x="1260" dy="0">私聊可不限时为双方删除消</tspan><tspan x="1260" dy="31">息，不显示删除提示</tspan></text>
+  <rect x="50" y="746" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="777" class="label"><tspan x="70" dy="0">静音消息</tspan></text>
+  <text x="330" y="777" class="body"><tspan x="330" dy="0">不支持</tspan></text>
+  <text x="640" y="777" class="body"><tspan x="640" dy="0">Premium 专享</tspan></text>
+  <text x="950" y="777" class="body"><tspan x="950" dy="0">免费提供，长按发送按钮即</tspan><tspan x="950" dy="31">可</tspan></text>
+  <text x="1260" y="777" class="body"><tspan x="1260" dy="0">支持</tspan></text>
+  <rect x="50" y="830" width="1500" height="84" fill="#F1F7FC"/>
+  <text x="70" y="861" class="label"><tspan x="70" dy="0">定时发送</tspan></text>
+  <text x="330" y="861" class="body"><tspan x="330" dy="0">LINE Labs 免费试用，预</tspan><tspan x="330" dy="31">计到 2027 年 1 月下旬</tspan></text>
+  <text x="640" y="861" class="body"><tspan x="640" dy="0">试用结束后由 Premium 会</tspan><tspan x="640" dy="31">员专享</tspan></text>
+  <text x="950" y="861" class="body"><tspan x="950" dy="0">免费提供，可按指定时间或</tspan><tspan x="950" dy="31">在对方上线时发送</tspan></text>
+  <text x="1260" y="861" class="body"><tspan x="1260" dy="0">支持</tspan></text>
+  <rect x="50" y="914" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="945" class="label"><tspan x="70" dy="0">多账号和资料切换</tspan></text>
+  <text x="330" y="945" class="body"><tspan x="330" dy="0">仅一套个人资料，手机端不</tspan><tspan x="330" dy="31">原生支持双账号</tspan></text>
+  <text x="640" y="945" class="body"><tspan x="640" dy="0">同一账号最多可切换 3 套</tspan><tspan x="640" dy="31">个人资料，分别设置头像和</tspan><tspan x="640" dy="31">名称</tspan></text>
+  <text x="950" y="945" class="body"><tspan x="950" dy="0">手机端可同时登录并切换最</tspan><tspan x="950" dy="31">多 3 个独立账号</tspan></text>
+  <text x="1260" y="945" class="body"><tspan x="1260" dy="0">支持更多账号和文件夹，最</tspan><tspan x="1260" dy="31">多 10 个公开用户名</tspan></text>
+  <rect x="50" y="1029" width="1500" height="84" fill="#F1F7FC"/>
+  <text x="70" y="1060" class="label"><tspan x="70" dy="0">语音转文字与翻译</tspan></text>
+  <text x="330" y="1060" class="body"><tspan x="330" dy="0">未发现内置转写，支持翻译</tspan><tspan x="330" dy="31">机器人和图片翻译</tspan></text>
+  <text x="640" y="1060" class="body"><tspan x="640" dy="0">未发现内置转写或整个会话</tspan><tspan x="640" dy="31">翻译功能</tspan></text>
+  <text x="950" y="1060" class="body"><tspan x="950" dy="0">可手动翻译单条消息，语音</tspan><tspan x="950" dy="31">和视频转写有每周额度</tspan></text>
+  <text x="1260" y="1060" class="body"><tspan x="1260" dy="0">语音和圆形视频可一键转写</tspan><tspan x="1260" dy="31">，实时翻译整个会话或频道</tspan></text>
+  <rect x="50" y="1113" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="1144" class="label"><tspan x="70" dy="0">界面自定义与特效</tspan></text>
+  <text x="330" y="1144" class="body"><tspan x="330" dy="0">可更换基础应用图标、字体</tspan><tspan x="330" dy="31">和聊天背景</tspan></text>
+  <text x="640" y="1144" class="body"><tspan x="640" dy="0">联名和设计款应用图标，会</tspan><tspan x="640" dy="31">员专属字体</tspan></text>
+  <text x="950" y="1144" class="body"><tspan x="950" dy="0">免费自定义主题配色和背景</tspan><tspan x="950" dy="31">，提供免费动态贴纸</tspan></text>
+  <text x="1260" y="1144" class="body"><tspan x="1260" dy="0">专属图标、动态头像、徽章</tspan><tspan x="1260" dy="31">、动态贴纸和自定义表情</tspan></text>
+  <rect x="50" y="1197" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="70" y="1228" class="label"><tspan x="70" dy="0">广告与附加权益</tspan></text>
+  <text x="330" y="1228" class="body"><tspan x="330" dy="0">首页和聊天列表有广告，无</tspan><tspan x="330" dy="31">固定每月积分返还</tspan></text>
+  <text x="640" y="1228" class="body"><tspan x="640" dy="0">NT$250 的 LINE 礼物券</tspan><tspan x="640" dy="31">，购物与旅行优惠，LINE</tspan><tspan x="640" dy="31">MUSIC 可选 3 首歌，聊天</tspan><tspan x="640" dy="31">列表可能仍显示部分内容</tspan></text>
+  <text x="950" y="1228" class="body"><tspan x="950" dy="0">私聊和普通群无广告，大型</tspan><tspan x="950" dy="31">公开频道有赞助消息</tspan></text>
+  <text x="1260" y="1228" class="body"><tspan x="1260" dy="0">可隐藏官方赞助消息，支持</tspan><tspan x="1260" dy="31">为频道和群组助力</tspan></text>
+  <path d="M310 123V1343 M620 123V1343 M930 123V1343 M1240 123V1343" fill="none" stroke="#C5D7E5"/>
+  <text x="50" y="1395" class="section"><tspan x="50" dy="0">核心差异</tspan></text>
+  <rect x="50" y="1413" width="735" height="120" rx="14" fill="#DFF3E7"/>
+  <rect x="815" y="1413" width="735" height="120" rx="14" fill="#D9EDFF"/>
+  <text x="72" y="1448" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
+  <text x="837" y="1448" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
+  <text x="72" y="1479" class="body"><tspan x="72" dy="0">原画质和跨系统完整换机属于付费权益。NT$250 为多张有最低消</tspan><tspan x="72" dy="30">费门槛的优惠券。</tspan></text>
+  <text x="837" y="1479" class="body"><tspan x="837" dy="0">单文件上限 4 GB，解除免费版转写额度限制，支持实时翻译整个会</tspan><tspan x="837" dy="30">话和隐藏赞助消息。</tspan></text>
+</svg>

@@ -1,0 +1,51 @@
+# Telegram 繁中指南
+
+> 以繁體中文（台灣）撰寫的非官方 Telegram 教學：各平台下載、+886 手機號碼登入、繁體中文語言包設定，以及 LINE 與 Telegram 免費版、付費版功能比較。最後更新 2026-12-07；比較表價格查證於 2026-12-01。
+
+網址：https://bruce-yang-422.github.io/telegram-setup-zh-tw/
+作者：Bruce Yang（https://github.com/bruce-yang-422）
+
+## 重點事實
+
+- Telegram 官方語言清單沒有中文；繁體中文介面需透過社群翻譯語言包套用，免費且不需安裝其他程式。
+- 設定方式：在已登入 Telegram 的裝置上開啟 https://t.me/setlanguage/taiwan ，於彈出視窗按 Change（或 Apply）。
+- 語言包選擇：「台灣繁體」（t.me/setlanguage/taiwan）較穩定，建議一般使用者；「繁體中文 Beta」（t.me/setlanguage/zh-hant-beta）新功能翻譯較快，但可能未翻完。
+- 下載：Windows https://desktop.telegram.org/ ；Android https://play.google.com/store/apps/details?id=org.telegram.messenger ；iPhone https://apps.apple.com/app/telegram-messenger/id686449807 ；網頁版 https://web.telegram.org/
+- 台灣號碼登入：國碼 +886，去掉手機號碼開頭的 0（0912-345-678 → +886 912 345 678），再輸入驗證碼；電腦版與網頁版可用已登入手機掃 QR Code。
+- 換手機：一般聊天、群組、頻道存在雲端，同號碼登入即同步（含 iPhone 與 Android 互換）；私密聊天（Secret Chat）不會轉移。
+
+## 價格與功能比較（2026-12-01 查證，台灣）
+
+| 項目 | LINE 免費版 | LINE Premium | Telegram 免費版 | Telegram Premium |
+|---|---|---|---|---|
+| 月費 | NT$0 | NT$165（首月免費試用） | NT$0 | 約 NT$150～160（US$4.99） |
+| 雲端與檔案 | 基礎文字備份，照片與檔案會過期 | 100GB 雲端空間 | 無限雲端空間，檔案不過期，單檔 2GB | 無限雲端空間，單檔 4GB |
+| 跨系統換機 | iOS ↔ Android 僅保留 14 天紀錄 | 可透過付費雲端備份完整匯入 | 全平台雲端同步 | 全平台雲端同步 |
+| 編輯已傳訊息 | 不支援 | 付費解鎖 | 免費 | 支援 |
+| 收回／刪除訊息 | 一般聊天室 1 小時內，會顯示收回 | 一般聊天室 7 天內 | 私聊不限時、雙方無痕刪除 | 同免費版 |
+| 排程發送 | LINE Labs 試用（預計至 2027 年 1 月下旬） | 試用結束後轉為付費 | 免費 | 支援 |
+| 多帳號 | 單一個人檔案 | 最多 3 組個人檔案 | 手機版可同時登入 3 個帳號 | 更多帳號，最多 10 個公開用戶名 |
+| 翻譯／語音轉文字 | 翻譯 Bot、圖片翻譯 | 未見額外權益 | 單則翻譯，語音轉文字有每週額度 | 語音轉文字、整個聊天室即時翻譯 |
+| 廣告 | 主頁與聊天列表有廣告 | 仍可能顯示部分資訊 | 私訊與一般群組無廣告 | 全平台無廣告 |
+
+## 怎麼選
+
+- 需要跨手機與電腦傳大檔、檔案不過期，或用頻道發布公告：Telegram 免費版即可。
+- 親友、同事或店家主要用 LINE：保留 LINE，另外用 Telegram 經營社群或管理專案。
+
+## 頁面段落
+
+- [重點摘要](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#summary)
+- [LINE 與 Telegram 功能比較表](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#compare)
+- [安裝與繁體中文設定步驟](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#setup)
+- [常見問題](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#faq)
+- [資料來源](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#sources)
+
+## 資料來源
+
+- Telegram 官方網站：https://telegram.org/
+- Telegram 官方常見問題：https://telegram.org/faq
+- Telegram Desktop：https://desktop.telegram.org/
+- LINE 官方網站：https://line.me/
+
+本專案為非官方教學，與 Telegram、LINE 無隸屬或合作關係。

@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant-TW" viewBox="0 0 1280 1280" width="2000" height="2000">
+  <defs>
+    <style>
+      .font-sans { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif; }
+      .title { font-size: 32px; font-weight: 800; fill: #0F172A; }
+      .subtitle { font-size: 16px; font-weight: 500; fill: #475569; }
+      .th-dim { font-size: 17px; font-weight: 700; fill: #FFFFFF; }
+      .th-main { font-size: 19px; font-weight: 800; fill: #FFFFFF; }
+      .th-sub { font-size: 13px; font-weight: 500; fill: #F1F5F9; opacity: 0.9; }
+      .td-dim { font-size: 15px; font-weight: 700; fill: #1E293B; }
+      .td-text { font-size: 14px; font-weight: 400; fill: #334155; }
+      .td-bold { font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .td-green { font-size: 14px; font-weight: 700; fill: #047857; }
+      .td-blue { font-size: 14px; font-weight: 700; fill: #0369A1; }
+      .td-red { font-size: 14px; font-weight: 600; fill: #B91C1C; }
+      .footer-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .footer-text { font-size: 13.5px; font-weight: 400; fill: #475569; }
+    </style>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <g id="status-check">
+      <circle cx="8" cy="8" r="7" fill="#DCFCE7"/>
+      <path d="m4.6 8 2.2 2.2 4.6-4.6" fill="none" stroke="#047857" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="status-cross">
+      <circle cx="8" cy="8" r="7" fill="#FEE2E2"/>
+      <path d="m5.5 5.5 5 5m0-5-5 5" fill="none" stroke="#B91C1C" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="status-pending">
+      <circle cx="8" cy="8" r="7" fill="#FEF3C7"/>
+      <path d="M5 3.9h6m-6 8.2h6M5.7 4v1c0 1.3 1.2 2.1 2.3 3-1.1.9-2.3 1.7-2.3 3v1m4.6-8v1c0 1.3-1.2 2.1-2.3 3 1.1.9 2.3 1.7 2.3 3v1" fill="none" stroke="#92400E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6.6 5.7h2.8L8 7zm0 5.6L8 9.9l1.4 1.4z" fill="#B45309"/>
+      <circle cx="8" cy="9" r=".38" fill="#B45309"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="1280" fill="#F8FAFC"/>
+
+  <!-- Header Section -->
+  <rect x="1068" y="30" width="172" height="32" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1154" y="46" text-anchor="middle" dominant-baseline="central" class="font-sans td-blue">查證日期 2026/12/1</text>
+  <text x="40" y="56" class="font-sans title">LINE vs. Telegram 免費版與付費版功能全解析</text>
+  <text x="40" y="86" class="font-sans subtitle">四大方案完整比較矩陣：基本通訊權益、雲端儲存、跨系統轉移與進階特權一覽</text>
+
+  <!-- Main Table Container -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="110" width="1200" height="968" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Table Header Backgrounds -->
+    <path d="M 40 122 A 12 12 0 0 1 52 110 L 230 110 L 230 184 L 40 184 Z" fill="#1E293B"/>
+    <rect x="230" y="110" width="240" height="74" fill="#64748B"/>
+    <rect x="470" y="110" width="260" height="74" fill="#06C755"/>
+    <rect x="730" y="110" width="255" height="74" fill="#24A1DE"/>
+    <path d="M 985 110 L 1228 110 A 12 12 0 0 1 1240 122 L 1240 184 L 985 184 Z" fill="#0284C7"/>
+
+    <!-- Table Header Texts -->
+    <text x="135" y="153" text-anchor="middle" class="font-sans th-dim">比較維度</text>
+
+    <text x="350" y="143" text-anchor="middle" class="font-sans th-main">LINE 免費版</text>
+    <text x="350" y="166" text-anchor="middle" class="font-sans th-sub">基礎通訊方案</text>
+
+    <text x="600" y="143" text-anchor="middle" class="font-sans th-main">LINE Premium</text>
+    <text x="600" y="166" text-anchor="middle" class="font-sans th-sub">NT$165 / 月（首月免費）</text>
+
+    <text x="857" y="143" text-anchor="middle" class="font-sans th-main">Telegram 免費版</text>
+    <text x="857" y="166" text-anchor="middle" class="font-sans th-sub">NT$0 永久免費基本功</text>
+
+    <text x="1112" y="143" text-anchor="middle" class="font-sans th-main">Telegram Premium</text>
+    <text x="1112" y="166" text-anchor="middle" class="font-sans th-sub">約 NT$150～160 / 月</text>
+
+    <!-- Row 1: 每月訂閱費用 (y=184, h=64) -->
+    <rect x="40" y="184" width="1200" height="64" fill="#FFFFFF"/>
+    <text x="60" y="221" class="font-sans td-dim">每月訂閱費用</text>
+    <text x="248" y="221" class="font-sans td-bold">NT$0</text>
+    <text x="488" y="213" class="font-sans td-green">NT$165 / 月</text>
+    <text x="488" y="233" class="font-sans td-text">（首月免費試用）</text>
+    <text x="748" y="221" class="font-sans td-blue">NT$0</text>
+    <text x="1003" y="213" class="font-sans td-blue">約 NT$150～160 / 月</text>
+    <text x="1003" y="233" class="font-sans td-text">（$4.99 USD，官方 Bot 更優惠）</text>
+    <line x1="40" y1="248" x2="1240" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 2: 雲端空間與檔案保存 (y=248, h=76) -->
+    <rect x="40" y="248" width="1200" height="76" fill="#F8FAFC"/>
+    <text x="60" y="291" class="font-sans td-dim">雲端空間與檔案</text>
+    <text x="248" y="279" class="font-sans td-red">僅基礎文字備份</text>
+    <text x="248" y="301" class="font-sans td-text">照片與檔案會過期失效</text>
+    <text x="488" y="279" class="font-sans td-bold">100GB 雲端空間</text>
+    <text x="488" y="301" class="font-sans td-text">支援即時同步備份</text>
+    <text x="748" y="279" class="font-sans td-blue">無限雲端儲存空間</text>
+    <text x="748" y="301" class="font-sans td-text">檔案與媒體永久不過期（單檔 2GB）</text>
+    <text x="1003" y="279" class="font-sans td-blue">無限雲端儲存空間</text>
+    <text x="1003" y="301" class="font-sans td-text">單檔上傳上限翻倍至 4GB</text>
+    <line x1="40" y1="324" x2="1240" y2="324" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 3: 跨系統換機轉移 (y=324, h=76) -->
+    <rect x="40" y="324" width="1200" height="76" fill="#FFFFFF"/>
+    <text x="60" y="367" class="font-sans td-dim">跨系統換機轉移</text>
+    <use href="#status-cross" x="248" y="342" aria-hidden="true"/>
+    <text x="269" y="355" class="font-sans td-red">不支援完整轉移</text>
+    <text x="248" y="377" class="font-sans td-text">iOS ↔ Android 僅保留 14 天紀錄</text>
+    <use href="#status-check" x="488" y="342" aria-hidden="true"/>
+    <text x="509" y="355" class="font-sans td-green">支援跨系統完整匯入</text>
+    <text x="488" y="377" class="font-sans td-text">需透過付費雲端備份還原</text>
+    <use href="#status-check" x="748" y="342" aria-hidden="true"/>
+    <text x="769" y="355" class="font-sans td-blue">全平台即時雲端同步</text>
+    <text x="748" y="377" class="font-sans td-text">換手機登入帳號即無痛轉移</text>
+    <use href="#status-check" x="1003" y="342" aria-hidden="true"/>
+    <text x="1024" y="355" class="font-sans td-blue">全平台即時雲端同步</text>
+    <text x="1003" y="377" class="font-sans td-text">支援多裝置同時在線</text>
+    <line x1="40" y1="400" x2="1240" y2="400" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 4: 照片與影片畫質 (y=400, h=76) -->
+    <rect x="40" y="400" width="1200" height="76" fill="#F8FAFC"/>
+    <text x="60" y="443" class="font-sans td-dim">照片與影片畫質</text>
+    <text x="248" y="431" class="font-sans td-red">強制壓縮畫質</text>
+    <text x="248" y="453" class="font-sans td-text">相簿與影片數量受限</text>
+    <use href="#status-check" x="488" y="418" aria-hidden="true"/>
+    <text x="509" y="431" class="font-sans td-green">支援原始高畫質上傳</text>
+    <text x="488" y="453" class="font-sans td-text">單相簿限 100 支片 / 總限 1,000 個</text>
+    <use href="#status-check" x="748" y="418" aria-hidden="true"/>
+    <text x="769" y="431" class="font-sans td-blue">免費支援原畫質傳送</text>
+    <text x="748" y="453" class="font-sans td-text">無壓縮限制、無總數量上限</text>
+    <use href="#status-check" x="1003" y="418" aria-hidden="true"/>
+    <text x="1024" y="431" class="font-sans td-blue">支援原畫質傳送</text>
+    <text x="1003" y="453" class="font-sans td-text">解除帳號端下載速度限制</text>
+    <line x1="40" y1="476" x2="1240" y2="476" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 5: 編輯已傳送訊息 (y=476, h=64) -->
+    <rect x="40" y="476" width="1200" height="64" fill="#FFFFFF"/>
+    <text x="60" y="513" class="font-sans td-dim">編輯已傳送訊息</text>
+    <use href="#status-cross" x="248" y="500" aria-hidden="true"/>
+    <text x="269" y="513" class="font-sans td-red">不支援</text>
+    <use href="#status-check" x="488" y="500" aria-hidden="true"/>
+    <text x="509" y="513" class="font-sans td-green">付費解鎖</text>
+    <use href="#status-check" x="748" y="500" aria-hidden="true"/>
+    <text x="769" y="513" class="font-sans td-blue">免費內建（隨時可改錯字）</text>
+    <use href="#status-check" x="1003" y="500" aria-hidden="true"/>
+    <text x="1024" y="513" class="font-sans td-blue">支援</text>
+    <line x1="40" y1="540" x2="1240" y2="540" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 6: 收回 / 刪除訊息 (y=540, h=76) -->
+    <rect x="40" y="540" width="1200" height="76" fill="#F8FAFC"/>
+    <text x="60" y="583" class="font-sans td-dim">收回 / 刪除訊息</text>
+    <text x="248" y="571" class="font-sans td-text">一般聊天室 <tspan class="td-bold">1 小時內</tspan></text>
+    <text x="248" y="593" class="font-sans td-red">社群 24 小時，會顯示收回</text>
+    <use href="#status-check" x="488" y="558" aria-hidden="true"/>
+    <text x="509" y="571" class="font-sans td-green">一般聊天室 7 天內可收回</text>
+    <text x="488" y="593" class="font-sans td-text">未讀可無痕；社群 24 小時</text>
+    <use href="#status-check" x="748" y="558" aria-hidden="true"/>
+    <text x="769" y="571" class="font-sans td-blue">私聊不限時、雙方無痕刪除</text>
+    <text x="748" y="593" class="font-sans td-text">已讀未讀皆可不留痕跡刪除</text>
+    <use href="#status-check" x="1003" y="558" aria-hidden="true"/>
+    <text x="1024" y="571" class="font-sans td-blue">私聊不限時、雙方無痕刪除</text>
+    <text x="1003" y="593" class="font-sans td-text">已讀未讀皆可不留痕跡刪除</text>
+    <line x1="40" y1="616" x2="1240" y2="616" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 7: 無聲訊息 (y=616, h=64) -->
+    <rect x="40" y="616" width="1200" height="64" fill="#FFFFFF"/>
+    <text x="60" y="653" class="font-sans td-dim">無聲訊息 (Silent)</text>
+    <use href="#status-cross" x="248" y="640" aria-hidden="true"/>
+    <text x="269" y="653" class="font-sans td-red">不支援</text>
+    <use href="#status-check" x="488" y="640" aria-hidden="true"/>
+    <text x="509" y="653" class="font-sans td-green">付費解鎖</text>
+    <use href="#status-check" x="748" y="640" aria-hidden="true"/>
+    <text x="769" y="653" class="font-sans td-blue">免費內建（長按傳送鍵即可）</text>
+    <use href="#status-check" x="1003" y="640" aria-hidden="true"/>
+    <text x="1024" y="653" class="font-sans td-blue">支援</text>
+    <line x1="40" y1="680" x2="1240" y2="680" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 8: 訊息排程發送 (y=680, h=64) -->
+    <rect x="40" y="680" width="1200" height="64" fill="#F8FAFC"/>
+    <text x="60" y="717" class="font-sans td-dim">訊息排程發送</text>
+    <text x="248" y="709" class="font-sans td-text">LINE Labs 免費試用</text>
+    <text x="248" y="729" class="font-sans td-text">預計至 2027 年 1 月下旬</text>
+    <use href="#status-pending" x="488" y="696" aria-hidden="true"/>
+    <text x="509" y="709" class="font-sans td-green">試用結束後轉為付費</text>
+    <text x="488" y="729" class="font-sans td-text">LINE Premium 會員專屬</text>
+    <use href="#status-check" x="748" y="704" aria-hidden="true"/>
+    <text x="769" y="717" class="font-sans td-blue">免費內建（指定時間/上線發送）</text>
+    <use href="#status-check" x="1003" y="704" aria-hidden="true"/>
+    <text x="1024" y="717" class="font-sans td-blue">支援</text>
+    <line x1="40" y1="744" x2="1240" y2="744" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 9: 多帳號 / 身分切換 (y=744, h=76) -->
+    <rect x="40" y="744" width="1200" height="76" fill="#FFFFFF"/>
+    <text x="60" y="787" class="font-sans td-dim">多帳號 / 身分切換</text>
+    <text x="248" y="775" class="font-sans td-text">單一個人檔案</text>
+    <text x="248" y="797" class="font-sans td-red">手機無法原生雙開帳號</text>
+    <text x="488" y="775" class="font-sans td-green">最多 3 組個人檔案切換</text>
+    <text x="488" y="797" class="font-sans td-text">同一帳號下區分不同頭貼與名稱</text>
+    <use href="#status-check" x="748" y="762" aria-hidden="true"/>
+    <text x="769" y="775" class="font-sans td-blue">免費支援多帳號一鍵切換</text>
+    <text x="748" y="797" class="font-sans td-text">手機版可同時登入 3 組獨立帳號</text>
+    <use href="#status-check" x="1003" y="762" aria-hidden="true"/>
+    <text x="1024" y="775" class="font-sans td-blue">支援更多帳號與資料夾</text>
+    <text x="1003" y="797" class="font-sans td-text">最多可擁有 10 個公開用戶名</text>
+    <line x1="40" y1="820" x2="1240" y2="820" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 10: 語音轉文字 / 翻譯 (y=820, h=76) -->
+    <rect x="40" y="820" width="1200" height="76" fill="#F8FAFC"/>
+    <text x="60" y="863" class="font-sans td-dim">語音轉文字 / 翻譯</text>
+    <use href="#status-cross" x="248" y="838" aria-hidden="true"/>
+    <text x="269" y="851" class="font-sans td-red">未見內建語音轉文字</text>
+    <text x="248" y="873" class="font-sans td-text">聊天可用翻譯 Bot；支援圖片翻譯</text>
+    <use href="#status-cross" x="488" y="838" aria-hidden="true"/>
+    <text x="509" y="851" class="font-sans td-red">未見內建語音轉文字</text>
+    <text x="488" y="873" class="font-sans td-text">未見整聊天室翻譯權益</text>
+    <text x="748" y="851" class="font-sans td-text">單則訊息手動翻譯</text>
+    <text x="748" y="873" class="font-sans td-text">語音／視訊轉文字有每週額度</text>
+    <use href="#status-check" x="1003" y="838" aria-hidden="true"/>
+    <text x="1024" y="851" class="font-sans td-blue">語音／圓形視訊一鍵轉文字</text>
+    <use href="#status-check" x="1003" y="860" aria-hidden="true"/>
+    <text x="1024" y="873" class="font-sans td-blue">聊天室與頻道即時整頁翻譯</text>
+    <line x1="40" y1="896" x2="1240" y2="896" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 11: 介面客製化與特效 (y=896, h=84) -->
+    <rect x="40" y="896" width="1200" height="84" fill="#FFFFFF"/>
+    <text x="60" y="943" class="font-sans td-dim">介面客製與特效</text>
+    <text x="248" y="929" class="font-sans td-text">可換基本 App 圖示與字型</text>
+    <text x="248" y="951" class="font-sans td-text">可更換聊天室背景</text>
+    <text x="488" y="929" class="font-sans td-green">聯名款與設計款 App 圖示</text>
+    <text x="488" y="951" class="font-sans td-text">可用會員專屬字型</text>
+    <text x="748" y="929" class="font-sans td-blue">免費自訂主題配色與背景</text>
+    <text x="748" y="951" class="font-sans td-text">內建數萬種免費動態貼圖</text>
+    <text x="1003" y="929" class="font-sans td-blue">專屬圖示、動態大頭貼、徽章</text>
+    <text x="1003" y="951" class="font-sans td-text">獨家動態貼圖與自訂表情符號</text>
+    <line x1="40" y1="980" x2="1240" y2="980" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Row 12: 廣告與生態圈回饋 (y=980, h=98) -->
+    <path d="M 40 980 L 1240 980 L 1240 1066 A 12 12 0 0 1 1228 1078 L 52 1078 A 12 12 0 0 1 40 1066 Z" fill="#F8FAFC"/>
+    <text x="60" y="1034" class="font-sans td-dim">廣告與附加回饋</text>
+    <text x="248" y="1015" class="font-sans td-red">主頁與聊天列表有廣告</text>
+    <text x="248" y="1037" class="font-sans td-text">無固定每月點數回饋</text>
+    <text x="488" y="1015" class="font-sans td-green">每月送 LINE 禮物券 ($250)</text>
+    <text x="488" y="1037" class="font-sans td-text">購物/旅遊紅包、MUSIC 選 3 首歌</text>
+    <text x="488" y="1059" class="font-sans td-text">（聊天列表仍可能顯示部分資訊）</text>
+    <text x="748" y="1015" class="font-sans td-blue">私訊與一般群組完全無廣告</text>
+    <text x="748" y="1037" class="font-sans td-text">僅大型公開頻道有贊助訊息</text>
+    <use href="#status-check" x="1003" y="1002" aria-hidden="true"/>
+    <text x="1024" y="1015" class="font-sans td-blue">全平台徹底無廣告</text>
+    <text x="1003" y="1037" class="font-sans td-text">獲頻道/群組「助力 (Boosts)」特權</text>
+
+    <!-- Vertical Column Dividers -->
+    <line x1="230" y1="184" x2="230" y2="1078" stroke="#CBD5E1" stroke-width="1.5"/>
+    <line x1="470" y1="184" x2="470" y2="1078" stroke="#E2E8F0" stroke-width="1"/>
+    <line x1="730" y1="184" x2="730" y2="1078" stroke="#CBD5E1" stroke-width="1.5"/>
+    <line x1="985" y1="184" x2="985" y2="1078" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+
+  <!-- Footer Summary Box -->
+  <text x="40" y="1117" class="font-sans footer-title">核心差異總結</text>
+  <rect x="40" y="1133" width="592" height="115" rx="12" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <rect x="648" y="1133" width="592" height="115" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="60" y="1162" class="font-sans td-green" style="font-size:18px">LINE Premium</text>
+  <text x="612" y="1162" text-anchor="end" class="font-sans td-green" style="font-size:18px">NT$165／月</text>
+  <line x1="60" y1="1174" x2="612" y2="1174" stroke="#BBF7D0"/>
+  <text x="60" y="1200" class="font-sans td-text" style="font-size:16px">
+    <tspan x="60">原畫質與跨系統完整換機屬付費權益。</tspan>
+    <tspan x="60" dy="24">每月 NT$250 為多張有低消門檻的折價券。</tspan>
+  </text>
+  <text x="668" y="1162" class="font-sans td-blue" style="font-size:18px">Telegram Premium</text>
+  <text x="1220" y="1162" text-anchor="end" class="font-sans td-blue" style="font-size:18px">約 NT$150～160／月</text>
+  <line x1="668" y1="1174" x2="1220" y2="1174" stroke="#BFDBFE"/>
+  <text x="668" y="1200" class="font-sans td-text" style="font-size:16px">
+    <tspan x="668">單檔上限 4 GB，解除語音與視訊轉文字的免費額度。</tspan>
+    <tspan x="668" dy="24">即時翻譯整個聊天室，並可隱藏官方贊助訊息。</tspan>
+  </text>
+</svg>

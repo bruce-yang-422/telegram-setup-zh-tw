@@ -1,526 +1,455 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
+<!doctype html>
+<html lang="zh-Hant-TW">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Telegram 安裝教學與繁體中文設定</title>
-  <style>
-    :root {
-      --bg: #dfeaf4;
-      --bg-soft: #edf5fb;
-      --card: rgba(255, 255, 255, 0.88);
-      --text: #182533;
-      --muted: #61758a;
-      --line: rgba(129, 156, 181, 0.26);
-      --brand: #2aabee;
-      --brand-dark: #2296d2;
-      --brand-deep: #1f7fb0;
-      --accent: #dff2ff;
-      --green: #e8f8df;
-      --green-border: #cfeec0;
-      --shadow: 0 18px 50px rgba(30, 71, 108, 0.14);
-    }
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telegram 繁體中文設定與安裝教學｜LINE 比較（2026）</title>
+  <meta name="description" content="Telegram 官方沒有內建繁體中文，安裝並登入後點開「台灣繁體」語言包連結、按下 Change 即可切換。本頁整理 Windows、Android、iPhone 與網頁版下載、+886 手機登入步驟，以及 LINE 與 Telegram 免費版、付費版功能比較。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Bruce Yang">
+  <meta name="theme-color" content="#0872a3">
+  <link rel="canonical" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/en/">
+  <link rel="alternate" hreflang="id" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/id/">
+  <link rel="alternate" hreflang="vi" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/vi/">
+  <link rel="alternate" hreflang="th" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/th/">
+  <link rel="alternate" hreflang="ja" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/ja/">
+  <link rel="alternate" hreflang="ko" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/ko/">
+  <link rel="alternate" hreflang="zh-CN" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/zh-CN/">
+  <link rel="alternate" hreflang="x-default" href="https://bruce-yang-422.github.io/telegram-setup-zh-tw/">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
 
-    * {
-      box-sizing: border-box;
-    }
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="Telegram 繁中指南">
+  <meta property="og:title" content="Telegram 繁體中文設定與安裝教學｜LINE 比較">
+  <meta property="og:description" content="一頁看懂 Telegram 下載、登入與繁體中文語言包設定，並比較 LINE 與 Telegram 免費版、付費版功能。">
+  <meta property="og:url" content="https://bruce-yang-422.github.io/telegram-setup-zh-tw/">
+  <meta property="og:image" content="https://bruce-yang-422.github.io/telegram-setup-zh-tw/assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Telegram 安裝與繁體中文設定教學封面">
+  <meta property="article:published_time" content="2026-04-15T22:49:01+08:00">
+  <meta property="article:modified_time" content="2026-12-07T16:00:00+08:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Telegram 繁體中文設定與安裝教學｜LINE 比較">
+  <meta name="twitter:description" content="一頁看懂 Telegram 下載、登入與繁體中文語言包設定，並比較 LINE 與 Telegram 免費版、付費版功能。">
+  <meta name="twitter:image" content="https://bruce-yang-422.github.io/telegram-setup-zh-tw/assets/images/og-cover.png">
 
-    body {
-      margin: 0;
-      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at top left, rgba(255, 255, 255, 0.75) 0, transparent 24%),
-        linear-gradient(180deg, #d7e5f1 0%, var(--bg) 100%);
-      line-height: 1.7;
-      position: relative;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background-image:
-        radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
-        radial-gradient(rgba(42, 171, 238, 0.06) 1px, transparent 1px);
-      background-position: 0 0, 18px 18px;
-      background-size: 36px 36px;
-      pointer-events: none;
-      opacity: 0.7;
-    }
-
-    .wrap {
-      position: relative;
-      z-index: 1;
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 40px 20px 72px;
-    }
-
-    .hero {
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(244, 250, 255, 0.9) 100%);
-      border: 1px solid rgba(255, 255, 255, 0.72);
-      border-radius: 30px;
-      padding: 24px;
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
-    }
-
-    .hero-topbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
-    }
-
-    .hero-avatar {
-      width: 52px;
-      height: 52px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .hero-avatar img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .hero-meta {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .hero-name {
-      margin: 0;
-      font-size: 17px;
-      font-weight: 700;
-    }
-
-    .hero-status {
-      margin: 2px 0 0;
-      color: var(--brand-deep);
-      font-size: 14px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      margin-bottom: 14px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: var(--accent);
-      color: var(--brand-deep);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    h1 {
-      margin: 0 0 16px;
-      font-size: clamp(30px, 4vw, 44px);
-      line-height: 1.18;
-    }
-
-    .lead {
-      margin: 0;
-      max-width: 760px;
-      color: var(--muted);
-      font-size: 18px;
-    }
-
-    .hero-bubble {
-      margin-top: 22px;
-      max-width: 760px;
-      padding: 18px 20px;
-      border-radius: 22px 22px 22px 8px;
-      background: linear-gradient(180deg, #ffffff 0%, #f5fbff 100%);
-      border: 1px solid rgba(178, 214, 236, 0.8);
-      box-shadow: 0 12px 32px rgba(52, 112, 161, 0.1);
-      color: var(--muted);
-    }
-
-    .version-note {
-      margin-top: 22px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .grid {
-      display: grid;
-      gap: 18px;
-      margin-top: 28px;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    }
-
-    .info-card,
-    .section {
-      background: var(--card);
-      border: 1px solid rgba(255, 255, 255, 0.75);
-      border-radius: 24px;
-      box-shadow: var(--shadow);
-      backdrop-filter: blur(10px);
-    }
-
-    .info-card {
-      padding: 22px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .info-card::after {
-      content: "";
-      position: absolute;
-      top: -24px;
-      right: -24px;
-      width: 96px;
-      height: 96px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(42, 171, 238, 0.14) 0%, transparent 68%);
-    }
-
-    .info-card h2 {
-      margin: 0 0 10px;
-      font-size: 20px;
-    }
-
-    .info-card p,
-    .info-card li,
-    .section p,
-    .section li {
-      color: var(--muted);
-    }
-
-    .section {
-      margin-top: 24px;
-      padding: 28px;
-    }
-
-    h2 {
-      margin: 0 0 16px;
-      font-size: 28px;
-    }
-
-    h3 {
-      margin: 22px 0 10px;
-      font-size: 20px;
-    }
-
-    ul,
-    ol {
-      margin: 12px 0 0 22px;
-      padding: 0;
-    }
-
-    li + li {
-      margin-top: 8px;
-    }
-
-    a {
-      color: var(--brand-deep);
-      word-break: break-all;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .link-list {
-      display: grid;
-      gap: 14px;
-      margin-top: 18px;
-    }
-
-    .link-item {
-      padding: 16px 18px;
-      border-radius: 18px;
-      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
-      border: 1px solid var(--line);
-      position: relative;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .link-item:hover {
-      transform: translateY(-2px);
-      border-color: rgba(42, 171, 238, 0.32);
-      box-shadow: 0 14px 28px rgba(42, 171, 238, 0.1);
-    }
-
-    .link-item strong {
-      display: block;
-      margin-bottom: 6px;
-      color: var(--text);
-    }
-
-    .steps {
-      display: grid;
-      gap: 16px;
-    }
-
-    .step {
-      padding: 18px 20px;
-      border-radius: 22px 22px 22px 8px;
-      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
-      border: 1px solid var(--line);
-    }
-
-    .step-title {
-      margin: 0 0 8px;
-      color: var(--brand-deep);
-      font-weight: 700;
-      font-size: 18px;
-    }
-
-    .quick-share {
-      padding: 20px;
-      border-radius: 22px 22px 8px 22px;
-      background: linear-gradient(180deg, #dff5c9 0%, #d4efbb 100%);
-      color: #28412d;
-      border: 1px solid var(--green-border);
-      overflow-x: auto;
-      white-space: pre-wrap;
-      font-size: 15px;
-      box-shadow: 0 14px 28px rgba(113, 163, 87, 0.12);
-    }
-
-    .quick-share-wrap {
-      display: grid;
-      gap: 14px;
-    }
-
-    .quick-share-actions {
-      display: flex;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .copy-button {
-      border: 0;
-      border-radius: 999px;
-      padding: 11px 18px;
-      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-deep) 100%);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 10px 22px rgba(42, 171, 238, 0.22);
-      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-    }
-
-    .copy-button:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 14px 28px rgba(42, 171, 238, 0.28);
-      filter: brightness(1.02);
-    }
-
-    .copy-status {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .source-list {
-      display: grid;
-      gap: 14px;
-    }
-
-    .source-item {
-      padding: 16px 18px;
-      border-radius: 18px;
-      background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
-      border: 1px solid var(--line);
-    }
-
-    .source-item p {
-      margin: 6px 0 0;
-    }
-
-    footer {
-      margin-top: 28px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    @media (max-width: 640px) {
-      .wrap {
-        padding: 20px 14px 48px;
+  <link rel="icon" href="./assets/images/telegram-guide-logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#website",
+        "url": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/",
+        "name": "Telegram 繁中指南",
+        "inLanguage": "zh-Hant-TW",
+        "publisher": { "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#author" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#author",
+        "name": "Bruce Yang",
+        "url": "https://github.com/bruce-yang-422"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#article",
+        "headline": "Telegram 繁體中文設定與安裝教學，以及 LINE 與 Telegram 功能比較",
+        "description": "Telegram 官方沒有內建繁體中文，需透過社群翻譯語言包切換。本文整理各平台下載、手機號碼登入、繁體中文語言包設定，並比較 LINE 與 Telegram 免費版、付費版功能。",
+        "image": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/assets/images/og-cover.png",
+        "inLanguage": "zh-Hant-TW",
+        "datePublished": "2026-04-15T22:49:01+08:00",
+        "dateModified": "2026-12-07T16:00:00+08:00",
+        "author": { "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#author" },
+        "publisher": { "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#author" },
+        "isPartOf": { "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#website" },
+        "mainEntityOfPage": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/",
+        "about": [
+          { "@type": "SoftwareApplication", "name": "Telegram", "applicationCategory": "CommunicationApplication", "url": "https://telegram.org/" },
+          { "@type": "SoftwareApplication", "name": "LINE", "applicationCategory": "CommunicationApplication", "url": "https://line.me/" }
+        ],
+        "keywords": "Telegram 中文, Telegram 繁體中文, Telegram 中文化, Telegram 語言包, Telegram 安裝, Telegram 下載, LINE Telegram 比較, Telegram Premium 價格, LINE Premium 價格"
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#howto",
+        "name": "如何安裝 Telegram 並設定繁體中文",
+        "description": "三個步驟完成 Telegram 安裝、登入與繁體中文介面設定。",
+        "inLanguage": "zh-Hant-TW",
+        "totalTime": "PT5M",
+        "estimatedCost": { "@type": "MonetaryAmount", "currency": "TWD", "value": "0" },
+        "tool": [
+          { "@type": "HowToTool", "name": "可接收簡訊的手機號碼" },
+          { "@type": "HowToTool", "name": "Windows、Android、iPhone 或瀏覽器" }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "下載並安裝 Telegram",
+            "text": "Windows 從 desktop.telegram.org 下載；Android 從 Google Play；iPhone 從 App Store；也可直接開啟網頁版 web.telegram.org。",
+            "url": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#step-install"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "用手機號碼登入",
+            "text": "輸入含國碼的手機號碼（台灣為 +886，並去掉號碼開頭的 0），再輸入 Telegram 傳來的驗證碼。電腦版或網頁版也可用已登入的手機掃描 QR Code。",
+            "url": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#step-login"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "套用繁體中文語言包",
+            "text": "在已登入 Telegram 的裝置上開啟 https://t.me/setlanguage/taiwan（台灣繁體）或 https://t.me/setlanguage/zh-hant-beta（繁體中文 Beta），在彈出視窗按下 Change 或 Apply，介面就會切換為繁體中文。",
+            "url": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#step-language"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://bruce-yang-422.github.io/telegram-setup-zh-tw/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Telegram 有繁體中文嗎？要怎麼設定？",
+            "acceptedAnswer": { "@type": "Answer", "text": "Telegram 官方語言清單沒有中文，但可以套用社群翻譯的語言包。安裝並登入 Telegram 後，開啟 https://t.me/setlanguage/taiwan，在彈出視窗按下 Change（或 Apply），介面就會變成繁體中文，不需要另外安裝任何程式。" }
+          },
+          {
+            "@type": "Question",
+            "name": "「台灣繁體」和「繁體中文 Beta」語言包要選哪一個？",
+            "acceptedAnswer": { "@type": "Answer", "text": "一般使用者建議選「台灣繁體」（t.me/setlanguage/taiwan），用語貼近台灣習慣、內容較穩定。想更早看到新功能的中文翻譯，可以改用「繁體中文 Beta」（t.me/setlanguage/zh-hant-beta），但新功能的文字可能尚未翻完。兩者隨時可以互相切換。" }
+          },
+          {
+            "@type": "Question",
+            "name": "點了語言包連結沒有反應怎麼辦？",
+            "acceptedAnswer": { "@type": "Answer", "text": "語言包連結需要在已安裝並登入 Telegram 的裝置上開啟。請先完成登入，再從手機或電腦重新點擊連結；若瀏覽器停在 t.me 頁面，點選頁面上的開啟 Telegram 按鈕即可。也可以在 Telegram 內把連結傳給自己，再從聊天室點開。" }
+          },
+          {
+            "@type": "Question",
+            "name": "台灣手機號碼要怎麼登入 Telegram？",
+            "acceptedAnswer": { "@type": "Answer", "text": "國碼選擇 +886，手機號碼去掉開頭的 0，例如 0912-345-678 要輸入 +886 912 345 678，接著輸入 Telegram 傳來的驗證碼即可。已在手機登入時，電腦版與網頁版也能用手機掃描 QR Code 登入。" }
+          },
+          {
+            "@type": "Question",
+            "name": "Telegram 要付費嗎？Telegram Premium 和 LINE Premium 多少錢？",
+            "acceptedAnswer": { "@type": "Answer", "text": "Telegram 本身免費，免費版就有無限雲端空間、單檔 2GB、編輯已傳送訊息與排程發送。Telegram Premium 約 4.99 美元（約新台幣 150～160 元）一個月，主要增加 4GB 單檔上限、語音轉文字與整個聊天室翻譯。LINE Premium 為新台幣 165 元一個月。以上價格查證於 2026 年 12 月 1 日。" }
+          },
+          {
+            "@type": "Question",
+            "name": "LINE 和 Telegram 哪一個比較適合我？",
+            "acceptedAnswer": { "@type": "Answer", "text": "若需要跨手機與電腦同步傳大檔、檔案不過期，或要用頻道發布公告，Telegram 免費版就很夠用。若家人、同事或店家主要用 LINE，建議保留 LINE，另外用 Telegram 經營社群或管理專案，兩個並用。" }
+          },
+          {
+            "@type": "Question",
+            "name": "換手機時 Telegram 的聊天紀錄會不見嗎？",
+            "acceptedAnswer": { "@type": "Answer", "text": "一般聊天、群組與頻道的訊息存放在 Telegram 雲端，換手機（包含 iPhone 與 Android 互換）後用同一個號碼登入就會自動同步。只有「私密聊天」（Secret Chat）只存在原本的裝置上，不會轉移。" }
+          }
+        ]
       }
-
-      .hero,
-      .section {
-        padding: 22px;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="./assets/css/main.css">
+  <script src="./assets/js/clipboard.js" defer></script>
 </head>
 <body>
-  <main class="wrap">
-    <section class="hero">
-      <div class="hero-topbar">
-        <div class="hero-avatar">
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
-            alt="Telegram logo"
-            loading="eager"
-          >
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./"><img src="./assets/images/telegram-guide-logo.svg" width="40" height="40" alt="">Telegram 繁中指南</a>
+      <nav aria-label="主要導覽">
+        <a href="#compare">LINE 比較</a>
+        <a href="#setup">安裝設定</a>
+        <a href="#faq">常見問題</a>
+        <a href="#share">分享</a>
+      </nav>
+      <details class="language-picker">
+        <summary>
+          <img src="./assets/images/icons/globe.svg" width="20" height="20" alt="">
+          <span class="visually-hidden">頁面語言: </span>繁體中文
+        </summary>
+        <nav class="language-options" aria-label="頁面語言">
+          <a href="./index.html" lang="zh-Hant-TW" hreflang="zh-Hant-TW" aria-current="page">繁體中文</a>
+          <a href="./locales/en/index.html" lang="en" hreflang="en">English</a>
+          <a href="./locales/id/index.html" lang="id" hreflang="id">Bahasa Indonesia</a>
+          <a href="./locales/vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a>
+          <a href="./locales/th/index.html" lang="th" hreflang="th">ภาษาไทย</a>
+          <a href="./locales/ja/index.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="./locales/ko/index.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="./locales/zh-CN/index.html" lang="zh-CN" hreflang="zh-CN">简体中文</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title"><span class="eyebrow h1-kicker">Telegram 安裝與繁體中文設定</span>想換掉 LINE？<br>Telegram 也是選擇。</h1>
+        <p class="lead">想用同一個聊天室在手機和電腦收發檔案，或為社群找個新地方？先比較兩款工具，再決定要換過去，還是兩個一起用。</p>
+        <div class="actions">
+          <a class="button primary" href="#setup">開始安裝 Telegram</a>
+          <a class="button secondary" href="#compare">比較 LINE 與 Telegram</a>
         </div>
-        <div class="hero-meta">
-          <p class="hero-name">Telegram 教學助手</p>
-          <p class="hero-status">online</p>
-        </div>
+        <p class="byline">作者：<a href="https://github.com/bruce-yang-422" rel="author">Bruce Yang</a> · 最後更新：<time datetime="2026-12-07">2026 年 12 月 7 日</time></p>
       </div>
-      <span class="eyebrow">Telegram 教學</span>
-      <h1>Telegram 安裝教學：Windows、Android、iPhone 與 Web 版下載，附繁體中文設定方式</h1>
-      <p class="lead">
-        如果你剛準備開始使用 Telegram，最常遇到的問題通常是要去哪裡下載，以及安裝後要怎麼切換成繁體中文。這個頁面整理了各平台下載入口、登入方式與繁體中文語言包設定步驟，照著操作即可完成。
-      </p>
-      <div class="hero-bubble">
-        不論是自己第一次安裝，或是要快速把下載連結與繁體中文設定方式分享給別人，這一頁都可以直接使用。
-      </div>
+      <img class="hero-logo" src="./assets/images/telegram-guide-logo.svg" width="512" height="512" alt="">
     </section>
 
-    <section class="grid">
-      <article class="info-card">
-        <h2>適合誰看</h2>
-        <ul>
-          <li>第一次使用 Telegram 的新手</li>
-          <li>想幫家人朋友快速完成設定的人</li>
-          <li>需要整理下載與語言設定資訊的人</li>
-        </ul>
-      </article>
-      <article class="info-card">
-        <h2>這頁會告訴你</h2>
-        <ul>
-          <li>Windows、Android、iPhone、Web 版下載連結</li>
-          <li>如何登入 Telegram 帳號</li>
-          <li>如何切換成繁體中文介面</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="section">
-      <h2>Telegram 下載連結</h2>
-      <p>Telegram 支援多個平台，可以依照手上的裝置選擇對應版本下載或直接使用網頁版。</p>
-      <div class="link-list">
-        <div class="link-item">
-          <strong>Windows Desktop</strong>
-          <a href="https://desktop.telegram.org/" target="_blank" rel="noreferrer">https://desktop.telegram.org/</a>
-        </div>
-        <div class="link-item">
-          <strong>Android（Google Play）</strong>
-          <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noreferrer">https://play.google.com/store/apps/details?id=org.telegram.messenger</a>
-        </div>
-        <div class="link-item">
-          <strong>iPhone / iOS（App Store）</strong>
-          <a href="https://apps.apple.com/app/telegram-messenger/id686449807" target="_blank" rel="noreferrer">https://apps.apple.com/app/telegram-messenger/id686449807</a>
-        </div>
-        <div class="link-item">
-          <strong>Web（免安裝）</strong>
-          <a href="https://web.telegram.org/" target="_blank" rel="noreferrer">https://web.telegram.org/</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>繁體中文語言包</h2>
-      <p>Telegram 的繁體中文通常透過語言包套用，常見有穩定版與更新較快的 Beta 版兩種選擇。</p>
-      <div class="link-list">
-        <div class="link-item">
-          <strong>台灣繁體（穩定）</strong>
-          <a href="https://t.me/setlanguage/taiwan" target="_blank" rel="noreferrer">https://t.me/setlanguage/taiwan</a>
-        </div>
-        <div class="link-item">
-          <strong>繁體中文 Beta（更新較快）</strong>
-          <a href="https://t.me/setlanguage/zh-hant-beta" target="_blank" rel="noreferrer">https://t.me/setlanguage/zh-hant-beta</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>安裝與設定步驟</h2>
-      <div class="steps">
-        <article class="step">
-          <p class="step-title">Step 1：安裝 Telegram</p>
-          <ul>
-            <li>Windows：下載並執行桌面版安裝程式</li>
-            <li>Android / iPhone：透過應用程式商店安裝</li>
-            <li>Web：直接開啟網址即可使用</li>
-          </ul>
-        </article>
-        <article class="step">
-          <p class="step-title">Step 2：登入帳號</p>
-          <ul>
-            <li>輸入手機號碼，例如台灣常見為 <code>+886</code> 開頭</li>
-            <li>收取驗證碼後完成登入</li>
-            <li>Desktop / Web 版也可使用手機掃描 QR Code 登入</li>
-          </ul>
-        </article>
-        <article class="step">
-          <p class="step-title">Step 3：切換繁體中文</p>
-          <ol>
-            <li>點擊繁體中文語言包連結</li>
-            <li>開啟 Telegram</li>
-            <li>點擊 <code>Apply</code> 或 <code>Change</code></li>
-            <li>介面即會切換為繁體中文</li>
-          </ol>
-        </article>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>補充說明</h2>
-      <h3>語言包特性</h3>
+    <section id="summary" class="section card summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">重點摘要</h2>
       <ul>
-        <li>由 Telegram 官方翻譯平台提供，並非所有版本都預設內建</li>
-        <li>同一帳號套用後，通常其他裝置也會同步顯示繁體中文</li>
-        <li>程式更新後，可能有少量新介面暫時尚未完全翻譯</li>
-      </ul>
-
-      <h3>各平台差異</h3>
-      <ul>
-        <li>Desktop / App 版功能通常較完整</li>
-        <li>Web 版較輕量，適合臨時登入使用</li>
-        <li>部分進階功能在 Web 版可能較精簡</li>
-      </ul>
-
-      <h3>建議選擇</h3>
-      <ul>
-        <li>重視穩定性：選擇 <code>taiwan</code></li>
-        <li>想優先使用較新的翻譯內容：選擇 <code>zh-hant-beta</code></li>
+        <li><strong>Telegram 沒有官方中文介面</strong>，但可免費套用社群翻譯的語言包：登入後開啟 <a href="https://t.me/setlanguage/taiwan">t.me/setlanguage/taiwan</a>，按下 <span lang="en">Change</span> 就會變成繁體中文。</li>
+        <li><strong>下載：</strong>Windows 用 <a href="https://desktop.telegram.org/">desktop.telegram.org</a>，Android 用 Google Play，iPhone 用 App Store，或直接開 <a href="https://web.telegram.org/">網頁版</a>。</li>
+        <li><strong>台灣號碼登入：</strong>國碼 +886，手機號碼去掉開頭的 0，再輸入驗證碼。</li>
+        <li><strong>Telegram 免費版</strong>就有無限雲端空間、單檔 2GB、檔案不過期、可編輯已傳訊息；Premium 約 NT$150～160／月，LINE Premium 為 NT$165／月。</li>
+        <li><strong>怎麼選：</strong>需要跨裝置傳大檔或經營社群選 Telegram；親友都在 LINE 就保留 LINE，兩個並用。</li>
       </ul>
     </section>
 
-    <section class="section">
-      <h2>官方與來源</h2>
-      <div class="source-list">
-        <div class="source-item">
-          <strong>原始碼庫</strong>
-          <p>
-            <a href="https://github.com/telegramdesktop/tdesktop" target="_blank" rel="noreferrer">github.com/telegramdesktop/tdesktop</a>
-          </p>
+    <section id="compare" class="section" aria-labelledby="compare-title">
+      <p class="eyebrow">LINE 與 Telegram</p>
+      <h2 id="compare-title">改用 Telegram，還是兩個一起用？</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>把常用群組搬到 Telegram</h3>
+          <p>如果群組常分享檔案、跨裝置接續對話，或需要用頻道發布公告，可以先邀幾位成員試用，再決定是否搬遷。</p>
+        </article>
+        <article class="card">
+          <h3>保留 LINE，另外用 Telegram</h3>
+          <p>家人、同事或店家主要用 LINE 時，可以把原本的聯絡方式留下，另外用 Telegram 加入社群或管理專案。</p>
+        </article>
+      </div>
+      <div class="comparison">
+        <div class="comparison-header">
+          <div>
+            <h3 id="plan-comparison-title">免費版與付費版功能對照</h3>
+            <p>價格與功能查證日期為 <time datetime="2026-12-01">2026 年 12 月 1 日</time>，以台灣地區方案為準；實際內容請以<a href="#sources">官方說明</a>為準。</p>
+          </div>
+          <a class="button secondary" href="./assets/images/comparisons/line-vs-telegram-free-and-premium-comparison.svg" target="_blank" rel="noopener">開啟 SVG 原圖（新視窗）</a>
         </div>
-        <div class="source-item">
-          <strong>官網</strong>
-          <p>
-            <a href="https://telegram.org/" target="_blank" rel="noreferrer">https://telegram.org/</a>
-          </p>
+        <p class="spec-hint" id="spec-hint">小螢幕可左右滑動查看四個方案。</p>
+        <div class="spec-scroll" role="region" aria-labelledby="plan-comparison-title" aria-describedby="spec-hint" tabindex="0">
+          <table class="spec-table" aria-labelledby="plan-comparison-title">
+            <caption class="visually-hidden">LINE 免費版、LINE Premium、Telegram 免費版與 Telegram Premium 在費用、雲端空間、換機、畫質、訊息功能與多帳號上的比較（2026 年 12 月）</caption>
+            <thead>
+              <tr>
+                <th scope="col">比較項目</th>
+                <th scope="col">
+                  <span class="spec-product spec-line spec-free">
+                    <img src="./assets/images/icons/line-chat.svg" width="32" height="32" alt="">
+                    <span>LINE 免費版</span>
+                    <small>NT$0</small>
+                  </span>
+                </th>
+                <th scope="col">
+                  <span class="spec-product spec-line spec-premium">
+                    <img src="./assets/images/icons/line-chat.svg" width="32" height="32" alt="">
+                    <span>LINE Premium</span>
+                    <small>NT$165／月</small>
+                  </span>
+                </th>
+                <th scope="col">
+                  <span class="spec-product spec-telegram spec-free">
+                    <img src="./assets/images/icons/telegram-plane.svg" width="32" height="32" alt="">
+                    <span>Telegram 免費版</span>
+                    <small>NT$0</small>
+                  </span>
+                </th>
+                <th scope="col">
+                  <span class="spec-product spec-telegram spec-premium">
+                    <img src="./assets/images/icons/telegram-plane.svg" width="32" height="32" alt="">
+                    <span>Telegram Premium</span>
+                    <small>約 NT$150～160／月</small>
+                  </span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="spec-group"><th colspan="5" scope="rowgroup">費用、檔案與換機</th></tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/subscription.svg" width="24" height="24" alt="">每月訂閱費用</span></th>
+                <td><div class="cell-copy"><strong><mark class="spec-highlight">NT$0</mark></strong></div></td>
+                <td><div class="cell-copy"><strong>NT$165 / 月</strong><span>（首月免費試用）</span></div></td>
+                <td><div class="cell-copy"><strong><mark class="spec-highlight">NT$0</mark></strong></div></td>
+                <td><div class="cell-copy"><strong>約 NT$150～160 / 月</strong><span>（$4.99 USD，官方 Bot 更優惠）</span></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/cloud.svg" width="24" height="24" alt="">雲端空間與檔案</span></th>
+                <td><div class="cell-copy"><strong>僅基礎文字備份</strong><span>照片與檔案會過期失效</span></div></td>
+                <td><div class="cell-copy"><strong>100GB 雲端空間</strong><span>支援即時同步備份</span></div></td>
+                <td><div class="cell-copy"><strong><mark class="spec-highlight">無限雲端儲存空間</mark></strong><span>檔案與媒體永久不過期（單檔 2GB）</span></div></td>
+                <td><div class="cell-copy"><strong>無限雲端儲存空間</strong><span>單檔上傳上限翻倍至 <mark class="spec-highlight">4GB</mark></span></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/transfer.svg" width="24" height="24" alt="">跨系統換機轉移</span></th>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-cross.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>不支援完整轉移</strong><span>iOS ↔ Android 僅保留 14 天紀錄</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援跨系統完整匯入</strong><span>需透過付費雲端備份還原</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">全平台即時雲端同步</mark></strong><span>換手機登入帳號即無痛轉移</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">全平台即時雲端同步</mark></strong><span>支援多裝置同時在線</span></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/media.svg" width="24" height="24" alt="">照片與影片畫質</span></th>
+                <td><div class="cell-copy"><strong>強制壓縮畫質</strong><span>相簿與影片數量受限</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援原始高畫質上傳</strong><span>單相簿限 100 支片 / 總限 1,000 個</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">免費支援原畫質傳送</mark></strong><span>無壓縮限制、無總數量上限</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援原畫質傳送</strong><span>解除帳號端下載速度限制</span></div></div></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr class="spec-group"><th colspan="5" scope="rowgroup">聊天與訊息</th></tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/edit.svg" width="24" height="24" alt="">編輯已傳送訊息</span></th>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-cross.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>不支援</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>付費解鎖</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">免費內建</mark>（隨時可改錯字）</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援</strong></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/undo.svg" width="24" height="24" alt="">收回 / 刪除訊息</span></th>
+                <td><div class="cell-copy"><strong>一般聊天室 1 小時內</strong><span>社群 24 小時，會顯示收回</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>一般聊天室 7 天內可收回</strong><span>未讀可無痕；社群 24 小時</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>私聊<mark class="spec-highlight">不限時、雙方無痕刪除</mark></strong><span>已讀未讀皆可不留痕跡刪除</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>私聊<mark class="spec-highlight">不限時、雙方無痕刪除</mark></strong><span>已讀未讀皆可不留痕跡刪除</span></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/silent.svg" width="24" height="24" alt="">無聲訊息 (Silent)</span></th>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-cross.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>不支援</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>付費解鎖</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">免費內建</mark>（長按傳送鍵即可）</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援</strong></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/schedule.svg" width="24" height="24" alt="">訊息排程發送</span></th>
+                <td><div class="cell-copy"><strong>LINE Labs 免費試用</strong><span>預計至 2027 年 1 月下旬</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-pending.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>試用結束後轉為付費</strong><span>LINE Premium 會員專屬</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">免費內建</mark>（指定時間/上線發送）</strong></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援</strong></div></div></td>
+              </tr>
+            </tbody>
+            <tbody>
+              <tr class="spec-group"><th colspan="5" scope="rowgroup">帳號與進階功能</th></tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/profiles.svg" width="24" height="24" alt="">多帳號 / 身分切換</span></th>
+                <td><div class="cell-copy"><strong>單一個人檔案</strong><span>手機無法原生雙開帳號</span></div></td>
+                <td><div class="cell-copy"><strong>最多 <mark class="spec-highlight">3 組個人檔案切換</mark></strong><span>同一帳號下區分不同頭貼與名稱</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>免費支援<mark class="spec-highlight">多帳號一鍵切換</mark></strong><span>手機版可同時登入 3 組獨立帳號</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>支援更多帳號與資料夾</strong><span>最多可擁有 10 個公開用戶名</span></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/translate.svg" width="24" height="24" alt="">語音轉文字 / 翻譯</span></th>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-cross.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>未見內建語音轉文字</strong><span>聊天可用翻譯 Bot；支援圖片翻譯</span></div></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-cross.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>未見內建語音轉文字</strong><span>未見整聊天室翻譯權益</span></div></div></td>
+                <td><div class="cell-copy"><strong>單則訊息手動翻譯</strong><span>語音／視訊轉文字有每週額度</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong>語音／圓形視訊一鍵轉文字</strong><span>聊天室與頻道<mark class="spec-highlight">即時整頁翻譯</mark></span></div></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/appearance.svg" width="24" height="24" alt="">介面客製與特效</span></th>
+                <td><div class="cell-copy"><strong>可換基本 App 圖示與字型</strong><span>可更換聊天室背景</span></div></td>
+                <td><div class="cell-copy"><strong>聯名款與設計款 App 圖示</strong><span>可用會員專屬字型</span></div></td>
+                <td><div class="cell-copy"><strong><mark class="spec-highlight">免費自訂主題配色</mark>與背景</strong><span>內建數萬種免費動態貼圖</span></div></td>
+                <td><div class="cell-copy"><strong>專屬圖示、動態大頭貼、徽章</strong><span>獨家動態貼圖與<mark class="spec-highlight">自訂表情符號</mark></span></div></td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="feature-label"><img src="./assets/images/icons/benefits.svg" width="24" height="24" alt="">廣告與附加回饋</span></th>
+                <td><div class="cell-copy"><strong>主頁與聊天列表有廣告</strong><span>無固定每月點數回饋</span></div></td>
+                <td><div class="cell-copy"><strong>每月送 LINE 禮物券 ($250)</strong><span>購物/旅遊紅包、MUSIC 選 3 首歌</span><span>（聊天列表仍可能顯示部分資訊）</span></div></td>
+                <td><div class="cell-copy"><strong><mark class="spec-highlight">私訊與一般群組完全無廣告</mark></strong><span>僅大型公開頻道有贊助訊息</span></div></td>
+                <td><div class="cell-status"><img src="./assets/images/icons/status-check.svg" width="20" height="20" alt=""><div class="cell-copy"><strong><mark class="spec-highlight">全平台徹底無廣告</mark></strong><span>獲頻道/群組「助力 (Boosts)」特權</span></div></div></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
+        <section class="comparison-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">核心差異總結</h3>
+          <div class="cards">
+            <article class="card">
+              <h4>LINE Premium · NT$165／月</h4>
+              <p>原畫質與跨系統完整換機屬付費權益。每月 NT$250 為多張有低消門檻的折價券。</p>
+            </article>
+            <article class="card">
+              <h4>Telegram Premium · 約 NT$150～160／月</h4>
+              <p>單檔上限 4 GB，解除語音與視訊轉文字的免費額度。即時翻譯整個聊天室，並可隱藏官方贊助訊息。</p>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
 
-    <section class="section">
-      <h2>快速分享版</h2>
-      <div class="quick-share-wrap">
-        <div class="quick-share-actions">
-          <span class="copy-status" id="copyStatus" aria-live="polite"></span>
-          <button class="copy-button" id="copyShareButton" type="button">複製到剪貼簿</button>
-        </div>
-        <div class="quick-share" id="quickShareText">Telegram 下載：
+    <section id="setup" class="section" aria-labelledby="setup-title">
+      <p class="eyebrow">入門教學</p>
+      <h2 id="setup-title">安裝 Telegram 並切換繁體中文</h2>
+      <p class="section-intro">整個流程約 5 分鐘、完全免費。Telegram 官方語言清單沒有中文，因此第 3 步要透過社群翻譯的語言包切換成繁體中文。</p>
+      <ol class="steps">
+        <li class="card" id="step-install">
+          <h3>選擇裝置並下載</h3>
+          <p>從對應的商店或官方網站取得 Telegram。網頁版可直接在瀏覽器使用，不需安裝。</p>
+          <div class="actions">
+            <a class="button secondary" href="https://desktop.telegram.org/">Windows</a>
+            <a class="button secondary" href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Android</a>
+            <a class="button secondary" href="https://apps.apple.com/app/telegram-messenger/id686449807">iPhone／iOS</a>
+            <a class="button secondary" href="https://web.telegram.org/">Web 版</a>
+          </div>
+        </li>
+        <li class="card" id="step-login">
+          <h3>用手機號碼登入</h3>
+          <p>輸入含國碼的手機號碼（台灣為 +886，並去掉號碼開頭的 0，例如 0912… 輸入為 +886 912…），依畫面指示輸入驗證碼。若桌面版或網頁版顯示 QR Code，也可用已登入的手機掃描。</p>
+        </li>
+        <li class="card" id="step-language">
+          <h3>套用繁體中文語言包</h3>
+          <p>在已登入 Telegram 的裝置上點選下方語言包，在 Telegram 彈出的視窗按下 <span lang="en">Change</span> 或 <span lang="en">Apply</span>，介面就會立即變成繁體中文。一般使用者建議選「台灣繁體」；想優先取得較新的翻譯可試用 Beta，但新功能的文字可能仍在翻譯中。</p>
+          <div class="actions">
+            <a class="button primary" href="https://t.me/setlanguage/taiwan">台灣繁體</a>
+            <a class="button secondary" href="https://t.me/setlanguage/zh-hant-beta">繁體中文 Beta</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <p class="eyebrow">常見問題</p>
+      <h2 id="faq-title">Telegram 中文設定與使用 Q&amp;A</h2>
+      <div class="faq">
+        <details class="card" open>
+          <summary><h3>Telegram 有繁體中文嗎？要怎麼設定？</h3></summary>
+          <p>Telegram 官方語言清單沒有中文，但可以套用社群翻譯的語言包。安裝並登入 Telegram 後，開啟 <a href="https://t.me/setlanguage/taiwan">t.me/setlanguage/taiwan</a>，在彈出視窗按下 <span lang="en">Change</span>（或 <span lang="en">Apply</span>），介面就會變成繁體中文，不需要另外安裝任何程式。</p>
+        </details>
+        <details class="card">
+          <summary><h3>「台灣繁體」和「繁體中文 Beta」語言包要選哪一個？</h3></summary>
+          <p>一般使用者建議選「台灣繁體」（<a href="https://t.me/setlanguage/taiwan">t.me/setlanguage/taiwan</a>），用語貼近台灣習慣、內容較穩定。想更早看到新功能的中文翻譯，可以改用「繁體中文 Beta」（<a href="https://t.me/setlanguage/zh-hant-beta">t.me/setlanguage/zh-hant-beta</a>），但新功能的文字可能尚未翻完。兩者隨時可以互相切換。</p>
+        </details>
+        <details class="card">
+          <summary><h3>點了語言包連結沒有反應怎麼辦？</h3></summary>
+          <p>語言包連結需要在已安裝並登入 Telegram 的裝置上開啟。請先完成登入，再從手機或電腦重新點擊連結；若瀏覽器停在 t.me 頁面，點選頁面上的開啟 Telegram 按鈕即可。也可以在 Telegram 內把連結傳給自己，再從聊天室點開。</p>
+        </details>
+        <details class="card">
+          <summary><h3>台灣手機號碼要怎麼登入 Telegram？</h3></summary>
+          <p>國碼選擇 +886，手機號碼去掉開頭的 0，例如 0912-345-678 要輸入 +886 912 345 678，接著輸入 Telegram 傳來的驗證碼即可。已在手機登入時，電腦版與網頁版也能用手機掃描 QR Code 登入。</p>
+        </details>
+        <details class="card">
+          <summary><h3>Telegram 要付費嗎？Telegram Premium 和 LINE Premium 多少錢？</h3></summary>
+          <p>Telegram 本身免費，免費版就有無限雲端空間、單檔 2GB、編輯已傳送訊息與排程發送。Telegram Premium 約 4.99 美元（約新台幣 150～160 元）一個月，主要增加 4GB 單檔上限、語音轉文字與整個聊天室翻譯。LINE Premium 為新台幣 165 元一個月。以上價格查證於 2026 年 12 月 1 日。</p>
+        </details>
+        <details class="card">
+          <summary><h3>LINE 和 Telegram 哪一個比較適合我？</h3></summary>
+          <p>若需要跨手機與電腦同步傳大檔、檔案不過期，或要用頻道發布公告，Telegram 免費版就很夠用。若家人、同事或店家主要用 LINE，建議保留 LINE，另外用 Telegram 經營社群或管理專案，兩個並用。詳細差異見<a href="#compare">功能對照表</a>。</p>
+        </details>
+        <details class="card">
+          <summary><h3>換手機時 Telegram 的聊天紀錄會不見嗎？</h3></summary>
+          <p>一般聊天、群組與頻道的訊息存放在 Telegram 雲端，換手機（包含 iPhone 與 Android 互換）後用同一個號碼登入就會自動同步。只有「私密聊天」（<span lang="en">Secret Chat</span>）只存在原本的裝置上，不會轉移。</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="share" class="section card" aria-labelledby="share-title">
+      <h2 id="share-title">把安裝資訊分享給親友</h2>
+      <pre id="quickShareText">Telegram 下載：
 Windows：https://desktop.telegram.org/
 Android：https://play.google.com/store/apps/details?id=org.telegram.messenger
 iPhone / iOS：https://apps.apple.com/app/telegram-messenger/id686449807
@@ -528,29 +457,32 @@ Web：https://web.telegram.org/
 
 繁體中文：
 https://t.me/setlanguage/taiwan
-https://t.me/setlanguage/zh-hant-beta</div>
+https://t.me/setlanguage/zh-hant-beta</pre>
+      <div class="actions">
+        <button class="button primary" id="copyShareButton" type="button">複製到剪貼簿</button>
+        <span id="copyStatus" role="status"></span>
       </div>
     </section>
-    <div class="version-note">版本時間：2026-04-15</div>
-  </main>
-  <script>
-    const copyButton = document.getElementById("copyShareButton");
-    const copyStatus = document.getElementById("copyStatus");
-    const quickShareText = document.getElementById("quickShareText");
 
-    copyButton.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(quickShareText.textContent.trim());
-        copyStatus.textContent = "已複製到剪貼簿";
-        copyButton.textContent = "已複製";
-        setTimeout(() => {
-          copyStatus.textContent = "";
-          copyButton.textContent = "複製到剪貼簿";
-        }, 2000);
-      } catch (error) {
-        copyStatus.textContent = "複製失敗，請手動選取文字";
-      }
-    });
-  </script>
+    <section id="sources" class="section" aria-labelledby="sources-title">
+      <h2 id="sources-title">資料來源</h2>
+      <p class="section-intro">下載連結與語言包皆取自官方或原始來源；比較表價格與功能查證於 <time datetime="2026-12-01">2026 年 12 月 1 日</time>，方案內容可能隨時調整。</p>
+      <ul class="sources">
+        <li><a href="https://telegram.org/">Telegram 官方網站</a></li>
+        <li><a href="https://telegram.org/faq">Telegram 官方常見問題</a></li>
+        <li><a href="https://desktop.telegram.org/">Telegram Desktop 官方下載頁</a></li>
+        <li><a href="https://github.com/telegramdesktop/tdesktop">Telegram Desktop 原始碼（GitHub）</a></li>
+        <li><a href="https://t.me/setlanguage/taiwan">台灣繁體語言包</a>、<a href="https://t.me/setlanguage/zh-hant-beta">繁體中文 Beta 語言包</a></li>
+        <li><a href="https://line.me/">LINE 官方網站</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="shell site-footer">
+    <p>Telegram 繁中指南 · 非官方教學，與 Telegram、LINE 無隸屬關係 · 更新於 <time datetime="2026-12-07">2026-12-07</time></p>
+    <div class="actions">
+      <a href="https://telegram.org/">Telegram 官網</a>
+      <a href="https://github.com/telegramdesktop/tdesktop">桌面版原始碼</a>
+    </div>
+  </footer>
 </body>
 </html>

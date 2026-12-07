@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/assets/images/og-cover.png</image:loc>
+    </image:image>
+  </url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/en/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/id/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/vi/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/th/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/ja/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/ko/</loc></url>
+  <url><loc>https://bruce-yang-422.github.io/telegram-setup-zh-tw/locales/zh-CN/</loc></url>
+</urlset>

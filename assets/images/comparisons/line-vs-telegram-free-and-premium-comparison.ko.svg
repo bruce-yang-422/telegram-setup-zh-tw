@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ko" width="1600" height="1736" viewBox="0 0 1600 1736" role="img" aria-labelledby="title description">
+  <title id="title">LINE과 Telegram 비교: 무료와 Premium</title>
+  <desc id="description">대만 기준 요금 · 2026년 12월 1일 확인</desc>
+  <style>
+    text { font-family: system-ui, "Noto Sans Thai", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif; fill: #14344D; }
+    .title { font-size: 42px; font-weight: 750; }
+    .meta { font-size: 22px; fill: #47647B; }
+    .label { font-size: 22px; font-weight: 700; }
+    .body { font-size: 22px; }
+    .section { font-size: 28px; font-weight: 750; }
+  </style>
+  <rect width="1600" height="1736" fill="#E8F1F9"/>
+  <text x="50" y="64" class="title"><tspan x="50" dy="0">LINE과 Telegram 비교: 무료와 Premium</tspan></text>
+  <text x="50" y="103" class="meta"><tspan x="50" dy="0">대만 기준 요금 · 2026년 12월 1일 확인</tspan></text>
+  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
+  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
+  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
+  <text x="70" y="157" class="label"><tspan x="70" dy="0">비교 항목</tspan></text>
+  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE 무료</tspan></text>
+  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram 무료</tspan></text>
+  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <rect x="50" y="175" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="206" class="label"><tspan x="70" dy="0">월 구독료</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="640" y="206" class="body"><tspan x="640" dy="0">월 NT$165, 첫 달 무료</tspan></text>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
+  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">월 약 NT$150~160(US$</tspan><tspan x="1260" dy="31">4.99), 공식 봇을</tspan><tspan x="1260" dy="31">이용하면 더 저렴</tspan></text>
+  <rect x="50" y="290" width="1500" height="84" fill="#F1F7FC"/>
+  <text x="70" y="321" class="label"><tspan x="70" dy="0">클라우드 저장 공간과</tspan><tspan x="70" dy="31">파일</tspan></text>
+  <text x="330" y="321" class="body"><tspan x="330" dy="0">텍스트 기본 백업, 사진과</tspan><tspan x="330" dy="31">파일은 만료됨</tspan></text>
+  <text x="640" y="321" class="body"><tspan x="640" dy="0">100 GB, 실시간 백업</tspan></text>
+  <text x="950" y="321" class="body"><tspan x="950" dy="0">저장 공간 무제한, 미디어</tspan><tspan x="950" dy="31">만료 없음, 파일당 2 GB</tspan></text>
+  <text x="1260" y="321" class="body"><tspan x="1260" dy="0">저장 공간 무제한, 파일당</tspan><tspan x="1260" dy="31">최대 4 GB 업로드</tspan></text>
+  <rect x="50" y="374" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="405" class="label"><tspan x="70" dy="0">기기 변경과 OS 간</tspan><tspan x="70" dy="31">이전</tspan></text>
+  <text x="330" y="405" class="body"><tspan x="330" dy="0">iOS ↔ Android 간 최근</tspan><tspan x="330" dy="31">14일 기록만 이전</tspan></text>
+  <text x="640" y="405" class="body"><tspan x="640" dy="0">유료 백업을 통해 OS가</tspan><tspan x="640" dy="31">달라도 전체 기록 복원</tspan></text>
+  <text x="950" y="405" class="body"><tspan x="950" dy="0">모든 플랫폼에서 실시간</tspan><tspan x="950" dy="31">동기화, 새 기기에서</tspan><tspan x="950" dy="31">로그인</tspan></text>
+  <text x="1260" y="405" class="body"><tspan x="1260" dy="0">실시간 동기화, 여러</tspan><tspan x="1260" dy="31">기기에서 동시 사용 가능</tspan></text>
+  <rect x="50" y="489" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="520" class="label"><tspan x="70" dy="0">사진과 동영상 화질</tspan></text>
+  <text x="330" y="520" class="body"><tspan x="330" dy="0">압축됨. 앨범과 동영상 수</tspan><tspan x="330" dy="31">제한</tspan></text>
+  <text x="640" y="520" class="body"><tspan x="640" dy="0">원본 화질, 앨범당 동영상</tspan><tspan x="640" dy="31">100개, 앨범 총 1,000개</tspan></text>
+  <text x="950" y="520" class="body"><tspan x="950" dy="0">파일로 보내면 무료로 원본</tspan><tspan x="950" dy="31">화질 유지, 총 개수 제한</tspan><tspan x="950" dy="31">없음</tspan></text>
+  <text x="1260" y="520" class="body"><tspan x="1260" dy="0">원본 화질, 계정에</tspan><tspan x="1260" dy="31">적용되는 다운로드 속도</tspan><tspan x="1260" dy="31">제한 해제</tspan></text>
+  <rect x="50" y="604" width="1500" height="58" fill="#FFFFFF"/>
+  <text x="70" y="635" class="label"><tspan x="70" dy="0">보낸 메시지 수정</tspan></text>
+  <text x="330" y="635" class="body"><tspan x="330" dy="0">지원 안 함</tspan></text>
+  <text x="640" y="635" class="body"><tspan x="640" dy="0">Premium 전용</tspan></text>
+  <text x="950" y="635" class="body"><tspan x="950" dy="0">무료 제공</tspan></text>
+  <text x="1260" y="635" class="body"><tspan x="1260" dy="0">지원</tspan></text>
+  <rect x="50" y="662" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="693" class="label"><tspan x="70" dy="0">보내기 취소와 삭제</tspan></text>
+  <text x="330" y="693" class="body"><tspan x="330" dy="0">일반 채팅 1시간, 커뮤니티</tspan><tspan x="330" dy="31">24시간 이내, 취소 표시</tspan><tspan x="330" dy="31">있음</tspan></text>
+  <text x="640" y="693" class="body"><tspan x="640" dy="0">일반 채팅 7일, 미확인</tspan><tspan x="640" dy="31">메시지는 표시 없이 취소</tspan><tspan x="640" dy="31">가능, 커뮤니티 24시간</tspan></text>
+  <text x="950" y="693" class="body"><tspan x="950" dy="0">개인 채팅에서 시간 제한</tspan><tspan x="950" dy="31">없이 양쪽에서 삭제, 표시</tspan><tspan x="950" dy="31">없음</tspan></text>
+  <text x="1260" y="693" class="body"><tspan x="1260" dy="0">개인 채팅에서 시간 제한</tspan><tspan x="1260" dy="31">없이 양쪽에서 삭제, 표시</tspan><tspan x="1260" dy="31">없음</tspan></text>
+  <rect x="50" y="777" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="808" class="label"><tspan x="70" dy="0">무음 메시지</tspan></text>
+  <text x="330" y="808" class="body"><tspan x="330" dy="0">지원 안 함</tspan></text>
+  <text x="640" y="808" class="body"><tspan x="640" dy="0">Premium 전용</tspan></text>
+  <text x="950" y="808" class="body"><tspan x="950" dy="0">무료 제공, 보내기 버튼</tspan><tspan x="950" dy="31">길게 누르기</tspan></text>
+  <text x="1260" y="808" class="body"><tspan x="1260" dy="0">지원</tspan></text>
+  <rect x="50" y="861" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="892" class="label"><tspan x="70" dy="0">예약 메시지</tspan></text>
+  <text x="330" y="892" class="body"><tspan x="330" dy="0">LINE Labs에서 무료 체험</tspan><tspan x="330" dy="31">, 2027년 1월 하순까지</tspan><tspan x="330" dy="31">예정</tspan></text>
+  <text x="640" y="892" class="body"><tspan x="640" dy="0">체험 종료 후 Premium</tspan><tspan x="640" dy="31">전용</tspan></text>
+  <text x="950" y="892" class="body"><tspan x="950" dy="0">무료 제공, 지정 시각 또는</tspan><tspan x="950" dy="31">상대가 온라인일 때 전송</tspan></text>
+  <text x="1260" y="892" class="body"><tspan x="1260" dy="0">지원</tspan></text>
+  <rect x="50" y="976" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="1007" class="label"><tspan x="70" dy="0">계정과 프로필</tspan></text>
+  <text x="330" y="1007" class="body"><tspan x="330" dy="0">프로필 1개, 모바일 앱에서</tspan><tspan x="330" dy="31">두 번째 계정 추가 미지원</tspan></text>
+  <text x="640" y="1007" class="body"><tspan x="640" dy="0">한 계정에서 이름과 사진이</tspan><tspan x="640" dy="31">다른 프로필 최대 3개</tspan></text>
+  <text x="950" y="1007" class="body"><tspan x="950" dy="0">모바일에서 별도 계정 최대</tspan><tspan x="950" dy="31">3개 전환</tspan></text>
+  <text x="1260" y="1007" class="body"><tspan x="1260" dy="0">계정과 폴더 한도 확대,</tspan><tspan x="1260" dy="31">공개 사용자 이름 최대 10</tspan><tspan x="1260" dy="31">개</tspan></text>
+  <rect x="50" y="1091" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="1122" class="label"><tspan x="70" dy="0">음성 텍스트 변환과</tspan><tspan x="70" dy="31">번역</tspan></text>
+  <text x="330" y="1122" class="body"><tspan x="330" dy="0">내장 음성 변환 기능</tspan><tspan x="330" dy="31">미확인, 번역 봇 및 이미지</tspan><tspan x="330" dy="31">번역 지원</tspan></text>
+  <text x="640" y="1122" class="body"><tspan x="640" dy="0">내장 음성 변환과 채팅방</tspan><tspan x="640" dy="31">전체 번역 기능 미확인</tspan></text>
+  <text x="950" y="1122" class="body"><tspan x="950" dy="0">메시지 단위 번역, 음성·</tspan><tspan x="950" dy="31">동영상 텍스트 변환에 주간</tspan><tspan x="950" dy="31">한도</tspan></text>
+  <text x="1260" y="1122" class="body"><tspan x="1260" dy="0">음성·동영상을 한 번에</tspan><tspan x="1260" dy="31">텍스트로 변환, 채팅방·</tspan><tspan x="1260" dy="31">채널 전체 실시간 번역</tspan></text>
+  <rect x="50" y="1206" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="1237" class="label"><tspan x="70" dy="0">화면 꾸미기와 효과</tspan></text>
+  <text x="330" y="1237" class="body"><tspan x="330" dy="0">기본 앱 아이콘, 글꼴, 채팅</tspan><tspan x="330" dy="31">배경 변경</tspan></text>
+  <text x="640" y="1237" class="body"><tspan x="640" dy="0">특별 디자인 아이콘, 회원</tspan><tspan x="640" dy="31">전용 글꼴</tspan></text>
+  <text x="950" y="1237" class="body"><tspan x="950" dy="0">테마와 배경 설정, 무료</tspan><tspan x="950" dy="31">움직이는 스티커</tspan></text>
+  <text x="1260" y="1237" class="body"><tspan x="1260" dy="0">전용 아이콘, 움직이는</tspan><tspan x="1260" dy="31">프로필 사진, 배지, 스티커,</tspan><tspan x="1260" dy="31">사용자 지정 이모지</tspan></text>
+  <rect x="50" y="1321" width="1500" height="177" fill="#F1F7FC"/>
+  <text x="70" y="1352" class="label"><tspan x="70" dy="0">광고와 추가 혜택</tspan></text>
+  <text x="330" y="1352" class="body"><tspan x="330" dy="0">홈과 채팅 목록에 광고,</tspan><tspan x="330" dy="31">매월 고정 혜택 없음</tspan></text>
+  <text x="640" y="1352" class="body"><tspan x="640" dy="0">NT$250 상당 LINE 선물</tspan><tspan x="640" dy="31">쿠폰, 쇼핑·여행 혜택,</tspan><tspan x="640" dy="31">LINE MUSIC 3곡 선택.</tspan><tspan x="640" dy="31">일부 채팅 목록 표시가</tspan><tspan x="640" dy="31">남을 수 있음</tspan></text>
+  <text x="950" y="1352" class="body"><tspan x="950" dy="0">개인 채팅과 일반 그룹에는</tspan><tspan x="950" dy="31">광고 없음. 대형 공개</tspan><tspan x="950" dy="31">채널에는 후원 메시지 표시</tspan></text>
+  <text x="1260" y="1352" class="body"><tspan x="1260" dy="0">공식 후원 메시지 숨기기,</tspan><tspan x="1260" dy="31">채널·그룹 부스트 지원</tspan></text>
+  <path d="M310 123V1498 M620 123V1498 M930 123V1498 M1240 123V1498" fill="none" stroke="#C5D7E5"/>
+  <text x="50" y="1550" class="section"><tspan x="50" dy="0">핵심 차이</tspan></text>
+  <rect x="50" y="1568" width="735" height="120" rx="14" fill="#DFF3E7"/>
+  <rect x="815" y="1568" width="735" height="120" rx="14" fill="#D9EDFF"/>
+  <text x="72" y="1603" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
+  <text x="837" y="1603" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
+  <text x="72" y="1634" class="body"><tspan x="72" dy="0">원본 화질과 OS 간 전체 기록 이전은 유료 혜택입니다. NT$250</tspan><tspan x="72" dy="30">상당 쿠폰은 여러 장으로 나뉘며 최소 구매 금액이 적용됩니다.</tspan></text>
+  <text x="837" y="1634" class="body"><tspan x="837" dy="0">4 GB 업로드, 무료 버전의 텍스트 변환 한도 해제, 채팅 전체</tspan><tspan x="837" dy="30">실시간 번역, 후원 메시지 숨기기를 지원합니다.</tspan></text>
+</svg>

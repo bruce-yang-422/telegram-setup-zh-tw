@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="1600" height="2071" viewBox="0 0 1600 2071" role="img" aria-labelledby="title description">
+  <title id="title">LINE vs. Telegram: Free and Premium compared</title>
+  <desc id="description">Taiwan pricing · Source checked: Dec 1, 2026</desc>
+  <style>
+    text { font-family: system-ui, "Noto Sans Thai", "Noto Sans CJK SC", "Noto Sans CJK JP", "Noto Sans CJK KR", sans-serif; fill: #14344D; }
+    .title { font-size: 42px; font-weight: 750; }
+    .meta { font-size: 22px; fill: #47647B; }
+    .label { font-size: 22px; font-weight: 700; }
+    .body { font-size: 22px; }
+    .section { font-size: 28px; font-weight: 750; }
+  </style>
+  <rect width="1600" height="2071" fill="#E8F1F9"/>
+  <text x="50" y="64" class="title"><tspan x="50" dy="0">LINE vs. Telegram: Free and Premium compared</tspan></text>
+  <text x="50" y="103" class="meta"><tspan x="50" dy="0">Taiwan pricing · Source checked: Dec 1, 2026</tspan></text>
+  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
+  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
+  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
+  <text x="70" y="157" class="label"><tspan x="70" dy="0">Feature</tspan></text>
+  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE Free</tspan></text>
+  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram Free</tspan></text>
+  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <rect x="50" y="175" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="206" class="label"><tspan x="70" dy="0">Monthly price</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="640" y="206" class="body"><tspan x="640" dy="0">NT$165/month; first</tspan><tspan x="640" dy="31">month free</tspan></text>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
+  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">Approx. NT$150–160/</tspan><tspan x="1260" dy="31">month; US$4.99, lower</tspan><tspan x="1260" dy="31">via official bot</tspan></text>
+  <rect x="50" y="290" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="70" y="321" class="label"><tspan x="70" dy="0">Cloud storage and</tspan><tspan x="70" dy="31">files</tspan></text>
+  <text x="330" y="321" class="body"><tspan x="330" dy="0">Basic text backup;</tspan><tspan x="330" dy="31">photos and files</tspan><tspan x="330" dy="31">expire</tspan></text>
+  <text x="640" y="321" class="body"><tspan x="640" dy="0">100 GB; real-time</tspan><tspan x="640" dy="31">backup</tspan></text>
+  <text x="950" y="321" class="body"><tspan x="950" dy="0">Unlimited cloud</tspan><tspan x="950" dy="31">storage; media does</tspan><tspan x="950" dy="31">not expire; 2 GB per</tspan><tspan x="950" dy="31">file</tspan></text>
+  <text x="1260" y="321" class="body"><tspan x="1260" dy="0">Unlimited cloud</tspan><tspan x="1260" dy="31">storage; 4 GB upload</tspan><tspan x="1260" dy="31">limit per file</tspan></text>
+  <rect x="50" y="436" width="1500" height="115" fill="#FFFFFF"/>
+  <text x="70" y="467" class="label"><tspan x="70" dy="0">Switching phones</tspan></text>
+  <text x="330" y="467" class="body"><tspan x="330" dy="0">iOS ↔ Android: only 14</tspan><tspan x="330" dy="31">days of history</tspan></text>
+  <text x="640" y="467" class="body"><tspan x="640" dy="0">Full cross-platform</tspan><tspan x="640" dy="31">restore from paid</tspan><tspan x="640" dy="31">backup</tspan></text>
+  <text x="950" y="467" class="body"><tspan x="950" dy="0">Real-time cloud sync</tspan><tspan x="950" dy="31">on all platforms; sign</tspan><tspan x="950" dy="31">in on the new phone</tspan></text>
+  <text x="1260" y="467" class="body"><tspan x="1260" dy="0">Real-time cloud sync;</tspan><tspan x="1260" dy="31">multiple active devices</tspan></text>
+  <rect x="50" y="551" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="70" y="582" class="label"><tspan x="70" dy="0">Photo and video</tspan><tspan x="70" dy="31">quality</tspan></text>
+  <text x="330" y="582" class="body"><tspan x="330" dy="0">Compressed media;</tspan><tspan x="330" dy="31">album and video limits</tspan></text>
+  <text x="640" y="582" class="body"><tspan x="640" dy="0">Original quality; 100</tspan><tspan x="640" dy="31">videos per album and</tspan><tspan x="640" dy="31">1,000 albums total</tspan></text>
+  <text x="950" y="582" class="body"><tspan x="950" dy="0">Original quality at no</tspan><tspan x="950" dy="31">cost; no compression</tspan><tspan x="950" dy="31">or total item cap when</tspan><tspan x="950" dy="31">sent as files</tspan></text>
+  <text x="1260" y="582" class="body"><tspan x="1260" dy="0">Original quality;</tspan><tspan x="1260" dy="31">removes account-side</tspan><tspan x="1260" dy="31">download speed limits</tspan></text>
+  <rect x="50" y="697" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="728" class="label"><tspan x="70" dy="0">Editing sent</tspan><tspan x="70" dy="31">messages</tspan></text>
+  <text x="330" y="728" class="body"><tspan x="330" dy="0">Unavailable</tspan></text>
+  <text x="640" y="728" class="body"><tspan x="640" dy="0">Premium feature</tspan></text>
+  <text x="950" y="728" class="body"><tspan x="950" dy="0">Included for free</tspan></text>
+  <text x="1260" y="728" class="body"><tspan x="1260" dy="0">Supported</tspan></text>
+  <rect x="50" y="781" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="70" y="812" class="label"><tspan x="70" dy="0">Unsend or delete</tspan></text>
+  <text x="330" y="812" class="body"><tspan x="330" dy="0">Regular chats: 1 hour;</tspan><tspan x="330" dy="31">communities: 24 hours</tspan><tspan x="330" dy="31">, with notice</tspan></text>
+  <text x="640" y="812" class="body"><tspan x="640" dy="0">Regular chats: 7 days;</tspan><tspan x="640" dy="31">unread messages can</tspan><tspan x="640" dy="31">be removed silently;</tspan><tspan x="640" dy="31">communities: 24 hours</tspan></text>
+  <text x="950" y="812" class="body"><tspan x="950" dy="0">Delete for both sides</tspan><tspan x="950" dy="31">in private chats at any</tspan><tspan x="950" dy="31">time, without notice</tspan></text>
+  <text x="1260" y="812" class="body"><tspan x="1260" dy="0">Delete for both sides</tspan><tspan x="1260" dy="31">in private chats at any</tspan><tspan x="1260" dy="31">time, without notice</tspan></text>
+  <rect x="50" y="927" width="1500" height="84" fill="#FFFFFF"/>
+  <text x="70" y="958" class="label"><tspan x="70" dy="0">Silent messages</tspan></text>
+  <text x="330" y="958" class="body"><tspan x="330" dy="0">Unavailable</tspan></text>
+  <text x="640" y="958" class="body"><tspan x="640" dy="0">Premium feature</tspan></text>
+  <text x="950" y="958" class="body"><tspan x="950" dy="0">Included; press and</tspan><tspan x="950" dy="31">hold Send</tspan></text>
+  <text x="1260" y="958" class="body"><tspan x="1260" dy="0">Supported</tspan></text>
+  <rect x="50" y="1011" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="70" y="1042" class="label"><tspan x="70" dy="0">Scheduled</tspan><tspan x="70" dy="31">messages</tspan></text>
+  <text x="330" y="1042" class="body"><tspan x="330" dy="0">Free trial in LINE</tspan><tspan x="330" dy="31">Labs, expected</tspan><tspan x="330" dy="31">through late Jan 2027</tspan></text>
+  <text x="640" y="1042" class="body"><tspan x="640" dy="0">Premium feature after</tspan><tspan x="640" dy="31">the trial</tspan></text>
+  <text x="950" y="1042" class="body"><tspan x="950" dy="0">Included; send at a</tspan><tspan x="950" dy="31">set time or when the</tspan><tspan x="950" dy="31">recipient comes online</tspan></text>
+  <text x="1260" y="1042" class="body"><tspan x="1260" dy="0">Supported</tspan></text>
+  <rect x="50" y="1126" width="1500" height="146" fill="#FFFFFF"/>
+  <text x="70" y="1157" class="label"><tspan x="70" dy="0">Accounts and</tspan><tspan x="70" dy="31">profiles</tspan></text>
+  <text x="330" y="1157" class="body"><tspan x="330" dy="0">One profile; no native</tspan><tspan x="330" dy="31">second account on</tspan><tspan x="330" dy="31">mobile</tspan></text>
+  <text x="640" y="1157" class="body"><tspan x="640" dy="0">Up to 3 profiles on</tspan><tspan x="640" dy="31">one account, with</tspan><tspan x="640" dy="31">different names and</tspan><tspan x="640" dy="31">photos</tspan></text>
+  <text x="950" y="1157" class="body"><tspan x="950" dy="0">Switch between up to 3</tspan><tspan x="950" dy="31">separate accounts on</tspan><tspan x="950" dy="31">mobile</tspan></text>
+  <text x="1260" y="1157" class="body"><tspan x="1260" dy="0">More accounts and</tspan><tspan x="1260" dy="31">folders; up to 10</tspan><tspan x="1260" dy="31">public usernames</tspan></text>
+  <rect x="50" y="1272" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="70" y="1303" class="label"><tspan x="70" dy="0">Transcription and</tspan><tspan x="70" dy="31">translation</tspan></text>
+  <text x="330" y="1303" class="body"><tspan x="330" dy="0">No built-in</tspan><tspan x="330" dy="31">transcription found;</tspan><tspan x="330" dy="31">translation bot and</tspan><tspan x="330" dy="31">image translation</tspan></text>
+  <text x="640" y="1303" class="body"><tspan x="640" dy="0">No built-in</tspan><tspan x="640" dy="31">transcription or chat-</tspan><tspan x="640" dy="31">wide translation found</tspan></text>
+  <text x="950" y="1303" class="body"><tspan x="950" dy="0">Translate individual</tspan><tspan x="950" dy="31">messages; weekly</tspan><tspan x="950" dy="31">voice and video</tspan><tspan x="950" dy="31">transcription quota</tspan></text>
+  <text x="1260" y="1303" class="body"><tspan x="1260" dy="0">One-tap voice and</tspan><tspan x="1260" dy="31">video transcription;</tspan><tspan x="1260" dy="31">live translation of full</tspan><tspan x="1260" dy="31">chats and channels</tspan></text>
+  <rect x="50" y="1418" width="1500" height="177" fill="#FFFFFF"/>
+  <text x="70" y="1449" class="label"><tspan x="70" dy="0">Appearance and</tspan><tspan x="70" dy="31">effects</tspan></text>
+  <text x="330" y="1449" class="body"><tspan x="330" dy="0">Basic app icons, fonts</tspan><tspan x="330" dy="31">and chat wallpapers</tspan></text>
+  <text x="640" y="1449" class="body"><tspan x="640" dy="0">Special app icons and</tspan><tspan x="640" dy="31">member-only fonts</tspan></text>
+  <text x="950" y="1449" class="body"><tspan x="950" dy="0">Custom themes and</tspan><tspan x="950" dy="31">wallpapers; free</tspan><tspan x="950" dy="31">animated stickers</tspan></text>
+  <text x="1260" y="1449" class="body"><tspan x="1260" dy="0">Exclusive icons,</tspan><tspan x="1260" dy="31">animated profile</tspan><tspan x="1260" dy="31">pictures, badges,</tspan><tspan x="1260" dy="31">stickers and custom</tspan><tspan x="1260" dy="31">emoji</tspan></text>
+  <rect x="50" y="1595" width="1500" height="208" fill="#F1F7FC"/>
+  <text x="70" y="1626" class="label"><tspan x="70" dy="0">Ads and perks</tspan></text>
+  <text x="330" y="1626" class="body"><tspan x="330" dy="0">Ads on Home and in</tspan><tspan x="330" dy="31">chat list; no fixed</tspan><tspan x="330" dy="31">monthly rewards</tspan></text>
+  <text x="640" y="1626" class="body"><tspan x="640" dy="0">NT$250 in LINE Gift</tspan><tspan x="640" dy="31">coupons; shopping and</tspan><tspan x="640" dy="31">travel offers; 3 LINE</tspan><tspan x="640" dy="31">MUSIC tracks; some</tspan><tspan x="640" dy="31">chat list content may</tspan><tspan x="640" dy="31">remain</tspan></text>
+  <text x="950" y="1626" class="body"><tspan x="950" dy="0">No ads in private</tspan><tspan x="950" dy="31">chats or regular</tspan><tspan x="950" dy="31">groups; sponsored</tspan><tspan x="950" dy="31">messages in large</tspan><tspan x="950" dy="31">public channels</tspan></text>
+  <text x="1260" y="1626" class="body"><tspan x="1260" dy="0">Hide official</tspan><tspan x="1260" dy="31">sponsored messages;</tspan><tspan x="1260" dy="31">channel and group</tspan><tspan x="1260" dy="31">boosts</tspan></text>
+  <path d="M310 123V1803 M620 123V1803 M930 123V1803 M1240 123V1803" fill="none" stroke="#C5D7E5"/>
+  <text x="50" y="1855" class="section"><tspan x="50" dy="0">Key takeaways</tspan></text>
+  <rect x="50" y="1873" width="735" height="150" rx="14" fill="#DFF3E7"/>
+  <rect x="815" y="1873" width="735" height="150" rx="14" fill="#D9EDFF"/>
+  <text x="72" y="1908" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
+  <text x="837" y="1908" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
+  <text x="72" y="1939" class="body"><tspan x="72" dy="0">Original-quality media and full cross-platform</tspan><tspan x="72" dy="30">transfer are paid perks. NT$250 is split into coupons</tspan><tspan x="72" dy="30">with minimum spend.</tspan></text>
+  <text x="837" y="1939" class="body"><tspan x="837" dy="0">4 GB uploads, no free-tier transcription quota, live</tspan><tspan x="837" dy="30">chat translation and the option to hide sponsored</tspan><tspan x="837" dy="30">messages.</tspan></text>
+</svg>
