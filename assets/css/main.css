@@ -73,7 +73,10 @@ nav a { color: var(--ink); }
   padding: clamp(1.5rem, 5vw, 4.25rem);
   border-radius: 1.6rem;
 }
-.hero-logo { width: min(100%, 16rem); justify-self: center; }
+.hero-logo { width: min(100%, 23rem); justify-self: center; }
+@media (min-width: 64rem) {
+  .hero-logo { width: min(calc(100% + 3rem), 23rem); max-width: none; }
+}
 .eyebrow { color: var(--accent); font-weight: 750; margin-bottom: .55rem; }
 .lead { margin-block: 1rem 1.5rem; max-width: 36rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
@@ -148,8 +151,19 @@ pre { padding: 1rem; border-radius: .65rem; background: var(--canvas); white-spa
 
 @media (max-width: 40rem) {
   .hero, .cards { grid-template-columns: 1fr; }
-  .hero-logo { grid-row: 1; justify-self: start; width: 5rem; }
-  .header-inner { align-items: flex-start; flex-direction: column; }
+  .hero { gap: .75rem; margin-top: .75rem; padding: 1rem; }
+  .hero-logo { grid-row: 1; width: min(58%, 12rem); }
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .25rem .5rem;
+    padding-block: .4rem;
+  }
+  .header-inner > .brand { margin-inline-end: 0; gap: .4rem; font-size: .9rem; }
+  .brand img { width: 2rem; flex: 0 0 2rem; }
+  .header-inner > nav { grid-column: 1 / -1; gap: .25rem .85rem; font-size: .9rem; }
+  .language-picker { grid-column: 2; grid-row: 1; }
+  .language-picker summary { gap: .35rem; padding-inline: .5rem; font-size: .875rem; }
 }
 
 /* 重點摘要、常見問題、資料來源 */
