@@ -6,96 +6,147 @@
     .title { font-size: 42px; font-weight: 750; }
     .meta { font-size: 22px; fill: #47647B; }
     .label { font-size: 22px; font-weight: 700; }
-    .body { font-size: 22px; }
+    .body { font-size: 22px; fill: #334155; }
     .section { font-size: 28px; font-weight: 750; }
+    .heading { font-size: 22px; font-weight: 750; fill: #fff; }
+    .heading-dark { fill: #0F172A; }
+    .tone-blue, .tone-red { font-weight: 700; }
+    .tone-blue { fill: #0369A1; }
+    .tone-red { fill: #B91C1C; }
   </style>
-  <rect width="1600" height="2164" fill="#E8F1F9"/>
+  <defs>
+    <g id="status-check">
+      <circle cx="8" cy="8" r="7" fill="#DCFCE7"/>
+      <path d="m4.6 8 2.2 2.2 4.6-4.6" fill="none" stroke="#047857" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="status-cross">
+      <circle cx="8" cy="8" r="7" fill="#FEE2E2"/>
+      <path d="m5.5 5.5 5 5m0-5-5 5" fill="none" stroke="#B91C1C" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="status-pending">
+      <circle cx="8" cy="8" r="7" fill="#FEF3C7"/>
+      <path d="M5 3.9h6m-6 8.2h6M5.7 4v1c0 1.3 1.2 2.1 2.3 3-1.1.9-2.3 1.7-2.3 3v1m4.6-8v1c0 1.3-1.2 2.1-2.3 3 1.1.9 2.3 1.7 2.3 3v1" fill="none" stroke="#92400E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6.6 5.7h2.8L8 7zm0 5.6L8 9.9l1.4 1.4z" fill="#B45309"/>
+      <circle cx="8" cy="9" r=".38" fill="#B45309"/>
+    </g>
+  </defs>
+  <rect width="1600" height="2164" fill="#F8FAFC"/>
   <text x="50" y="64" class="title"><tspan x="50" dy="0">เปรียบเทียบ LINE กับ Telegram: ฟรีและ Premium</tspan></text>
   <text x="50" y="103" class="meta"><tspan x="50" dy="0">ราคาในไต้หวัน · ตรวจสอบข้อมูล 1 ธันวาคม 2026</tspan></text>
-  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
-  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
-  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
-  <text x="70" y="157" class="label"><tspan x="70" dy="0">ฟีเจอร์</tspan></text>
-  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE ฟรี</tspan></text>
-  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
-  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram ฟรี</tspan></text>
-  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <path d="M50 175v-40a12 12 0 0 1 12-12h248v52Z" fill="#1E293B"/>
+  <rect x="310" y="123" width="310" height="52" fill="#64748B"/>
+  <rect x="620" y="123" width="310" height="52" fill="#06C755"/>
+  <rect x="930" y="123" width="310" height="52" fill="#24A1DE"/>
+  <path d="M1240 123h298a12 12 0 0 1 12 12v40h-310Z" fill="#0284C7"/>
+  <text x="70" y="157" class="heading"><tspan x="70" dy="0">ฟีเจอร์</tspan></text>
+  <text x="330" y="157" class="heading"><tspan x="330" dy="0">LINE ฟรี</tspan></text>
+  <text x="640" y="157" class="heading heading-dark"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="heading heading-dark"><tspan x="950" dy="0">Telegram ฟรี</tspan></text>
+  <text x="1260" y="157" class="heading heading-dark"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
   <rect x="50" y="175" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="206" class="label"><tspan x="70" dy="0">ค่าบริการราย</tspan><tspan x="70" dy="31">เดือน</tspan></text>
-  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
   <text x="640" y="206" class="body"><tspan x="640" dy="0">NT$165/เดือน ฟรี</tspan><tspan x="640" dy="31">เดือนแรก</tspan></text>
-  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
-  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">ประมาณ NT$150–160</tspan><tspan x="1260" dy="31">/เดือน หรือ US$4.99</tspan><tspan x="1260" dy="31">ซื้อผ่านบอตทางการ</tspan><tspan x="1260" dy="31">ถูกกว่า</tspan></text>
-  <rect x="50" y="321" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
+  <text x="1260" y="206" class="body tone-blue"><tspan x="1260" dy="0">ประมาณ NT$150–160</tspan><tspan x="1260" dy="31">/เดือน หรือ US$4.99</tspan><tspan x="1260" dy="31">ซื้อผ่านบอตทางการ</tspan><tspan x="1260" dy="31">ถูกกว่า</tspan></text>
+  <rect x="50" y="321" width="1500" height="115" fill="#F8FAFC"/>
   <text x="70" y="352" class="label"><tspan x="70" dy="0">พื้นที่คลาวด์และ</tspan><tspan x="70" dy="31">ไฟล์</tspan></text>
   <text x="330" y="352" class="body"><tspan x="330" dy="0">สำรองข้อความพื้น</tspan><tspan x="330" dy="31">ฐาน รูปและไฟล์หมด</tspan><tspan x="330" dy="31">อายุ</tspan></text>
-  <text x="640" y="352" class="body"><tspan x="640" dy="0">100 GB สำรองข้อมูล</tspan><tspan x="640" dy="31">แบบเรียลไทม์</tspan></text>
-  <text x="950" y="352" class="body"><tspan x="950" dy="0">คลาวด์ไม่จำกัด สื่อ</tspan><tspan x="950" dy="31">ไม่หมดอายุ ไฟล์ละ 2</tspan><tspan x="950" dy="31">GB</tspan></text>
-  <text x="1260" y="352" class="body"><tspan x="1260" dy="0">คลาวด์ไม่จำกัด อัป</tspan><tspan x="1260" dy="31">โหลดไฟล์ละ 4 GB</tspan></text>
+  <text x="640" y="352" class="body tone-blue"><tspan x="640" dy="0">100 GB สำรองข้อมูล</tspan><tspan x="640" dy="31">แบบเรียลไทม์</tspan></text>
+  <text x="950" y="352" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">คลาวด์ไม่จำกัด สื่อ</tspan></tspan><tspan x="950" dy="31">ไม่หมดอายุ ไฟล์ละ 2</tspan><tspan x="950" dy="31">GB</tspan></text>
+  <text x="1260" y="352" class="body tone-blue"><tspan x="1260" dy="0">คลาวด์ไม่จำกัด อัป</tspan><tspan x="1260" dy="31">โหลดไฟล์ละ <tspan class="tone-red">4 GB</tspan></tspan></text>
   <rect x="50" y="436" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="467" class="label"><tspan x="70" dy="0">ย้ายเครื่องข้าม</tspan><tspan x="70" dy="31">ระบบ</tspan></text>
+  <use href="#status-cross" x="311" y="452" aria-hidden="true"/>
   <text x="330" y="467" class="body"><tspan x="330" dy="0">iOS ↔ Android เก็บ</tspan><tspan x="330" dy="31">ประวัติเพียง 14 วัน</tspan></text>
-  <text x="640" y="467" class="body"><tspan x="640" dy="0">กู้คืนประวัติทั้งหมด</tspan><tspan x="640" dy="31">ข้ามระบบผ่านข้อมูล</tspan><tspan x="640" dy="31">สำรองแบบเสียเงิน</tspan></text>
-  <text x="950" y="467" class="body"><tspan x="950" dy="0">ซิงก์คลาวด์แบบเรี</tspan><tspan x="950" dy="31">ยลไทม์ เข้าสู่ระบบ</tspan><tspan x="950" dy="31">บนเครื่องใหม่ได้</tspan><tspan x="950" dy="31">เลย</tspan></text>
-  <text x="1260" y="467" class="body"><tspan x="1260" dy="0">ซิงก์แบบเรียลไทม์</tspan><tspan x="1260" dy="31">ใช้หลายอุปกรณ์</tspan><tspan x="1260" dy="31">พร้อมกันได้</tspan></text>
-  <rect x="50" y="582" width="1500" height="146" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="452" aria-hidden="true"/>
+  <text x="640" y="467" class="body tone-blue"><tspan x="640" dy="0">กู้คืนประวัติทั้งหมด</tspan><tspan x="640" dy="31">ข้ามระบบผ่านข้อมูล</tspan><tspan x="640" dy="31">สำรองแบบเสียเงิน</tspan></text>
+  <use href="#status-check" x="931" y="452" aria-hidden="true"/>
+  <text x="950" y="467" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ซิงก์คลาวด์แบบเรี</tspan></tspan><tspan x="950" dy="31">ยลไทม์ เข้าสู่ระบบ</tspan><tspan x="950" dy="31">บนเครื่องใหม่ได้</tspan><tspan x="950" dy="31">เลย</tspan></text>
+  <use href="#status-check" x="1241" y="452" aria-hidden="true"/>
+  <text x="1260" y="467" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">ซิงก์แบบเรียลไทม์</tspan></tspan><tspan x="1260" dy="31">ใช้หลายอุปกรณ์</tspan><tspan x="1260" dy="31">พร้อมกันได้</tspan></text>
+  <rect x="50" y="582" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="613" class="label"><tspan x="70" dy="0">คุณภาพรูปและ</tspan><tspan x="70" dy="31">วิดีโอ</tspan></text>
   <text x="330" y="613" class="body"><tspan x="330" dy="0">บีบอัดสื่อ จำกัด</tspan><tspan x="330" dy="31">จำนวนอัลบั้มและ</tspan><tspan x="330" dy="31">วิดีโอ</tspan></text>
-  <text x="640" y="613" class="body"><tspan x="640" dy="0">คุณภาพต้นฉบับ วิดีโอ</tspan><tspan x="640" dy="31">100 รายการต่อ</tspan><tspan x="640" dy="31">อัลบั้ม สูงสุด 1,000</tspan><tspan x="640" dy="31">อัลบั้ม</tspan></text>
-  <text x="950" y="613" class="body"><tspan x="950" dy="0">ส่งเป็นไฟล์เพื่อคง</tspan><tspan x="950" dy="31">คุณภาพต้นฉบับได้ฟรี</tspan><tspan x="950" dy="31">ไม่จำกัดจำนวนรวม</tspan></text>
-  <text x="1260" y="613" class="body"><tspan x="1260" dy="0">คุณภาพต้นฉบับ ปลด</tspan><tspan x="1260" dy="31">ข้อจำกัดความเร็ว</tspan><tspan x="1260" dy="31">ดาวน์โหลดฝั่งบัญชี</tspan></text>
+  <use href="#status-check" x="621" y="598" aria-hidden="true"/>
+  <text x="640" y="613" class="body tone-blue"><tspan x="640" dy="0">คุณภาพต้นฉบับ วิดีโอ</tspan><tspan x="640" dy="31">100 รายการต่อ</tspan><tspan x="640" dy="31">อัลบั้ม สูงสุด 1,000</tspan><tspan x="640" dy="31">อัลบั้ม</tspan></text>
+  <use href="#status-check" x="931" y="598" aria-hidden="true"/>
+  <text x="950" y="613" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ส่งเป็นไฟล์เพื่อคง</tspan></tspan><tspan x="950" dy="31">คุณภาพต้นฉบับได้ฟรี</tspan><tspan x="950" dy="31">ไม่จำกัดจำนวนรวม</tspan></text>
+  <use href="#status-check" x="1241" y="598" aria-hidden="true"/>
+  <text x="1260" y="613" class="body tone-blue"><tspan x="1260" dy="0">คุณภาพต้นฉบับ ปลด</tspan><tspan x="1260" dy="31">ข้อจำกัดความเร็ว</tspan><tspan x="1260" dy="31">ดาวน์โหลดฝั่งบัญชี</tspan></text>
   <rect x="50" y="728" width="1500" height="84" fill="#FFFFFF"/>
   <text x="70" y="759" class="label"><tspan x="70" dy="0">แก้ไขข้อความที่</tspan><tspan x="70" dy="31">ส่งแล้ว</tspan></text>
+  <use href="#status-cross" x="311" y="744" aria-hidden="true"/>
   <text x="330" y="759" class="body"><tspan x="330" dy="0">ไม่รองรับ</tspan></text>
-  <text x="640" y="759" class="body"><tspan x="640" dy="0">ฟีเจอร์ Premium</tspan></text>
-  <text x="950" y="759" class="body"><tspan x="950" dy="0">ใช้ได้ฟรี</tspan></text>
-  <text x="1260" y="759" class="body"><tspan x="1260" dy="0">รองรับ</tspan></text>
-  <rect x="50" y="812" width="1500" height="177" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="744" aria-hidden="true"/>
+  <text x="640" y="759" class="body tone-blue"><tspan x="640" dy="0">ฟีเจอร์ Premium</tspan></text>
+  <use href="#status-check" x="931" y="744" aria-hidden="true"/>
+  <text x="950" y="759" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ใช้ได้ฟรี</tspan></tspan></text>
+  <use href="#status-check" x="1241" y="744" aria-hidden="true"/>
+  <text x="1260" y="759" class="body tone-blue"><tspan x="1260" dy="0">รองรับ</tspan></text>
+  <rect x="50" y="812" width="1500" height="177" fill="#F8FAFC"/>
   <text x="70" y="843" class="label"><tspan x="70" dy="0">ยกเลิกการส่ง</tspan><tspan x="70" dy="31">หรือลบข้อความ</tspan></text>
   <text x="330" y="843" class="body"><tspan x="330" dy="0">แชตทั่วไป 1 ชั่วโมง</tspan><tspan x="330" dy="31">ชุมชน 24 ชั่วโมง</tspan><tspan x="330" dy="31">พร้อมแจ้งเตือน</tspan></text>
-  <text x="640" y="843" class="body"><tspan x="640" dy="0">แชตทั่วไป 7 วัน</tspan><tspan x="640" dy="31">ข้อความที่ยังไม่อ่าน</tspan><tspan x="640" dy="31">ยกเลิกได้โดยไม่ทิ้ง</tspan><tspan x="640" dy="31">ร่องรอย ชุมชน 24</tspan><tspan x="640" dy="31">ชั่วโมง</tspan></text>
-  <text x="950" y="843" class="body"><tspan x="950" dy="0">แชตส่วนตัวลบให้ทั้ง</tspan><tspan x="950" dy="31">สองฝ่ายได้ทุกเวลา</tspan><tspan x="950" dy="31">โดยไม่แจ้งเตือน</tspan></text>
-  <text x="1260" y="843" class="body"><tspan x="1260" dy="0">แชตส่วนตัวลบให้ทั้ง</tspan><tspan x="1260" dy="31">สองฝ่ายได้ทุกเวลา</tspan><tspan x="1260" dy="31">โดยไม่แจ้งเตือน</tspan></text>
+  <use href="#status-check" x="621" y="828" aria-hidden="true"/>
+  <text x="640" y="843" class="body tone-blue"><tspan x="640" dy="0">แชตทั่วไป 7 วัน</tspan><tspan x="640" dy="31">ข้อความที่ยังไม่อ่าน</tspan><tspan x="640" dy="31">ยกเลิกได้โดยไม่ทิ้ง</tspan><tspan x="640" dy="31">ร่องรอย ชุมชน 24</tspan><tspan x="640" dy="31">ชั่วโมง</tspan></text>
+  <use href="#status-check" x="931" y="828" aria-hidden="true"/>
+  <text x="950" y="843" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">แชตส่วนตัวลบให้ทั้ง</tspan></tspan><tspan x="950" dy="31">สองฝ่ายได้ทุกเวลา</tspan><tspan x="950" dy="31">โดยไม่แจ้งเตือน</tspan></text>
+  <use href="#status-check" x="1241" y="828" aria-hidden="true"/>
+  <text x="1260" y="843" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">แชตส่วนตัวลบให้ทั้ง</tspan></tspan><tspan x="1260" dy="31">สองฝ่ายได้ทุกเวลา</tspan><tspan x="1260" dy="31">โดยไม่แจ้งเตือน</tspan></text>
   <rect x="50" y="989" width="1500" height="84" fill="#FFFFFF"/>
   <text x="70" y="1020" class="label"><tspan x="70" dy="0">ส่งข้อความแบบ</tspan><tspan x="70" dy="31">เงียบ</tspan></text>
+  <use href="#status-cross" x="311" y="1005" aria-hidden="true"/>
   <text x="330" y="1020" class="body"><tspan x="330" dy="0">ไม่รองรับ</tspan></text>
-  <text x="640" y="1020" class="body"><tspan x="640" dy="0">ฟีเจอร์ Premium</tspan></text>
-  <text x="950" y="1020" class="body"><tspan x="950" dy="0">ใช้ได้ฟรี กดปุ่มส่ง</tspan><tspan x="950" dy="31">ค้างไว้</tspan></text>
-  <text x="1260" y="1020" class="body"><tspan x="1260" dy="0">รองรับ</tspan></text>
-  <rect x="50" y="1073" width="1500" height="115" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="1005" aria-hidden="true"/>
+  <text x="640" y="1020" class="body tone-blue"><tspan x="640" dy="0">ฟีเจอร์ Premium</tspan></text>
+  <use href="#status-check" x="931" y="1005" aria-hidden="true"/>
+  <text x="950" y="1020" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ใช้ได้ฟรี กดปุ่มส่ง</tspan></tspan><tspan x="950" dy="31">ค้างไว้</tspan></text>
+  <use href="#status-check" x="1241" y="1005" aria-hidden="true"/>
+  <text x="1260" y="1020" class="body tone-blue"><tspan x="1260" dy="0">รองรับ</tspan></text>
+  <rect x="50" y="1073" width="1500" height="115" fill="#F8FAFC"/>
   <text x="70" y="1104" class="label"><tspan x="70" dy="0">ตั้งเวลาส่ง</tspan><tspan x="70" dy="31">ข้อความ</tspan></text>
-  <text x="330" y="1104" class="body"><tspan x="330" dy="0">ทดลองฟรีใน LINE</tspan><tspan x="330" dy="31">Labs คาดว่าถึงปลาย</tspan><tspan x="330" dy="31">เดือนมกราคม 2027</tspan></text>
+  <text x="330" y="1104" class="body tone-blue"><tspan x="330" dy="0">ทดลองฟรีใน LINE</tspan><tspan x="330" dy="31">Labs คาดว่าถึงปลาย</tspan><tspan x="330" dy="31">เดือนมกราคม 2027</tspan></text>
+  <use href="#status-pending" x="621" y="1089" aria-hidden="true"/>
   <text x="640" y="1104" class="body"><tspan x="640" dy="0">สำหรับ Premium หลัง</tspan><tspan x="640" dy="31">หมดช่วงทดลอง</tspan></text>
-  <text x="950" y="1104" class="body"><tspan x="950" dy="0">ใช้ฟรี ส่งตามเวลาที่</tspan><tspan x="950" dy="31">ตั้งหรือเมื่อผู้รับ</tspan><tspan x="950" dy="31">ออนไลน์</tspan></text>
-  <text x="1260" y="1104" class="body"><tspan x="1260" dy="0">รองรับ</tspan></text>
+  <use href="#status-check" x="931" y="1089" aria-hidden="true"/>
+  <text x="950" y="1104" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ใช้ฟรี ส่งตามเวลาที่</tspan></tspan><tspan x="950" dy="31">ตั้งหรือเมื่อผู้รับ</tspan><tspan x="950" dy="31">ออนไลน์</tspan></text>
+  <use href="#status-check" x="1241" y="1089" aria-hidden="true"/>
+  <text x="1260" y="1104" class="body tone-blue"><tspan x="1260" dy="0">รองรับ</tspan></text>
   <rect x="50" y="1188" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="1219" class="label"><tspan x="70" dy="0">บัญชีและ</tspan><tspan x="70" dy="31">โปรไฟล์</tspan></text>
   <text x="330" y="1219" class="body"><tspan x="330" dy="0">โปรไฟล์เดียว แอป</tspan><tspan x="330" dy="31">มือถือไม่รองรับบัญชี</tspan><tspan x="330" dy="31">ที่สองในตัว</tspan></text>
-  <text x="640" y="1219" class="body"><tspan x="640" dy="0">สูงสุด 3 โปรไฟล์ต่อ</tspan><tspan x="640" dy="31">บัญชี แยกชื่อและรูป</tspan><tspan x="640" dy="31">ได้</tspan></text>
-  <text x="950" y="1219" class="body"><tspan x="950" dy="0">สลับได้สูงสุด 3 บัญชี</tspan><tspan x="950" dy="31">แยกกันในมือถือ</tspan></text>
-  <text x="1260" y="1219" class="body"><tspan x="1260" dy="0">เพิ่มจำนวนบัญชีและ</tspan><tspan x="1260" dy="31">โฟลเดอร์ ชื่อผู้ใช้</tspan><tspan x="1260" dy="31">สาธารณะสูงสุด 10</tspan><tspan x="1260" dy="31">ชื่อ</tspan></text>
-  <rect x="50" y="1334" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="640" y="1219" class="body tone-blue"><tspan x="640" dy="0">สูงสุด 3 โปรไฟล์ต่อ</tspan><tspan x="640" dy="31">บัญชี แยกชื่อและรูป</tspan><tspan x="640" dy="31">ได้</tspan></text>
+  <use href="#status-check" x="931" y="1204" aria-hidden="true"/>
+  <text x="950" y="1219" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">สลับได้สูงสุด 3 บัญชี</tspan></tspan><tspan x="950" dy="31">แยกกันในมือถือ</tspan></text>
+  <use href="#status-check" x="1241" y="1204" aria-hidden="true"/>
+  <text x="1260" y="1219" class="body tone-blue"><tspan x="1260" dy="0">เพิ่มจำนวนบัญชีและ</tspan><tspan x="1260" dy="31">โฟลเดอร์ ชื่อผู้ใช้</tspan><tspan x="1260" dy="31">สาธารณะสูงสุด 10</tspan><tspan x="1260" dy="31">ชื่อ</tspan></text>
+  <rect x="50" y="1334" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="1365" class="label"><tspan x="70" dy="0">ถอดเสียงและ</tspan><tspan x="70" dy="31">แปลภาษา</tspan></text>
+  <use href="#status-cross" x="311" y="1350" aria-hidden="true"/>
   <text x="330" y="1365" class="body"><tspan x="330" dy="0">ไม่พบการถอดเสียง</tspan><tspan x="330" dy="31">ในตัว มีบอตแปลและ</tspan><tspan x="330" dy="31">แปลข้อความในภาพ</tspan></text>
+  <use href="#status-cross" x="621" y="1350" aria-hidden="true"/>
   <text x="640" y="1365" class="body"><tspan x="640" dy="0">ไม่พบการถอดเสียง</tspan><tspan x="640" dy="31">ในตัวหรือการแปล</tspan><tspan x="640" dy="31">ทั้งแชต</tspan></text>
-  <text x="950" y="1365" class="body"><tspan x="950" dy="0">แปลทีละข้อความ มี</tspan><tspan x="950" dy="31">โควตารายสัปดาห์</tspan><tspan x="950" dy="31">สำหรับถอดเสียง</tspan><tspan x="950" dy="31">และวิดีโอ</tspan></text>
-  <text x="1260" y="1365" class="body"><tspan x="1260" dy="0">ถอดเสียงและวิดีโอ</tspan><tspan x="1260" dy="31">ได้ในแตะเดียว แปล</tspan><tspan x="1260" dy="31">ทั้งแชตและช่องแบบ</tspan><tspan x="1260" dy="31">เรียลไทม์</tspan></text>
+  <text x="950" y="1365" class="body tone-blue"><tspan x="950" dy="0">แปลทีละข้อความ มี</tspan><tspan x="950" dy="31">โควตารายสัปดาห์</tspan><tspan x="950" dy="31">สำหรับถอดเสียง</tspan><tspan x="950" dy="31">และวิดีโอ</tspan></text>
+  <use href="#status-check" x="1241" y="1350" aria-hidden="true"/>
+  <use href="#status-check" x="1241" y="1381" aria-hidden="true"/>
+  <text x="1260" y="1365" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">ถอดเสียงและวิดีโอ</tspan></tspan><tspan x="1260" dy="31">ได้ในแตะเดียว แปล</tspan><tspan x="1260" dy="31">ทั้งแชตและช่องแบบ</tspan><tspan x="1260" dy="31">เรียลไทม์</tspan></text>
   <rect x="50" y="1480" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="1511" class="label"><tspan x="70" dy="0">หน้าตาและ</tspan><tspan x="70" dy="31">เอฟเฟกต์</tspan></text>
   <text x="330" y="1511" class="body"><tspan x="330" dy="0">เปลี่ยนไอคอน ฟอนต์</tspan><tspan x="330" dy="31">และพื้นหลังแชตพื้น</tspan><tspan x="330" dy="31">ฐาน</tspan></text>
-  <text x="640" y="1511" class="body"><tspan x="640" dy="0">ไอคอนดีไซน์พิเศษ</tspan><tspan x="640" dy="31">และฟอนต์สำหรับ</tspan><tspan x="640" dy="31">สมาชิก</tspan></text>
-  <text x="950" y="1511" class="body"><tspan x="950" dy="0">ปรับธีมและพื้นหลัง</tspan><tspan x="950" dy="31">ได้ มีสติกเกอร์</tspan><tspan x="950" dy="31">เคลื่อนไหวฟรี</tspan></text>
-  <text x="1260" y="1511" class="body"><tspan x="1260" dy="0">ไอคอน รูปโปรไฟล์</tspan><tspan x="1260" dy="31">เคลื่อนไหว ป้าย สติ</tspan><tspan x="1260" dy="31">กเกอร์ และอีโมจิ</tspan><tspan x="1260" dy="31">พิเศษ</tspan></text>
-  <rect x="50" y="1626" width="1500" height="270" fill="#F1F7FC"/>
+  <text x="640" y="1511" class="body tone-blue"><tspan x="640" dy="0">ไอคอนดีไซน์พิเศษ</tspan><tspan x="640" dy="31">และฟอนต์สำหรับ</tspan><tspan x="640" dy="31">สมาชิก</tspan></text>
+  <text x="950" y="1511" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ปรับธีมและพื้นหลัง</tspan></tspan><tspan x="950" dy="31">ได้ มีสติกเกอร์</tspan><tspan x="950" dy="31">เคลื่อนไหวฟรี</tspan></text>
+  <text x="1260" y="1511" class="body tone-blue"><tspan x="1260" dy="0">ไอคอน รูปโปรไฟล์</tspan><tspan x="1260" dy="31">เคลื่อนไหว ป้าย สติ</tspan><tspan x="1260" dy="31">กเกอร์ และอีโมจิ</tspan><tspan x="1260" dy="31">พิเศษ</tspan></text>
+  <rect x="50" y="1626" width="1500" height="270" fill="#F8FAFC"/>
   <text x="70" y="1657" class="label"><tspan x="70" dy="0">โฆษณาและสิทธิ</tspan><tspan x="70" dy="31">พิเศษ</tspan></text>
   <text x="330" y="1657" class="body"><tspan x="330" dy="0">มีโฆษณาในหน้าแรก</tspan><tspan x="330" dy="31">และรายการแชต</tspan><tspan x="330" dy="31">ไม่มีรางวัลราย</tspan><tspan x="330" dy="31">เดือนประจำ</tspan></text>
-  <text x="640" y="1657" class="body"><tspan x="640" dy="0">คูปอง LINE Gift</tspan><tspan x="640" dy="31">มูลค่า NT$250 โปร</tspan><tspan x="640" dy="31">ช้อปและท่องเที่ยว</tspan><tspan x="640" dy="31">เลือกเพลง LINE</tspan><tspan x="640" dy="31">MUSIC 3 เพลง</tspan><tspan x="640" dy="31">รายการแชตอาจยัง</tspan><tspan x="640" dy="31">แสดงเนื้อหาบาง</tspan><tspan x="640" dy="31">ส่วน</tspan></text>
-  <text x="950" y="1657" class="body"><tspan x="950" dy="0">ไม่มีโฆษณาในแชต</tspan><tspan x="950" dy="31">ส่วนตัวและกลุ่ม</tspan><tspan x="950" dy="31">ทั่วไป มีข้อความส</tspan><tspan x="950" dy="31">ปอนเซอร์ในช่อง</tspan><tspan x="950" dy="31">สาธารณะขนาดใหญ่</tspan></text>
-  <text x="1260" y="1657" class="body"><tspan x="1260" dy="0">ซ่อนข้อความสปอน</tspan><tspan x="1260" dy="31">เซอร์ทางการและ</tspan><tspan x="1260" dy="31">บูสต์ช่องหรือกลุ่มได้</tspan></text>
+  <text x="640" y="1657" class="body tone-blue"><tspan x="640" dy="0">คูปอง LINE Gift</tspan><tspan x="640" dy="31">มูลค่า NT$250 โปร</tspan><tspan x="640" dy="31">ช้อปและท่องเที่ยว</tspan><tspan x="640" dy="31">เลือกเพลง LINE</tspan><tspan x="640" dy="31">MUSIC 3 เพลง</tspan><tspan x="640" dy="31">รายการแชตอาจยัง</tspan><tspan x="640" dy="31">แสดงเนื้อหาบาง</tspan><tspan x="640" dy="31">ส่วน</tspan></text>
+  <text x="950" y="1657" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ไม่มีโฆษณาในแชต</tspan></tspan><tspan x="950" dy="31">ส่วนตัวและกลุ่ม</tspan><tspan x="950" dy="31">ทั่วไป มีข้อความส</tspan><tspan x="950" dy="31">ปอนเซอร์ในช่อง</tspan><tspan x="950" dy="31">สาธารณะขนาดใหญ่</tspan></text>
+  <use href="#status-check" x="1241" y="1642" aria-hidden="true"/>
+  <text x="1260" y="1657" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">ซ่อนข้อความสปอน</tspan></tspan><tspan x="1260" dy="31">เซอร์ทางการและ</tspan><tspan x="1260" dy="31">บูสต์ช่องหรือกลุ่มได้</tspan></text>
   <path d="M310 123V1896 M620 123V1896 M930 123V1896 M1240 123V1896" fill="none" stroke="#C5D7E5"/>
   <text x="50" y="1948" class="section"><tspan x="50" dy="0">สรุปความแตกต่าง</tspan></text>
-  <rect x="50" y="1966" width="735" height="150" rx="14" fill="#DFF3E7"/>
-  <rect x="815" y="1966" width="735" height="150" rx="14" fill="#D9EDFF"/>
+  <rect x="50" y="1966" width="735" height="150" rx="14" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <rect x="815" y="1966" width="735" height="150" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
   <text x="72" y="2001" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
   <text x="837" y="2001" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
   <text x="72" y="2032" class="body"><tspan x="72" dy="0">คุณภาพต้นฉบับและการย้ายประวัติข้ามระบบทั้งหมด</tspan><tspan x="72" dy="30">เป็นสิทธิ์แบบชำระเงิน คูปอง NT$250 แบ่งหลายใบ</tspan><tspan x="72" dy="30">และมียอดซื้อขั้นต่ำ</tspan></text>

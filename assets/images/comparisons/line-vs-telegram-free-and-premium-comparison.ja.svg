@@ -6,96 +6,147 @@
     .title { font-size: 42px; font-weight: 750; }
     .meta { font-size: 22px; fill: #47647B; }
     .label { font-size: 22px; font-weight: 700; }
-    .body { font-size: 22px; }
+    .body { font-size: 22px; fill: #334155; }
     .section { font-size: 28px; font-weight: 750; }
+    .heading { font-size: 22px; font-weight: 750; fill: #fff; }
+    .heading-dark { fill: #0F172A; }
+    .tone-blue, .tone-red { font-weight: 700; }
+    .tone-blue { fill: #0369A1; }
+    .tone-red { fill: #B91C1C; }
   </style>
-  <rect width="1600" height="1798" fill="#E8F1F9"/>
+  <defs>
+    <g id="status-check">
+      <circle cx="8" cy="8" r="7" fill="#DCFCE7"/>
+      <path d="m4.6 8 2.2 2.2 4.6-4.6" fill="none" stroke="#047857" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="status-cross">
+      <circle cx="8" cy="8" r="7" fill="#FEE2E2"/>
+      <path d="m5.5 5.5 5 5m0-5-5 5" fill="none" stroke="#B91C1C" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="status-pending">
+      <circle cx="8" cy="8" r="7" fill="#FEF3C7"/>
+      <path d="M5 3.9h6m-6 8.2h6M5.7 4v1c0 1.3 1.2 2.1 2.3 3-1.1.9-2.3 1.7-2.3 3v1m4.6-8v1c0 1.3-1.2 2.1-2.3 3 1.1.9 2.3 1.7 2.3 3v1" fill="none" stroke="#92400E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6.6 5.7h2.8L8 7zm0 5.6L8 9.9l1.4 1.4z" fill="#B45309"/>
+      <circle cx="8" cy="9" r=".38" fill="#B45309"/>
+    </g>
+  </defs>
+  <rect width="1600" height="1798" fill="#F8FAFC"/>
   <text x="50" y="64" class="title"><tspan x="50" dy="0">LINEとTelegramを比較：無料版とPremium</tspan></text>
   <text x="50" y="103" class="meta"><tspan x="50" dy="0">台湾での料金・2026年12月1日確認</tspan></text>
-  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
-  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
-  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
-  <text x="70" y="157" class="label"><tspan x="70" dy="0">比較項目</tspan></text>
-  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE 無料版</tspan></text>
-  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
-  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram 無料版</tspan></text>
-  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <path d="M50 175v-40a12 12 0 0 1 12-12h248v52Z" fill="#1E293B"/>
+  <rect x="310" y="123" width="310" height="52" fill="#64748B"/>
+  <rect x="620" y="123" width="310" height="52" fill="#06C755"/>
+  <rect x="930" y="123" width="310" height="52" fill="#24A1DE"/>
+  <path d="M1240 123h298a12 12 0 0 1 12 12v40h-310Z" fill="#0284C7"/>
+  <text x="70" y="157" class="heading"><tspan x="70" dy="0">比較項目</tspan></text>
+  <text x="330" y="157" class="heading"><tspan x="330" dy="0">LINE 無料版</tspan></text>
+  <text x="640" y="157" class="heading heading-dark"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="heading heading-dark"><tspan x="950" dy="0">Telegram 無料版</tspan></text>
+  <text x="1260" y="157" class="heading heading-dark"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
   <rect x="50" y="175" width="1500" height="115" fill="#FFFFFF"/>
   <text x="70" y="206" class="label"><tspan x="70" dy="0">月額料金</tspan></text>
-  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
   <text x="640" y="206" class="body"><tspan x="640" dy="0">月額NT$165、初月無料</tspan></text>
-  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
-  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">月額約NT$150〜160（US</tspan><tspan x="1260" dy="31">$4.99、公式ボット経由は</tspan><tspan x="1260" dy="31">割安）</tspan></text>
-  <rect x="50" y="290" width="1500" height="115" fill="#F1F7FC"/>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
+  <text x="1260" y="206" class="body tone-blue"><tspan x="1260" dy="0">月額約NT$150〜160（US</tspan><tspan x="1260" dy="31">$4.99、公式ボット経由は</tspan><tspan x="1260" dy="31">割安）</tspan></text>
+  <rect x="50" y="290" width="1500" height="115" fill="#F8FAFC"/>
   <text x="70" y="321" class="label"><tspan x="70" dy="0">クラウド容量とファ</tspan><tspan x="70" dy="31">イル</tspan></text>
   <text x="330" y="321" class="body"><tspan x="330" dy="0">テキストのみ基本バックア</tspan><tspan x="330" dy="31">ップ。写真やファイルは期</tspan><tspan x="330" dy="31">限切れになる</tspan></text>
-  <text x="640" y="321" class="body"><tspan x="640" dy="0">100 GB、リアルタイムバ</tspan><tspan x="640" dy="31">ックアップ</tspan></text>
-  <text x="950" y="321" class="body"><tspan x="950" dy="0">容量無制限。メディアは期</tspan><tspan x="950" dy="31">限なし、1ファイル2 GBま</tspan><tspan x="950" dy="31">で</tspan></text>
-  <text x="1260" y="321" class="body"><tspan x="1260" dy="0">容量無制限。1ファイル4</tspan><tspan x="1260" dy="31">GBまでアップロード可能</tspan></text>
+  <text x="640" y="321" class="body tone-blue"><tspan x="640" dy="0">100 GB、リアルタイムバ</tspan><tspan x="640" dy="31">ックアップ</tspan></text>
+  <text x="950" y="321" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">容量無制限。メディアは期</tspan></tspan><tspan x="950" dy="31">限なし、1ファイル2 GBま</tspan><tspan x="950" dy="31">で</tspan></text>
+  <text x="1260" y="321" class="body tone-blue"><tspan x="1260" dy="0">容量無制限。1ファイル</tspan><tspan x="1260" dy="31"><tspan class="tone-red">4 GB</tspan>までアップロード可能</tspan></text>
   <rect x="50" y="405" width="1500" height="115" fill="#FFFFFF"/>
   <text x="70" y="436" class="label"><tspan x="70" dy="0">機種変更・OS間の移</tspan><tspan x="70" dy="31">行</tspan></text>
+  <use href="#status-cross" x="311" y="421" aria-hidden="true"/>
   <text x="330" y="436" class="body"><tspan x="330" dy="0">iOSとAndroid間では直近</tspan><tspan x="330" dy="31">14日分のみ</tspan></text>
-  <text x="640" y="436" class="body"><tspan x="640" dy="0">有料バックアップからOS</tspan><tspan x="640" dy="31">をまたいで全履歴を復元</tspan></text>
-  <text x="950" y="436" class="body"><tspan x="950" dy="0">全端末でリアルタイム同期</tspan><tspan x="950" dy="31">。新端末でログインすれば</tspan><tspan x="950" dy="31">引き継げる</tspan></text>
-  <text x="1260" y="436" class="body"><tspan x="1260" dy="0">リアルタイム同期、複数端</tspan><tspan x="1260" dy="31">末で同時利用可能</tspan></text>
-  <rect x="50" y="520" width="1500" height="115" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="421" aria-hidden="true"/>
+  <text x="640" y="436" class="body tone-blue"><tspan x="640" dy="0">有料バックアップからOS</tspan><tspan x="640" dy="31">をまたいで全履歴を復元</tspan></text>
+  <use href="#status-check" x="931" y="421" aria-hidden="true"/>
+  <text x="950" y="436" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">全端末でリアルタイム同期</tspan></tspan><tspan x="950" dy="31">。新端末でログインすれば</tspan><tspan x="950" dy="31">引き継げる</tspan></text>
+  <use href="#status-check" x="1241" y="421" aria-hidden="true"/>
+  <text x="1260" y="436" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">リアルタイム同期、複数端</tspan></tspan><tspan x="1260" dy="31">末で同時利用可能</tspan></text>
+  <rect x="50" y="520" width="1500" height="115" fill="#F8FAFC"/>
   <text x="70" y="551" class="label"><tspan x="70" dy="0">写真・動画の画質</tspan></text>
   <text x="330" y="551" class="body"><tspan x="330" dy="0">圧縮あり。アルバムと動画</tspan><tspan x="330" dy="31">の件数に上限</tspan></text>
-  <text x="640" y="551" class="body"><tspan x="640" dy="0">オリジナル画質。1アルバ</tspan><tspan x="640" dy="31">ムにつき動画100本、アル</tspan><tspan x="640" dy="31">バムは合計1,000件まで</tspan></text>
-  <text x="950" y="551" class="body"><tspan x="950" dy="0">ファイルとして送れば無料</tspan><tspan x="950" dy="31">で元画質を維持。総件数の</tspan><tspan x="950" dy="31">上限なし</tspan></text>
-  <text x="1260" y="551" class="body"><tspan x="1260" dy="0">元画質で送信、アカウント</tspan><tspan x="1260" dy="31">側のダウンロード速度制限</tspan><tspan x="1260" dy="31">を解除</tspan></text>
+  <use href="#status-check" x="621" y="536" aria-hidden="true"/>
+  <text x="640" y="551" class="body tone-blue"><tspan x="640" dy="0">オリジナル画質。1アルバ</tspan><tspan x="640" dy="31">ムにつき動画100本、アル</tspan><tspan x="640" dy="31">バムは合計1,000件まで</tspan></text>
+  <use href="#status-check" x="931" y="536" aria-hidden="true"/>
+  <text x="950" y="551" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">ファイルとして送れば無料</tspan></tspan><tspan x="950" dy="31">で元画質を維持。総件数の</tspan><tspan x="950" dy="31">上限なし</tspan></text>
+  <use href="#status-check" x="1241" y="536" aria-hidden="true"/>
+  <text x="1260" y="551" class="body tone-blue"><tspan x="1260" dy="0">元画質で送信、アカウント</tspan><tspan x="1260" dy="31">側のダウンロード速度制限</tspan><tspan x="1260" dy="31">を解除</tspan></text>
   <rect x="50" y="635" width="1500" height="84" fill="#FFFFFF"/>
   <text x="70" y="666" class="label"><tspan x="70" dy="0">送信済みメッセージ</tspan><tspan x="70" dy="31">の編集</tspan></text>
+  <use href="#status-cross" x="311" y="651" aria-hidden="true"/>
   <text x="330" y="666" class="body"><tspan x="330" dy="0">非対応</tspan></text>
-  <text x="640" y="666" class="body"><tspan x="640" dy="0">Premium限定</tspan></text>
-  <text x="950" y="666" class="body"><tspan x="950" dy="0">無料で利用可能</tspan></text>
-  <text x="1260" y="666" class="body"><tspan x="1260" dy="0">対応</tspan></text>
-  <rect x="50" y="719" width="1500" height="146" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="651" aria-hidden="true"/>
+  <text x="640" y="666" class="body tone-blue"><tspan x="640" dy="0">Premium限定</tspan></text>
+  <use href="#status-check" x="931" y="651" aria-hidden="true"/>
+  <text x="950" y="666" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">無料で利用可能</tspan></tspan></text>
+  <use href="#status-check" x="1241" y="651" aria-hidden="true"/>
+  <text x="1260" y="666" class="body tone-blue"><tspan x="1260" dy="0">対応</tspan></text>
+  <rect x="50" y="719" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="750" class="label"><tspan x="70" dy="0">送信取消・削除</tspan></text>
   <text x="330" y="750" class="body"><tspan x="330" dy="0">通常トークは1時間以内、</tspan><tspan x="330" dy="31">オープンチャットは24時</tspan><tspan x="330" dy="31">間以内。取消表示あり</tspan></text>
-  <text x="640" y="750" class="body"><tspan x="640" dy="0">通常トークは7日以内。未</tspan><tspan x="640" dy="31">読なら通知なしで取消可能</tspan><tspan x="640" dy="31">。オープンチャットは24</tspan><tspan x="640" dy="31">時間以内</tspan></text>
-  <text x="950" y="750" class="body"><tspan x="950" dy="0">個別チャットでは期限なし</tspan><tspan x="950" dy="31">で双方から削除可能。削除</tspan><tspan x="950" dy="31">表示なし</tspan></text>
-  <text x="1260" y="750" class="body"><tspan x="1260" dy="0">個別チャットでは期限なし</tspan><tspan x="1260" dy="31">で双方から削除可能。削除</tspan><tspan x="1260" dy="31">表示なし</tspan></text>
+  <use href="#status-check" x="621" y="735" aria-hidden="true"/>
+  <text x="640" y="750" class="body tone-blue"><tspan x="640" dy="0">通常トークは7日以内。未</tspan><tspan x="640" dy="31">読なら通知なしで取消可能</tspan><tspan x="640" dy="31">。オープンチャットは24</tspan><tspan x="640" dy="31">時間以内</tspan></text>
+  <use href="#status-check" x="931" y="735" aria-hidden="true"/>
+  <text x="950" y="750" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">個別チャットでは期限なし</tspan></tspan><tspan x="950" dy="31">で双方から削除可能。削除</tspan><tspan x="950" dy="31">表示なし</tspan></text>
+  <use href="#status-check" x="1241" y="735" aria-hidden="true"/>
+  <text x="1260" y="750" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">個別チャットでは期限なし</tspan></tspan><tspan x="1260" dy="31">で双方から削除可能。削除</tspan><tspan x="1260" dy="31">表示なし</tspan></text>
   <rect x="50" y="865" width="1500" height="58" fill="#FFFFFF"/>
   <text x="70" y="896" class="label"><tspan x="70" dy="0">通知音なしで送信</tspan></text>
+  <use href="#status-cross" x="311" y="881" aria-hidden="true"/>
   <text x="330" y="896" class="body"><tspan x="330" dy="0">非対応</tspan></text>
-  <text x="640" y="896" class="body"><tspan x="640" dy="0">Premium限定</tspan></text>
-  <text x="950" y="896" class="body"><tspan x="950" dy="0">無料。送信ボタンを長押し</tspan></text>
-  <text x="1260" y="896" class="body"><tspan x="1260" dy="0">対応</tspan></text>
-  <rect x="50" y="923" width="1500" height="84" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="881" aria-hidden="true"/>
+  <text x="640" y="896" class="body tone-blue"><tspan x="640" dy="0">Premium限定</tspan></text>
+  <use href="#status-check" x="931" y="881" aria-hidden="true"/>
+  <text x="950" y="896" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">無料。送信ボタンを長押し</tspan></tspan></text>
+  <use href="#status-check" x="1241" y="881" aria-hidden="true"/>
+  <text x="1260" y="896" class="body tone-blue"><tspan x="1260" dy="0">対応</tspan></text>
+  <rect x="50" y="923" width="1500" height="84" fill="#F8FAFC"/>
   <text x="70" y="954" class="label"><tspan x="70" dy="0">予約送信</tspan></text>
-  <text x="330" y="954" class="body"><tspan x="330" dy="0">LINE Labsで無料試用、2</tspan><tspan x="330" dy="31">027年1月下旬までの予定</tspan></text>
+  <text x="330" y="954" class="body tone-blue"><tspan x="330" dy="0">LINE Labsで無料試用、2</tspan><tspan x="330" dy="31">027年1月下旬までの予定</tspan></text>
+  <use href="#status-pending" x="621" y="939" aria-hidden="true"/>
   <text x="640" y="954" class="body"><tspan x="640" dy="0">試用終了後はPremium限定</tspan></text>
-  <text x="950" y="954" class="body"><tspan x="950" dy="0">無料。日時指定または相手</tspan><tspan x="950" dy="31">のオンライン時に送信</tspan></text>
-  <text x="1260" y="954" class="body"><tspan x="1260" dy="0">対応</tspan></text>
+  <use href="#status-check" x="931" y="939" aria-hidden="true"/>
+  <text x="950" y="954" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">無料。日時指定または相手</tspan></tspan><tspan x="950" dy="31">のオンライン時に送信</tspan></text>
+  <use href="#status-check" x="1241" y="939" aria-hidden="true"/>
+  <text x="1260" y="954" class="body tone-blue"><tspan x="1260" dy="0">対応</tspan></text>
   <rect x="50" y="1007" width="1500" height="115" fill="#FFFFFF"/>
   <text x="70" y="1038" class="label"><tspan x="70" dy="0">アカウントとプロフ</tspan><tspan x="70" dy="31">ィール</tspan></text>
   <text x="330" y="1038" class="body"><tspan x="330" dy="0">プロフィール1件。スマホ</tspan><tspan x="330" dy="31">版に複数アカウント機能な</tspan><tspan x="330" dy="31">し</tspan></text>
-  <text x="640" y="1038" class="body"><tspan x="640" dy="0">1アカウントで名前や写真</tspan><tspan x="640" dy="31">が異なるプロフィールを最</tspan><tspan x="640" dy="31">大3件</tspan></text>
-  <text x="950" y="1038" class="body"><tspan x="950" dy="0">スマホ版で独立したアカウ</tspan><tspan x="950" dy="31">ントを最大3件切り替え</tspan></text>
-  <text x="1260" y="1038" class="body"><tspan x="1260" dy="0">アカウントとフォルダーの</tspan><tspan x="1260" dy="31">上限拡大。公開ユーザー名</tspan><tspan x="1260" dy="31">は最大10件</tspan></text>
-  <rect x="50" y="1122" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="640" y="1038" class="body tone-blue"><tspan x="640" dy="0">1アカウントで名前や写真</tspan><tspan x="640" dy="31">が異なるプロフィールを最</tspan><tspan x="640" dy="31">大3件</tspan></text>
+  <use href="#status-check" x="931" y="1023" aria-hidden="true"/>
+  <text x="950" y="1038" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">スマホ版で独立したアカウ</tspan></tspan><tspan x="950" dy="31">ントを最大3件切り替え</tspan></text>
+  <use href="#status-check" x="1241" y="1023" aria-hidden="true"/>
+  <text x="1260" y="1038" class="body tone-blue"><tspan x="1260" dy="0">アカウントとフォルダーの</tspan><tspan x="1260" dy="31">上限拡大。公開ユーザー名</tspan><tspan x="1260" dy="31">は最大10件</tspan></text>
+  <rect x="50" y="1122" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="1153" class="label"><tspan x="70" dy="0">文字起こし・翻訳</tspan></text>
+  <use href="#status-cross" x="311" y="1138" aria-hidden="true"/>
   <text x="330" y="1153" class="body"><tspan x="330" dy="0">標準の文字起こしは確認で</tspan><tspan x="330" dy="31">きず。翻訳ボットと画像翻</tspan><tspan x="330" dy="31">訳に対応</tspan></text>
+  <use href="#status-cross" x="621" y="1138" aria-hidden="true"/>
   <text x="640" y="1153" class="body"><tspan x="640" dy="0">標準の文字起こしやトーク</tspan><tspan x="640" dy="31">全体の翻訳は確認できず</tspan></text>
-  <text x="950" y="1153" class="body"><tspan x="950" dy="0">メッセージ単位で翻訳。音</tspan><tspan x="950" dy="31">声・動画の文字起こしは週</tspan><tspan x="950" dy="31">ごとの上限あり</tspan></text>
-  <text x="1260" y="1153" class="body"><tspan x="1260" dy="0">音声・動画をワンタップで</tspan><tspan x="1260" dy="31">文字起こし。トークやチャ</tspan><tspan x="1260" dy="31">ンネル全体をリアルタイム</tspan><tspan x="1260" dy="31">翻訳</tspan></text>
+  <text x="950" y="1153" class="body tone-blue"><tspan x="950" dy="0">メッセージ単位で翻訳。音</tspan><tspan x="950" dy="31">声・動画の文字起こしは週</tspan><tspan x="950" dy="31">ごとの上限あり</tspan></text>
+  <use href="#status-check" x="1241" y="1138" aria-hidden="true"/>
+  <use href="#status-check" x="1241" y="1169" aria-hidden="true"/>
+  <text x="1260" y="1153" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">音声・動画をワンタップで</tspan></tspan><tspan x="1260" dy="31">文字起こし。トークやチャ</tspan><tspan x="1260" dy="31">ンネル全体をリアルタイム</tspan><tspan x="1260" dy="31">翻訳</tspan></text>
   <rect x="50" y="1268" width="1500" height="115" fill="#FFFFFF"/>
   <text x="70" y="1299" class="label"><tspan x="70" dy="0">外観とエフェクト</tspan></text>
   <text x="330" y="1299" class="body"><tspan x="330" dy="0">基本のアプリアイコン、フ</tspan><tspan x="330" dy="31">ォント、トーク背景を変更</tspan></text>
-  <text x="640" y="1299" class="body"><tspan x="640" dy="0">限定デザインのアイコン、</tspan><tspan x="640" dy="31">会員専用フォント</tspan></text>
-  <text x="950" y="1299" class="body"><tspan x="950" dy="0">テーマと背景をカスタマイ</tspan><tspan x="950" dy="31">ズ。無料の動くスタンプ</tspan></text>
-  <text x="1260" y="1299" class="body"><tspan x="1260" dy="0">限定アイコン、動くプロフ</tspan><tspan x="1260" dy="31">ィール写真、バッジ、スタ</tspan><tspan x="1260" dy="31">ンプ、カスタム絵文字</tspan></text>
-  <rect x="50" y="1383" width="1500" height="177" fill="#F1F7FC"/>
+  <text x="640" y="1299" class="body tone-blue"><tspan x="640" dy="0">限定デザインのアイコン、</tspan><tspan x="640" dy="31">会員専用フォント</tspan></text>
+  <text x="950" y="1299" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">テーマと背景をカスタマイ</tspan></tspan><tspan x="950" dy="31">ズ。無料の動くスタンプ</tspan></text>
+  <text x="1260" y="1299" class="body tone-blue"><tspan x="1260" dy="0">限定アイコン、動くプロフ</tspan><tspan x="1260" dy="31">ィール写真、バッジ、スタ</tspan><tspan x="1260" dy="31">ンプ、カスタム絵文字</tspan></text>
+  <rect x="50" y="1383" width="1500" height="177" fill="#F8FAFC"/>
   <text x="70" y="1414" class="label"><tspan x="70" dy="0">広告と特典</tspan></text>
   <text x="330" y="1414" class="body"><tspan x="330" dy="0">ホームとトーク一覧に広告</tspan><tspan x="330" dy="31">。毎月の定額特典なし</tspan></text>
-  <text x="640" y="1414" class="body"><tspan x="640" dy="0">NT$250分のLINEギフト</tspan><tspan x="640" dy="31">クーポン、買い物・旅行特</tspan><tspan x="640" dy="31">典、LINE MUSICで3曲選</tspan><tspan x="640" dy="31">択。一部表示が残る場合あ</tspan><tspan x="640" dy="31">り</tspan></text>
-  <text x="950" y="1414" class="body"><tspan x="950" dy="0">個別チャットと通常グルー</tspan><tspan x="950" dy="31">プに広告なし。大規模公開</tspan><tspan x="950" dy="31">チャンネルにはスポンサー</tspan><tspan x="950" dy="31">表示</tspan></text>
-  <text x="1260" y="1414" class="body"><tspan x="1260" dy="0">公式スポンサー表示を非表</tspan><tspan x="1260" dy="31">示にできる。チャンネル・</tspan><tspan x="1260" dy="31">グループのブーストに対応</tspan></text>
+  <text x="640" y="1414" class="body tone-blue"><tspan x="640" dy="0">NT$250分のLINEギフト</tspan><tspan x="640" dy="31">クーポン、買い物・旅行特</tspan><tspan x="640" dy="31">典、LINE MUSICで3曲選</tspan><tspan x="640" dy="31">択。一部表示が残る場合あ</tspan><tspan x="640" dy="31">り</tspan></text>
+  <text x="950" y="1414" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">個別チャットと通常グルー</tspan></tspan><tspan x="950" dy="31">プに広告なし。大規模公開</tspan><tspan x="950" dy="31">チャンネルにはスポンサー</tspan><tspan x="950" dy="31">表示</tspan></text>
+  <use href="#status-check" x="1241" y="1399" aria-hidden="true"/>
+  <text x="1260" y="1414" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">公式スポンサー表示を非表</tspan></tspan><tspan x="1260" dy="31">示にできる。チャンネル・</tspan><tspan x="1260" dy="31">グループのブーストに対応</tspan></text>
   <path d="M310 123V1560 M620 123V1560 M930 123V1560 M1240 123V1560" fill="none" stroke="#C5D7E5"/>
   <text x="50" y="1612" class="section"><tspan x="50" dy="0">主な違い</tspan></text>
-  <rect x="50" y="1630" width="735" height="120" rx="14" fill="#DFF3E7"/>
-  <rect x="815" y="1630" width="735" height="120" rx="14" fill="#D9EDFF"/>
+  <rect x="50" y="1630" width="735" height="120" rx="14" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <rect x="815" y="1630" width="735" height="120" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
   <text x="72" y="1665" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
   <text x="837" y="1665" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
   <text x="72" y="1696" class="body"><tspan x="72" dy="0">元画質の利用やOSをまたぐ全履歴の移行は有料特典。NT$250分</tspan><tspan x="72" dy="30">は最低購入金額の条件がある複数のクーポン。</tspan></text>

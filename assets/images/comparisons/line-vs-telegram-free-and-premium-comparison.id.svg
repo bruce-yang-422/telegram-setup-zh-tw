@@ -6,96 +6,147 @@
     .title { font-size: 42px; font-weight: 750; }
     .meta { font-size: 22px; fill: #47647B; }
     .label { font-size: 22px; font-weight: 700; }
-    .body { font-size: 22px; }
+    .body { font-size: 22px; fill: #334155; }
     .section { font-size: 28px; font-weight: 750; }
+    .heading { font-size: 22px; font-weight: 750; fill: #fff; }
+    .heading-dark { fill: #0F172A; }
+    .tone-blue, .tone-red { font-weight: 700; }
+    .tone-blue { fill: #0369A1; }
+    .tone-red { fill: #B91C1C; }
   </style>
-  <rect width="1600" height="2133" fill="#E8F1F9"/>
+  <defs>
+    <g id="status-check">
+      <circle cx="8" cy="8" r="7" fill="#DCFCE7"/>
+      <path d="m4.6 8 2.2 2.2 4.6-4.6" fill="none" stroke="#047857" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="status-cross">
+      <circle cx="8" cy="8" r="7" fill="#FEE2E2"/>
+      <path d="m5.5 5.5 5 5m0-5-5 5" fill="none" stroke="#B91C1C" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <g id="status-pending">
+      <circle cx="8" cy="8" r="7" fill="#FEF3C7"/>
+      <path d="M5 3.9h6m-6 8.2h6M5.7 4v1c0 1.3 1.2 2.1 2.3 3-1.1.9-2.3 1.7-2.3 3v1m4.6-8v1c0 1.3-1.2 2.1-2.3 3 1.1.9 2.3 1.7 2.3 3v1" fill="none" stroke="#92400E" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6.6 5.7h2.8L8 7zm0 5.6L8 9.9l1.4 1.4z" fill="#B45309"/>
+      <circle cx="8" cy="9" r=".38" fill="#B45309"/>
+    </g>
+  </defs>
+  <rect width="1600" height="2133" fill="#F8FAFC"/>
   <text x="50" y="64" class="title"><tspan x="50" dy="0">Perbandingan LINE dan Telegram: Gratis dan Premium</tspan></text>
   <text x="50" y="103" class="meta"><tspan x="50" dy="0">Harga Taiwan · Data diperiksa 1 Desember 2026</tspan></text>
-  <rect x="50" y="123" width="1500" height="52" fill="#D5E6F4"/>
-  <rect x="310" y="123" width="620" height="52" fill="#D9EFE2"/>
-  <rect x="930" y="123" width="620" height="52" fill="#D5EBFF"/>
-  <text x="70" y="157" class="label"><tspan x="70" dy="0">Fitur</tspan></text>
-  <text x="330" y="157" class="label"><tspan x="330" dy="0">LINE Gratis</tspan></text>
-  <text x="640" y="157" class="label"><tspan x="640" dy="0">LINE Premium</tspan></text>
-  <text x="950" y="157" class="label"><tspan x="950" dy="0">Telegram Gratis</tspan></text>
-  <text x="1260" y="157" class="label"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
+  <path d="M50 175v-40a12 12 0 0 1 12-12h248v52Z" fill="#1E293B"/>
+  <rect x="310" y="123" width="310" height="52" fill="#64748B"/>
+  <rect x="620" y="123" width="310" height="52" fill="#06C755"/>
+  <rect x="930" y="123" width="310" height="52" fill="#24A1DE"/>
+  <path d="M1240 123h298a12 12 0 0 1 12 12v40h-310Z" fill="#0284C7"/>
+  <text x="70" y="157" class="heading"><tspan x="70" dy="0">Fitur</tspan></text>
+  <text x="330" y="157" class="heading"><tspan x="330" dy="0">LINE Gratis</tspan></text>
+  <text x="640" y="157" class="heading heading-dark"><tspan x="640" dy="0">LINE Premium</tspan></text>
+  <text x="950" y="157" class="heading heading-dark"><tspan x="950" dy="0">Telegram Gratis</tspan></text>
+  <text x="1260" y="157" class="heading heading-dark"><tspan x="1260" dy="0">Telegram Premium</tspan></text>
   <rect x="50" y="175" width="1500" height="115" fill="#FFFFFF"/>
   <text x="70" y="206" class="label"><tspan x="70" dy="0">Biaya bulanan</tspan></text>
-  <text x="330" y="206" class="body"><tspan x="330" dy="0">NT$0</tspan></text>
+  <text x="330" y="206" class="body"><tspan x="330" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
   <text x="640" y="206" class="body"><tspan x="640" dy="0">NT$165/bulan; bulan</tspan><tspan x="640" dy="31">pertama gratis</tspan></text>
-  <text x="950" y="206" class="body"><tspan x="950" dy="0">NT$0</tspan></text>
-  <text x="1260" y="206" class="body"><tspan x="1260" dy="0">Sekitar NT$150–160/</tspan><tspan x="1260" dy="31">bulan; US$4,99, lebih</tspan><tspan x="1260" dy="31">murah lewat bot resmi</tspan></text>
-  <rect x="50" y="290" width="1500" height="146" fill="#F1F7FC"/>
+  <text x="950" y="206" class="body"><tspan x="950" dy="0"><tspan class="tone-red">NT$0</tspan></tspan></text>
+  <text x="1260" y="206" class="body tone-blue"><tspan x="1260" dy="0">Sekitar NT$150–160/</tspan><tspan x="1260" dy="31">bulan; US$4,99, lebih</tspan><tspan x="1260" dy="31">murah lewat bot resmi</tspan></text>
+  <rect x="50" y="290" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="321" class="label"><tspan x="70" dy="0">Penyimpanan cloud</tspan><tspan x="70" dy="31">dan file</tspan></text>
   <text x="330" y="321" class="body"><tspan x="330" dy="0">Pencadangan teks</tspan><tspan x="330" dy="31">dasar; foto dan file</tspan><tspan x="330" dy="31">kedaluwarsa</tspan></text>
-  <text x="640" y="321" class="body"><tspan x="640" dy="0">100 GB; pencadangan</tspan><tspan x="640" dy="31">real-time</tspan></text>
-  <text x="950" y="321" class="body"><tspan x="950" dy="0">Cloud tanpa batas;</tspan><tspan x="950" dy="31">media tidak</tspan><tspan x="950" dy="31">kedaluwarsa; 2 GB per</tspan><tspan x="950" dy="31">file</tspan></text>
-  <text x="1260" y="321" class="body"><tspan x="1260" dy="0">Cloud tanpa batas;</tspan><tspan x="1260" dy="31">unggahan hingga 4 GB</tspan><tspan x="1260" dy="31">per file</tspan></text>
+  <text x="640" y="321" class="body tone-blue"><tspan x="640" dy="0">100 GB; pencadangan</tspan><tspan x="640" dy="31">real-time</tspan></text>
+  <text x="950" y="321" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Cloud tanpa batas;</tspan></tspan><tspan x="950" dy="31">media tidak</tspan><tspan x="950" dy="31">kedaluwarsa; 2 GB per</tspan><tspan x="950" dy="31">file</tspan></text>
+  <text x="1260" y="321" class="body tone-blue"><tspan x="1260" dy="0">Cloud tanpa batas;</tspan><tspan x="1260" dy="31">unggahan hingga <tspan class="tone-red">4 GB</tspan></tspan><tspan x="1260" dy="31">per file</tspan></text>
   <rect x="50" y="436" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="467" class="label"><tspan x="70" dy="0">Pindah ponsel</tspan></text>
+  <use href="#status-cross" x="311" y="452" aria-hidden="true"/>
   <text x="330" y="467" class="body"><tspan x="330" dy="0">iOS ↔ Android: hanya</tspan><tspan x="330" dy="31">riwayat 14 hari</tspan></text>
-  <text x="640" y="467" class="body"><tspan x="640" dy="0">Pulihkan seluruh</tspan><tspan x="640" dy="31">riwayat lintas sistem</tspan><tspan x="640" dy="31">dari cadangan</tspan><tspan x="640" dy="31">berbayar</tspan></text>
-  <text x="950" y="467" class="body"><tspan x="950" dy="0">Sinkronisasi cloud</tspan><tspan x="950" dy="31">real-time; cukup</tspan><tspan x="950" dy="31">masuk di ponsel baru</tspan></text>
-  <text x="1260" y="467" class="body"><tspan x="1260" dy="0">Sinkronisasi real-time</tspan><tspan x="1260" dy="31">; beberapa perangkat</tspan><tspan x="1260" dy="31">dapat aktif bersamaan</tspan></text>
-  <rect x="50" y="582" width="1500" height="146" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="452" aria-hidden="true"/>
+  <text x="640" y="467" class="body tone-blue"><tspan x="640" dy="0">Pulihkan seluruh</tspan><tspan x="640" dy="31">riwayat lintas sistem</tspan><tspan x="640" dy="31">dari cadangan</tspan><tspan x="640" dy="31">berbayar</tspan></text>
+  <use href="#status-check" x="931" y="452" aria-hidden="true"/>
+  <text x="950" y="467" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Sinkronisasi cloud</tspan></tspan><tspan x="950" dy="31">real-time; cukup</tspan><tspan x="950" dy="31">masuk di ponsel baru</tspan></text>
+  <use href="#status-check" x="1241" y="452" aria-hidden="true"/>
+  <text x="1260" y="467" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">Sinkronisasi real-time</tspan></tspan><tspan x="1260" dy="31">; beberapa perangkat</tspan><tspan x="1260" dy="31">dapat aktif bersamaan</tspan></text>
+  <rect x="50" y="582" width="1500" height="146" fill="#F8FAFC"/>
   <text x="70" y="613" class="label"><tspan x="70" dy="0">Kualitas foto dan</tspan><tspan x="70" dy="31">video</tspan></text>
   <text x="330" y="613" class="body"><tspan x="330" dy="0">Media dikompresi;</tspan><tspan x="330" dy="31">album dan video</tspan><tspan x="330" dy="31">dibatasi</tspan></text>
-  <text x="640" y="613" class="body"><tspan x="640" dy="0">Kualitas asli; 100</tspan><tspan x="640" dy="31">video per album dan</tspan><tspan x="640" dy="31">total 1.000 album</tspan></text>
-  <text x="950" y="613" class="body"><tspan x="950" dy="0">Kualitas asli gratis</tspan><tspan x="950" dy="31">saat dikirim sebagai</tspan><tspan x="950" dy="31">file; tanpa batas</tspan><tspan x="950" dy="31">jumlah total</tspan></text>
-  <text x="1260" y="613" class="body"><tspan x="1260" dy="0">Kualitas asli; batas</tspan><tspan x="1260" dy="31">kecepatan unduh di</tspan><tspan x="1260" dy="31">sisi akun dihapus</tspan></text>
+  <use href="#status-check" x="621" y="598" aria-hidden="true"/>
+  <text x="640" y="613" class="body tone-blue"><tspan x="640" dy="0">Kualitas asli; 100</tspan><tspan x="640" dy="31">video per album dan</tspan><tspan x="640" dy="31">total 1.000 album</tspan></text>
+  <use href="#status-check" x="931" y="598" aria-hidden="true"/>
+  <text x="950" y="613" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Kualitas asli gratis</tspan></tspan><tspan x="950" dy="31">saat dikirim sebagai</tspan><tspan x="950" dy="31">file; tanpa batas</tspan><tspan x="950" dy="31">jumlah total</tspan></text>
+  <use href="#status-check" x="1241" y="598" aria-hidden="true"/>
+  <text x="1260" y="613" class="body tone-blue"><tspan x="1260" dy="0">Kualitas asli; batas</tspan><tspan x="1260" dy="31">kecepatan unduh di</tspan><tspan x="1260" dy="31">sisi akun dihapus</tspan></text>
   <rect x="50" y="728" width="1500" height="84" fill="#FFFFFF"/>
   <text x="70" y="759" class="label"><tspan x="70" dy="0">Edit pesan</tspan><tspan x="70" dy="31">terkirim</tspan></text>
+  <use href="#status-cross" x="311" y="744" aria-hidden="true"/>
   <text x="330" y="759" class="body"><tspan x="330" dy="0">Tidak tersedia</tspan></text>
-  <text x="640" y="759" class="body"><tspan x="640" dy="0">Fitur Premium</tspan></text>
-  <text x="950" y="759" class="body"><tspan x="950" dy="0">Tersedia gratis</tspan></text>
-  <text x="1260" y="759" class="body"><tspan x="1260" dy="0">Tersedia</tspan></text>
-  <rect x="50" y="812" width="1500" height="177" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="744" aria-hidden="true"/>
+  <text x="640" y="759" class="body tone-blue"><tspan x="640" dy="0">Fitur Premium</tspan></text>
+  <use href="#status-check" x="931" y="744" aria-hidden="true"/>
+  <text x="950" y="759" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Tersedia gratis</tspan></tspan></text>
+  <use href="#status-check" x="1241" y="744" aria-hidden="true"/>
+  <text x="1260" y="759" class="body tone-blue"><tspan x="1260" dy="0">Tersedia</tspan></text>
+  <rect x="50" y="812" width="1500" height="177" fill="#F8FAFC"/>
   <text x="70" y="843" class="label"><tspan x="70" dy="0">Tarik atau hapus</tspan><tspan x="70" dy="31">pesan</tspan></text>
   <text x="330" y="843" class="body"><tspan x="330" dy="0">Chat biasa: 1 jam;</tspan><tspan x="330" dy="31">komunitas: 24 jam,</tspan><tspan x="330" dy="31">dengan pemberitahuan</tspan></text>
-  <text x="640" y="843" class="body"><tspan x="640" dy="0">Chat biasa: 7 hari;</tspan><tspan x="640" dy="31">pesan belum dibaca</tspan><tspan x="640" dy="31">dapat ditarik tanpa</tspan><tspan x="640" dy="31">jejak; komunitas: 24</tspan><tspan x="640" dy="31">jam</tspan></text>
-  <text x="950" y="843" class="body"><tspan x="950" dy="0">Hapus untuk kedua</tspan><tspan x="950" dy="31">pihak kapan saja di</tspan><tspan x="950" dy="31">chat pribadi tanpa</tspan><tspan x="950" dy="31">pemberitahuan</tspan></text>
-  <text x="1260" y="843" class="body"><tspan x="1260" dy="0">Hapus untuk kedua</tspan><tspan x="1260" dy="31">pihak kapan saja di</tspan><tspan x="1260" dy="31">chat pribadi tanpa</tspan><tspan x="1260" dy="31">pemberitahuan</tspan></text>
+  <use href="#status-check" x="621" y="828" aria-hidden="true"/>
+  <text x="640" y="843" class="body tone-blue"><tspan x="640" dy="0">Chat biasa: 7 hari;</tspan><tspan x="640" dy="31">pesan belum dibaca</tspan><tspan x="640" dy="31">dapat ditarik tanpa</tspan><tspan x="640" dy="31">jejak; komunitas: 24</tspan><tspan x="640" dy="31">jam</tspan></text>
+  <use href="#status-check" x="931" y="828" aria-hidden="true"/>
+  <text x="950" y="843" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Hapus untuk kedua</tspan></tspan><tspan x="950" dy="31">pihak kapan saja di</tspan><tspan x="950" dy="31">chat pribadi tanpa</tspan><tspan x="950" dy="31">pemberitahuan</tspan></text>
+  <use href="#status-check" x="1241" y="828" aria-hidden="true"/>
+  <text x="1260" y="843" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">Hapus untuk kedua</tspan></tspan><tspan x="1260" dy="31">pihak kapan saja di</tspan><tspan x="1260" dy="31">chat pribadi tanpa</tspan><tspan x="1260" dy="31">pemberitahuan</tspan></text>
   <rect x="50" y="989" width="1500" height="84" fill="#FFFFFF"/>
   <text x="70" y="1020" class="label"><tspan x="70" dy="0">Pesan senyap</tspan></text>
+  <use href="#status-cross" x="311" y="1005" aria-hidden="true"/>
   <text x="330" y="1020" class="body"><tspan x="330" dy="0">Tidak tersedia</tspan></text>
-  <text x="640" y="1020" class="body"><tspan x="640" dy="0">Fitur Premium</tspan></text>
-  <text x="950" y="1020" class="body"><tspan x="950" dy="0">Gratis; tekan dan</tspan><tspan x="950" dy="31">tahan tombol Kirim</tspan></text>
-  <text x="1260" y="1020" class="body"><tspan x="1260" dy="0">Tersedia</tspan></text>
-  <rect x="50" y="1073" width="1500" height="115" fill="#F1F7FC"/>
+  <use href="#status-check" x="621" y="1005" aria-hidden="true"/>
+  <text x="640" y="1020" class="body tone-blue"><tspan x="640" dy="0">Fitur Premium</tspan></text>
+  <use href="#status-check" x="931" y="1005" aria-hidden="true"/>
+  <text x="950" y="1020" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Gratis; tekan dan</tspan></tspan><tspan x="950" dy="31">tahan tombol Kirim</tspan></text>
+  <use href="#status-check" x="1241" y="1005" aria-hidden="true"/>
+  <text x="1260" y="1020" class="body tone-blue"><tspan x="1260" dy="0">Tersedia</tspan></text>
+  <rect x="50" y="1073" width="1500" height="115" fill="#F8FAFC"/>
   <text x="70" y="1104" class="label"><tspan x="70" dy="0">Jadwalkan pesan</tspan></text>
-  <text x="330" y="1104" class="body"><tspan x="330" dy="0">Uji coba LINE Labs</tspan><tspan x="330" dy="31">hingga sekitar akhir</tspan><tspan x="330" dy="31">Januari 2027</tspan></text>
+  <text x="330" y="1104" class="body tone-blue"><tspan x="330" dy="0">Uji coba LINE Labs</tspan><tspan x="330" dy="31">hingga sekitar akhir</tspan><tspan x="330" dy="31">Januari 2027</tspan></text>
+  <use href="#status-pending" x="621" y="1089" aria-hidden="true"/>
   <text x="640" y="1104" class="body"><tspan x="640" dy="0">Khusus Premium</tspan><tspan x="640" dy="31">setelah uji coba</tspan></text>
-  <text x="950" y="1104" class="body"><tspan x="950" dy="0">Gratis; kirim pada</tspan><tspan x="950" dy="31">waktu tertentu atau</tspan><tspan x="950" dy="31">saat penerima online</tspan></text>
-  <text x="1260" y="1104" class="body"><tspan x="1260" dy="0">Tersedia</tspan></text>
+  <use href="#status-check" x="931" y="1089" aria-hidden="true"/>
+  <text x="950" y="1104" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Gratis; kirim pada</tspan></tspan><tspan x="950" dy="31">waktu tertentu atau</tspan><tspan x="950" dy="31">saat penerima online</tspan></text>
+  <use href="#status-check" x="1241" y="1089" aria-hidden="true"/>
+  <text x="1260" y="1104" class="body tone-blue"><tspan x="1260" dy="0">Tersedia</tspan></text>
   <rect x="50" y="1188" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="1219" class="label"><tspan x="70" dy="0">Akun dan profil</tspan></text>
   <text x="330" y="1219" class="body"><tspan x="330" dy="0">Satu profil; tidak bisa</tspan><tspan x="330" dy="31">menambah akun kedua</tspan><tspan x="330" dy="31">secara bawaan di</tspan><tspan x="330" dy="31">ponsel</tspan></text>
-  <text x="640" y="1219" class="body"><tspan x="640" dy="0">Hingga 3 profil dalam</tspan><tspan x="640" dy="31">satu akun, dengan</tspan><tspan x="640" dy="31">nama dan foto berbeda</tspan></text>
-  <text x="950" y="1219" class="body"><tspan x="950" dy="0">Beralih di antara</tspan><tspan x="950" dy="31">hingga 3 akun</tspan><tspan x="950" dy="31">terpisah di ponsel</tspan></text>
-  <text x="1260" y="1219" class="body"><tspan x="1260" dy="0">Lebih banyak akun dan</tspan><tspan x="1260" dy="31">folder; hingga 10</tspan><tspan x="1260" dy="31">nama pengguna publik</tspan></text>
-  <rect x="50" y="1334" width="1500" height="177" fill="#F1F7FC"/>
+  <text x="640" y="1219" class="body tone-blue"><tspan x="640" dy="0">Hingga 3 profil dalam</tspan><tspan x="640" dy="31">satu akun, dengan</tspan><tspan x="640" dy="31">nama dan foto berbeda</tspan></text>
+  <use href="#status-check" x="931" y="1204" aria-hidden="true"/>
+  <text x="950" y="1219" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Beralih di antara</tspan></tspan><tspan x="950" dy="31">hingga 3 akun</tspan><tspan x="950" dy="31">terpisah di ponsel</tspan></text>
+  <use href="#status-check" x="1241" y="1204" aria-hidden="true"/>
+  <text x="1260" y="1219" class="body tone-blue"><tspan x="1260" dy="0">Lebih banyak akun dan</tspan><tspan x="1260" dy="31">folder; hingga 10</tspan><tspan x="1260" dy="31">nama pengguna publik</tspan></text>
+  <rect x="50" y="1334" width="1500" height="177" fill="#F8FAFC"/>
   <text x="70" y="1365" class="label"><tspan x="70" dy="0">Transkripsi dan</tspan><tspan x="70" dy="31">terjemahan</tspan></text>
+  <use href="#status-cross" x="311" y="1350" aria-hidden="true"/>
   <text x="330" y="1365" class="body"><tspan x="330" dy="0">Tidak ditemukan</tspan><tspan x="330" dy="31">transkripsi bawaan;</tspan><tspan x="330" dy="31">tersedia bot dan</tspan><tspan x="330" dy="31">terjemahan gambar</tspan></text>
+  <use href="#status-cross" x="621" y="1350" aria-hidden="true"/>
   <text x="640" y="1365" class="body"><tspan x="640" dy="0">Tidak ditemukan</tspan><tspan x="640" dy="31">transkripsi bawaan</tspan><tspan x="640" dy="31">atau terjemahan satu</tspan><tspan x="640" dy="31">chat penuh</tspan></text>
-  <text x="950" y="1365" class="body"><tspan x="950" dy="0">Terjemahkan per</tspan><tspan x="950" dy="31">pesan; kuota mingguan</tspan><tspan x="950" dy="31">transkripsi suara</tspan><tspan x="950" dy="31">dan video</tspan></text>
-  <text x="1260" y="1365" class="body"><tspan x="1260" dy="0">Transkripsi suara dan</tspan><tspan x="1260" dy="31">video sekali ketuk;</tspan><tspan x="1260" dy="31">terjemahan langsung</tspan><tspan x="1260" dy="31">seluruh chat dan</tspan><tspan x="1260" dy="31">kanal</tspan></text>
+  <text x="950" y="1365" class="body tone-blue"><tspan x="950" dy="0">Terjemahkan per</tspan><tspan x="950" dy="31">pesan; kuota mingguan</tspan><tspan x="950" dy="31">transkripsi suara</tspan><tspan x="950" dy="31">dan video</tspan></text>
+  <use href="#status-check" x="1241" y="1350" aria-hidden="true"/>
+  <use href="#status-check" x="1241" y="1381" aria-hidden="true"/>
+  <text x="1260" y="1365" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">Transkripsi suara dan</tspan></tspan><tspan x="1260" dy="31">video sekali ketuk;</tspan><tspan x="1260" dy="31">terjemahan langsung</tspan><tspan x="1260" dy="31">seluruh chat dan</tspan><tspan x="1260" dy="31">kanal</tspan></text>
   <rect x="50" y="1511" width="1500" height="146" fill="#FFFFFF"/>
   <text x="70" y="1542" class="label"><tspan x="70" dy="0">Tampilan dan efek</tspan></text>
   <text x="330" y="1542" class="body"><tspan x="330" dy="0">Ikon aplikasi, font,</tspan><tspan x="330" dy="31">dan latar chat dasar</tspan></text>
-  <text x="640" y="1542" class="body"><tspan x="640" dy="0">Ikon khusus dan font</tspan><tspan x="640" dy="31">eksklusif anggota</tspan></text>
-  <text x="950" y="1542" class="body"><tspan x="950" dy="0">Tema dan latar kustom;</tspan><tspan x="950" dy="31">stiker animasi gratis</tspan></text>
-  <text x="1260" y="1542" class="body"><tspan x="1260" dy="0">Ikon, foto profil</tspan><tspan x="1260" dy="31">animasi, lencana,</tspan><tspan x="1260" dy="31">stiker, dan emoji</tspan><tspan x="1260" dy="31">kustom eksklusif</tspan></text>
-  <rect x="50" y="1657" width="1500" height="208" fill="#F1F7FC"/>
+  <text x="640" y="1542" class="body tone-blue"><tspan x="640" dy="0">Ikon khusus dan font</tspan><tspan x="640" dy="31">eksklusif anggota</tspan></text>
+  <text x="950" y="1542" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Tema dan latar kustom;</tspan></tspan><tspan x="950" dy="31">stiker animasi gratis</tspan></text>
+  <text x="1260" y="1542" class="body tone-blue"><tspan x="1260" dy="0">Ikon, foto profil</tspan><tspan x="1260" dy="31">animasi, lencana,</tspan><tspan x="1260" dy="31">stiker, dan emoji</tspan><tspan x="1260" dy="31">kustom eksklusif</tspan></text>
+  <rect x="50" y="1657" width="1500" height="208" fill="#F8FAFC"/>
   <text x="70" y="1688" class="label"><tspan x="70" dy="0">Iklan dan bonus</tspan></text>
   <text x="330" y="1688" class="body"><tspan x="330" dy="0">Iklan di Beranda dan</tspan><tspan x="330" dy="31">daftar chat; tak ada</tspan><tspan x="330" dy="31">bonus bulanan tetap</tspan></text>
-  <text x="640" y="1688" class="body"><tspan x="640" dy="0">Kupon LINE Gift NT$</tspan><tspan x="640" dy="31">250; promo belanja</tspan><tspan x="640" dy="31">dan perjalanan; 3 lagu</tspan><tspan x="640" dy="31">LINE MUSIC; sebagian</tspan><tspan x="640" dy="31">konten daftar chat</tspan><tspan x="640" dy="31">masih dapat muncul</tspan></text>
-  <text x="950" y="1688" class="body"><tspan x="950" dy="0">Tanpa iklan di chat</tspan><tspan x="950" dy="31">pribadi dan grup</tspan><tspan x="950" dy="31">biasa; sponsor di</tspan><tspan x="950" dy="31">kanal publik besar</tspan></text>
-  <text x="1260" y="1688" class="body"><tspan x="1260" dy="0">Sembunyikan pesan</tspan><tspan x="1260" dy="31">sponsor resmi; boost</tspan><tspan x="1260" dy="31">kanal dan grup</tspan></text>
+  <text x="640" y="1688" class="body tone-blue"><tspan x="640" dy="0">Kupon LINE Gift NT$</tspan><tspan x="640" dy="31">250; promo belanja</tspan><tspan x="640" dy="31">dan perjalanan; 3 lagu</tspan><tspan x="640" dy="31">LINE MUSIC; sebagian</tspan><tspan x="640" dy="31">konten daftar chat</tspan><tspan x="640" dy="31">masih dapat muncul</tspan></text>
+  <text x="950" y="1688" class="body tone-blue"><tspan x="950" dy="0"><tspan class="tone-red">Tanpa iklan di chat</tspan></tspan><tspan x="950" dy="31">pribadi dan grup</tspan><tspan x="950" dy="31">biasa; sponsor di</tspan><tspan x="950" dy="31">kanal publik besar</tspan></text>
+  <use href="#status-check" x="1241" y="1673" aria-hidden="true"/>
+  <text x="1260" y="1688" class="body tone-blue"><tspan x="1260" dy="0"><tspan class="tone-red">Sembunyikan pesan</tspan></tspan><tspan x="1260" dy="31">sponsor resmi; boost</tspan><tspan x="1260" dy="31">kanal dan grup</tspan></text>
   <path d="M310 123V1865 M620 123V1865 M930 123V1865 M1240 123V1865" fill="none" stroke="#C5D7E5"/>
   <text x="50" y="1917" class="section"><tspan x="50" dy="0">Ringkasan</tspan></text>
-  <rect x="50" y="1935" width="735" height="150" rx="14" fill="#DFF3E7"/>
-  <rect x="815" y="1935" width="735" height="150" rx="14" fill="#D9EDFF"/>
+  <rect x="50" y="1935" width="735" height="150" rx="14" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <rect x="815" y="1935" width="735" height="150" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
   <text x="72" y="1970" class="label"><tspan x="72" dy="0">LINE Premium</tspan></text>
   <text x="837" y="1970" class="label"><tspan x="837" dy="0">Telegram Premium</tspan></text>
   <text x="72" y="2001" class="body"><tspan x="72" dy="0">Kualitas asli dan pemindahan riwayat penuh lintas sistem</tspan><tspan x="72" dy="30">termasuk fitur berbayar. NT$250 dibagi menjadi kupon</tspan><tspan x="72" dy="30">dengan minimum belanja.</tspan></text>

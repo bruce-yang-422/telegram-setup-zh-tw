@@ -73,10 +73,10 @@
     <!-- Row 1: 每月訂閱費用 (y=184, h=64) -->
     <rect x="40" y="184" width="1200" height="64" fill="#FFFFFF"/>
     <text x="60" y="221" class="font-sans td-dim">每月訂閱費用</text>
-    <text x="248" y="221" class="font-sans td-bold">NT$0</text>
-    <text x="488" y="213" class="font-sans td-green">NT$165 / 月</text>
+    <text x="248" y="221" class="font-sans td-bold"><tspan class="td-red">NT$0</tspan></text>
+    <text x="488" y="213" class="font-sans td-bold">NT$165 / 月</text>
     <text x="488" y="233" class="font-sans td-text">（首月免費試用）</text>
-    <text x="748" y="221" class="font-sans td-blue">NT$0</text>
+    <text x="748" y="221" class="font-sans td-bold"><tspan class="td-red">NT$0</tspan></text>
     <text x="1003" y="213" class="font-sans td-blue">約 NT$150～160 / 月</text>
     <text x="1003" y="233" class="font-sans td-text">（$4.99 USD，官方 Bot 更優惠）</text>
     <line x1="40" y1="248" x2="1240" y2="248" stroke="#E2E8F0" stroke-width="1"/>
@@ -84,43 +84,43 @@
     <!-- Row 2: 雲端空間與檔案保存 (y=248, h=76) -->
     <rect x="40" y="248" width="1200" height="76" fill="#F8FAFC"/>
     <text x="60" y="291" class="font-sans td-dim">雲端空間與檔案</text>
-    <text x="248" y="279" class="font-sans td-red">僅基礎文字備份</text>
+    <text x="248" y="279" class="font-sans td-bold">僅基礎文字備份</text>
     <text x="248" y="301" class="font-sans td-text">照片與檔案會過期失效</text>
-    <text x="488" y="279" class="font-sans td-bold">100GB 雲端空間</text>
+    <text x="488" y="279" class="font-sans td-blue">100GB 雲端空間</text>
     <text x="488" y="301" class="font-sans td-text">支援即時同步備份</text>
-    <text x="748" y="279" class="font-sans td-blue">無限雲端儲存空間</text>
+    <text x="748" y="279" class="font-sans td-blue"><tspan class="td-red">無限雲端儲存空間</tspan></text>
     <text x="748" y="301" class="font-sans td-text">檔案與媒體永久不過期（單檔 2GB）</text>
     <text x="1003" y="279" class="font-sans td-blue">無限雲端儲存空間</text>
-    <text x="1003" y="301" class="font-sans td-text">單檔上傳上限翻倍至 4GB</text>
+    <text x="1003" y="301" class="font-sans td-text">單檔上傳上限翻倍至 <tspan class="td-red">4GB</tspan></text>
     <line x1="40" y1="324" x2="1240" y2="324" stroke="#E2E8F0" stroke-width="1"/>
 
     <!-- Row 3: 跨系統換機轉移 (y=324, h=76) -->
     <rect x="40" y="324" width="1200" height="76" fill="#FFFFFF"/>
     <text x="60" y="367" class="font-sans td-dim">跨系統換機轉移</text>
     <use href="#status-cross" x="248" y="342" aria-hidden="true"/>
-    <text x="269" y="355" class="font-sans td-red">不支援完整轉移</text>
+    <text x="269" y="355" class="font-sans td-bold">不支援完整轉移</text>
     <text x="248" y="377" class="font-sans td-text">iOS ↔ Android 僅保留 14 天紀錄</text>
     <use href="#status-check" x="488" y="342" aria-hidden="true"/>
-    <text x="509" y="355" class="font-sans td-green">支援跨系統完整匯入</text>
+    <text x="509" y="355" class="font-sans td-blue">支援跨系統完整匯入</text>
     <text x="488" y="377" class="font-sans td-text">需透過付費雲端備份還原</text>
     <use href="#status-check" x="748" y="342" aria-hidden="true"/>
-    <text x="769" y="355" class="font-sans td-blue">全平台即時雲端同步</text>
+    <text x="769" y="355" class="font-sans td-blue"><tspan class="td-red">全平台即時雲端同步</tspan></text>
     <text x="748" y="377" class="font-sans td-text">換手機登入帳號即無痛轉移</text>
     <use href="#status-check" x="1003" y="342" aria-hidden="true"/>
-    <text x="1024" y="355" class="font-sans td-blue">全平台即時雲端同步</text>
+    <text x="1024" y="355" class="font-sans td-blue"><tspan class="td-red">全平台即時雲端同步</tspan></text>
     <text x="1003" y="377" class="font-sans td-text">支援多裝置同時在線</text>
     <line x1="40" y1="400" x2="1240" y2="400" stroke="#E2E8F0" stroke-width="1"/>
 
     <!-- Row 4: 照片與影片畫質 (y=400, h=76) -->
     <rect x="40" y="400" width="1200" height="76" fill="#F8FAFC"/>
     <text x="60" y="443" class="font-sans td-dim">照片與影片畫質</text>
-    <text x="248" y="431" class="font-sans td-red">強制壓縮畫質</text>
+    <text x="248" y="431" class="font-sans td-bold">強制壓縮畫質</text>
     <text x="248" y="453" class="font-sans td-text">相簿與影片數量受限</text>
     <use href="#status-check" x="488" y="418" aria-hidden="true"/>
-    <text x="509" y="431" class="font-sans td-green">支援原始高畫質上傳</text>
+    <text x="509" y="431" class="font-sans td-blue">支援原始高畫質上傳</text>
     <text x="488" y="453" class="font-sans td-text">單相簿限 100 支片 / 總限 1,000 個</text>
     <use href="#status-check" x="748" y="418" aria-hidden="true"/>
-    <text x="769" y="431" class="font-sans td-blue">免費支援原畫質傳送</text>
+    <text x="769" y="431" class="font-sans td-blue"><tspan class="td-red">免費支援原畫質傳送</tspan></text>
     <text x="748" y="453" class="font-sans td-text">無壓縮限制、無總數量上限</text>
     <use href="#status-check" x="1003" y="418" aria-hidden="true"/>
     <text x="1024" y="431" class="font-sans td-blue">支援原畫質傳送</text>
@@ -131,11 +131,11 @@
     <rect x="40" y="476" width="1200" height="64" fill="#FFFFFF"/>
     <text x="60" y="513" class="font-sans td-dim">編輯已傳送訊息</text>
     <use href="#status-cross" x="248" y="500" aria-hidden="true"/>
-    <text x="269" y="513" class="font-sans td-red">不支援</text>
+    <text x="269" y="513" class="font-sans td-bold">不支援</text>
     <use href="#status-check" x="488" y="500" aria-hidden="true"/>
-    <text x="509" y="513" class="font-sans td-green">付費解鎖</text>
+    <text x="509" y="513" class="font-sans td-blue">付費解鎖</text>
     <use href="#status-check" x="748" y="500" aria-hidden="true"/>
-    <text x="769" y="513" class="font-sans td-blue">免費內建（隨時可改錯字）</text>
+    <text x="769" y="513" class="font-sans td-blue"><tspan class="td-red">免費內建（隨時可改錯字）</tspan></text>
     <use href="#status-check" x="1003" y="500" aria-hidden="true"/>
     <text x="1024" y="513" class="font-sans td-blue">支援</text>
     <line x1="40" y1="540" x2="1240" y2="540" stroke="#E2E8F0" stroke-width="1"/>
@@ -143,16 +143,16 @@
     <!-- Row 6: 收回 / 刪除訊息 (y=540, h=76) -->
     <rect x="40" y="540" width="1200" height="76" fill="#F8FAFC"/>
     <text x="60" y="583" class="font-sans td-dim">收回 / 刪除訊息</text>
-    <text x="248" y="571" class="font-sans td-text">一般聊天室 <tspan class="td-bold">1 小時內</tspan></text>
-    <text x="248" y="593" class="font-sans td-red">社群 24 小時，會顯示收回</text>
+    <text x="248" y="571" class="font-sans td-bold">一般聊天室 <tspan class="td-bold">1 小時內</tspan></text>
+    <text x="248" y="593" class="font-sans td-text">社群 24 小時，會顯示收回</text>
     <use href="#status-check" x="488" y="558" aria-hidden="true"/>
-    <text x="509" y="571" class="font-sans td-green">一般聊天室 7 天內可收回</text>
+    <text x="509" y="571" class="font-sans td-blue">一般聊天室 7 天內可收回</text>
     <text x="488" y="593" class="font-sans td-text">未讀可無痕；社群 24 小時</text>
     <use href="#status-check" x="748" y="558" aria-hidden="true"/>
-    <text x="769" y="571" class="font-sans td-blue">私聊不限時、雙方無痕刪除</text>
+    <text x="769" y="571" class="font-sans td-blue"><tspan class="td-red">私聊不限時、雙方無痕刪除</tspan></text>
     <text x="748" y="593" class="font-sans td-text">已讀未讀皆可不留痕跡刪除</text>
     <use href="#status-check" x="1003" y="558" aria-hidden="true"/>
-    <text x="1024" y="571" class="font-sans td-blue">私聊不限時、雙方無痕刪除</text>
+    <text x="1024" y="571" class="font-sans td-blue"><tspan class="td-red">私聊不限時、雙方無痕刪除</tspan></text>
     <text x="1003" y="593" class="font-sans td-text">已讀未讀皆可不留痕跡刪除</text>
     <line x1="40" y1="616" x2="1240" y2="616" stroke="#E2E8F0" stroke-width="1"/>
 
@@ -160,11 +160,11 @@
     <rect x="40" y="616" width="1200" height="64" fill="#FFFFFF"/>
     <text x="60" y="653" class="font-sans td-dim">無聲訊息 (Silent)</text>
     <use href="#status-cross" x="248" y="640" aria-hidden="true"/>
-    <text x="269" y="653" class="font-sans td-red">不支援</text>
+    <text x="269" y="653" class="font-sans td-bold">不支援</text>
     <use href="#status-check" x="488" y="640" aria-hidden="true"/>
-    <text x="509" y="653" class="font-sans td-green">付費解鎖</text>
+    <text x="509" y="653" class="font-sans td-blue">付費解鎖</text>
     <use href="#status-check" x="748" y="640" aria-hidden="true"/>
-    <text x="769" y="653" class="font-sans td-blue">免費內建（長按傳送鍵即可）</text>
+    <text x="769" y="653" class="font-sans td-blue"><tspan class="td-red">免費內建（長按傳送鍵即可）</tspan></text>
     <use href="#status-check" x="1003" y="640" aria-hidden="true"/>
     <text x="1024" y="653" class="font-sans td-blue">支援</text>
     <line x1="40" y1="680" x2="1240" y2="680" stroke="#E2E8F0" stroke-width="1"/>
@@ -172,13 +172,13 @@
     <!-- Row 8: 訊息排程發送 (y=680, h=64) -->
     <rect x="40" y="680" width="1200" height="64" fill="#F8FAFC"/>
     <text x="60" y="717" class="font-sans td-dim">訊息排程發送</text>
-    <text x="248" y="709" class="font-sans td-text">LINE Labs 免費試用</text>
+    <text x="248" y="709" class="font-sans td-blue">LINE Labs 免費試用</text>
     <text x="248" y="729" class="font-sans td-text">預計至 2027 年 1 月下旬</text>
     <use href="#status-pending" x="488" y="696" aria-hidden="true"/>
-    <text x="509" y="709" class="font-sans td-green">試用結束後轉為付費</text>
+    <text x="509" y="709" class="font-sans td-bold">試用結束後轉為付費</text>
     <text x="488" y="729" class="font-sans td-text">LINE Premium 會員專屬</text>
     <use href="#status-check" x="748" y="704" aria-hidden="true"/>
-    <text x="769" y="717" class="font-sans td-blue">免費內建（指定時間/上線發送）</text>
+    <text x="769" y="717" class="font-sans td-blue"><tspan class="td-red">免費內建（指定時間/上線發送）</tspan></text>
     <use href="#status-check" x="1003" y="704" aria-hidden="true"/>
     <text x="1024" y="717" class="font-sans td-blue">支援</text>
     <line x1="40" y1="744" x2="1240" y2="744" stroke="#E2E8F0" stroke-width="1"/>
@@ -186,12 +186,12 @@
     <!-- Row 9: 多帳號 / 身分切換 (y=744, h=76) -->
     <rect x="40" y="744" width="1200" height="76" fill="#FFFFFF"/>
     <text x="60" y="787" class="font-sans td-dim">多帳號 / 身分切換</text>
-    <text x="248" y="775" class="font-sans td-text">單一個人檔案</text>
-    <text x="248" y="797" class="font-sans td-red">手機無法原生雙開帳號</text>
-    <text x="488" y="775" class="font-sans td-green">最多 3 組個人檔案切換</text>
+    <text x="248" y="775" class="font-sans td-bold">單一個人檔案</text>
+    <text x="248" y="797" class="font-sans td-text">手機無法原生雙開帳號</text>
+    <text x="488" y="775" class="font-sans td-blue">最多 3 組個人檔案切換</text>
     <text x="488" y="797" class="font-sans td-text">同一帳號下區分不同頭貼與名稱</text>
     <use href="#status-check" x="748" y="762" aria-hidden="true"/>
-    <text x="769" y="775" class="font-sans td-blue">免費支援多帳號一鍵切換</text>
+    <text x="769" y="775" class="font-sans td-blue"><tspan class="td-red">免費支援多帳號一鍵切換</tspan></text>
     <text x="748" y="797" class="font-sans td-text">手機版可同時登入 3 組獨立帳號</text>
     <use href="#status-check" x="1003" y="762" aria-hidden="true"/>
     <text x="1024" y="775" class="font-sans td-blue">支援更多帳號與資料夾</text>
@@ -202,27 +202,27 @@
     <rect x="40" y="820" width="1200" height="76" fill="#F8FAFC"/>
     <text x="60" y="863" class="font-sans td-dim">語音轉文字 / 翻譯</text>
     <use href="#status-cross" x="248" y="838" aria-hidden="true"/>
-    <text x="269" y="851" class="font-sans td-red">未見內建語音轉文字</text>
+    <text x="269" y="851" class="font-sans td-bold">未見內建語音轉文字</text>
     <text x="248" y="873" class="font-sans td-text">聊天可用翻譯 Bot；支援圖片翻譯</text>
     <use href="#status-cross" x="488" y="838" aria-hidden="true"/>
-    <text x="509" y="851" class="font-sans td-red">未見內建語音轉文字</text>
+    <text x="509" y="851" class="font-sans td-bold">未見內建語音轉文字</text>
     <text x="488" y="873" class="font-sans td-text">未見整聊天室翻譯權益</text>
-    <text x="748" y="851" class="font-sans td-text">單則訊息手動翻譯</text>
+    <text x="748" y="851" class="font-sans td-blue">單則訊息手動翻譯</text>
     <text x="748" y="873" class="font-sans td-text">語音／視訊轉文字有每週額度</text>
     <use href="#status-check" x="1003" y="838" aria-hidden="true"/>
     <text x="1024" y="851" class="font-sans td-blue">語音／圓形視訊一鍵轉文字</text>
     <use href="#status-check" x="1003" y="860" aria-hidden="true"/>
-    <text x="1024" y="873" class="font-sans td-blue">聊天室與頻道即時整頁翻譯</text>
+    <text x="1024" y="873" class="font-sans td-text">聊天室與頻道<tspan class="td-red">即時整頁翻譯</tspan></text>
     <line x1="40" y1="896" x2="1240" y2="896" stroke="#E2E8F0" stroke-width="1"/>
 
     <!-- Row 11: 介面客製化與特效 (y=896, h=84) -->
     <rect x="40" y="896" width="1200" height="84" fill="#FFFFFF"/>
     <text x="60" y="943" class="font-sans td-dim">介面客製與特效</text>
-    <text x="248" y="929" class="font-sans td-text">可換基本 App 圖示與字型</text>
+    <text x="248" y="929" class="font-sans td-bold">可換基本 App 圖示與字型</text>
     <text x="248" y="951" class="font-sans td-text">可更換聊天室背景</text>
-    <text x="488" y="929" class="font-sans td-green">聯名款與設計款 App 圖示</text>
+    <text x="488" y="929" class="font-sans td-blue">聯名款與設計款 App 圖示</text>
     <text x="488" y="951" class="font-sans td-text">可用會員專屬字型</text>
-    <text x="748" y="929" class="font-sans td-blue">免費自訂主題配色與背景</text>
+    <text x="748" y="929" class="font-sans td-blue"><tspan class="td-red">免費自訂主題配色與背景</tspan></text>
     <text x="748" y="951" class="font-sans td-text">內建數萬種免費動態貼圖</text>
     <text x="1003" y="929" class="font-sans td-blue">專屬圖示、動態大頭貼、徽章</text>
     <text x="1003" y="951" class="font-sans td-text">獨家動態貼圖與自訂表情符號</text>
@@ -231,15 +231,15 @@
     <!-- Row 12: 廣告與生態圈回饋 (y=980, h=98) -->
     <path d="M 40 980 L 1240 980 L 1240 1066 A 12 12 0 0 1 1228 1078 L 52 1078 A 12 12 0 0 1 40 1066 Z" fill="#F8FAFC"/>
     <text x="60" y="1034" class="font-sans td-dim">廣告與附加回饋</text>
-    <text x="248" y="1015" class="font-sans td-red">主頁與聊天列表有廣告</text>
+    <text x="248" y="1015" class="font-sans td-bold">主頁與聊天列表有廣告</text>
     <text x="248" y="1037" class="font-sans td-text">無固定每月點數回饋</text>
-    <text x="488" y="1015" class="font-sans td-green">每月送 LINE 禮物券 ($250)</text>
+    <text x="488" y="1015" class="font-sans td-blue">每月送 LINE 禮物券 ($250)</text>
     <text x="488" y="1037" class="font-sans td-text">購物/旅遊紅包、MUSIC 選 3 首歌</text>
     <text x="488" y="1059" class="font-sans td-text">（聊天列表仍可能顯示部分資訊）</text>
-    <text x="748" y="1015" class="font-sans td-blue">私訊與一般群組完全無廣告</text>
+    <text x="748" y="1015" class="font-sans td-blue"><tspan class="td-red">私訊與一般群組完全無廣告</tspan></text>
     <text x="748" y="1037" class="font-sans td-text">僅大型公開頻道有贊助訊息</text>
     <use href="#status-check" x="1003" y="1002" aria-hidden="true"/>
-    <text x="1024" y="1015" class="font-sans td-blue">全平台徹底無廣告</text>
+    <text x="1024" y="1015" class="font-sans td-blue"><tspan class="td-red">全平台徹底無廣告</tspan></text>
     <text x="1003" y="1037" class="font-sans td-text">獲頻道/群組「助力 (Boosts)」特權</text>
 
     <!-- Vertical Column Dividers -->
