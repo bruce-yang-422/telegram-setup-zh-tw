@@ -2,7 +2,7 @@
 
 ![Telegram 安裝與繁體中文設定教學](./assets/images/og-cover.png)
 
-用一頁繁體中文說明 Telegram 的安裝、登入與中文化，並比較 LINE 與 Telegram 的免費版、付費版功能。想從 LINE 換過去、或兩個並用的人，看完這一頁就能完成設定。
+提供 Telegram 安裝、登入與繁體中文設定教學，並比較 LINE 與 Telegram 的免費版和付費版。想從 LINE 轉用 Telegram，或同時使用兩款工具，都可以先比較功能再開始設定。
 
 **線上瀏覽：** [bruce-yang-422.github.io/telegram-setup-zh-tw](https://bruce-yang-422.github.io/telegram-setup-zh-tw/)
 
@@ -13,9 +13,11 @@ Telegram 官方沒有中文介面，需透過社群翻譯的語言包切換成�
 網頁內容包括：
 
 - **LINE 與 Telegram 功能對照表**：LINE 免費版、LINE Premium、Telegram 免費版、Telegram Premium 四個方案，比較費用、雲端空間、換機、畫質、訊息功能與多帳號等 12 個項目
+- **八種網站語言**：從頁首下拉選單切換繁體中文、English、Bahasa Indonesia、Tiếng Việt、ภาษาไทย、日本語、한국어或简体中文
+- **高畫質比較圖**：各語言頁可另開分頁查看或直接下載對應的 JPG。繁中版為 4000 × 4000 px，其餘版本寬 3200 px
 - **安裝與登入**：Windows、Android、iPhone／iOS 與網頁版的官方下載入口，以及台灣 +886 手機號碼和 QR Code 的登入方式
 - **繁體中文設定**：「台灣繁體」穩定版與「繁體中文 Beta」兩種語言包，點一下就能套用
-- **常見問題**：語言包連結沒反應、換手機會不會遺失紀錄、Premium 價格等 7 個問題
+- **常見問題**：繁中頁涵蓋 7 個問題，其他語言頁提供語言包、換機同步與免費／付費方案的精簡說明
 - **一鍵複製分享文字**：把所有下載與語言包連結複製給親友
 
 ## 為什麼有用
@@ -50,21 +52,25 @@ python -m http.server 8000
 | 路徑 | 用途 |
 | --- | --- |
 | [index.html](./index.html) | 教學內容、比較表與常見問題 |
+| [locales/](./locales/) | 七種其他語言的教學頁面 |
 | [assets/css/main.css](./assets/css/main.css) | 版面、元件樣式與響應式設定 |
 | [assets/js/clipboard.js](./assets/js/clipboard.js) | 分享文字的複製功能與操作回饋 |
 | [assets/images/](./assets/images/) | 網站標誌、比較表圖示、社群分享圖與主畫面圖示 |
-| [line-vs-telegram-free-and-premium-comparison.svg](./assets/images/comparisons/line-vs-telegram-free-and-premium-comparison.svg) | 功能比較原圖 |
+| [assets/images/comparisons/](./assets/images/comparisons/) | 八種語言的 SVG 原圖與高畫質 JPG |
+| [telegram-guide-logo.ico](./assets/images/telegram-guide-logo.ico) | 八個語言頁共用的瀏覽器分頁圖示 |
 | [llms.txt](./llms.txt) | 網站重點摘要與比較表的純文字版 |
 | [sitemap.xml](./sitemap.xml) | 網站地圖 |
 | [scripts/](./scripts/) | 產生社群分享圖與主畫面圖示的版型和腳本 |
 
 ### 修改內容
 
-- **教學文字**：編輯 [index.html](./index.html)，儲存後重新整理頁面即可看到變更。
+- **教學文字**：繁中內容編輯 [index.html](./index.html)，其他語言內容編輯 [locales/](./locales/) 下對應的 `index.html`。
 - **價格或功能變動**：下列位置的內容要一起更新，並修改查證日期：
   - [index.html](./index.html) 的比較表、重點摘要與常見問題
   - [index.html](./index.html) `<head>` 內結構化資料（`application/ld+json`）的 FAQPage 答案
   - [llms.txt](./llms.txt) 的重點事實與比較表
+  - [locales/](./locales/) 下各語言頁的比較表與查證日期
+  - [assets/images/comparisons/](./assets/images/comparisons/) 下各語言的 SVG 原圖。更新後重新匯出同名 JPG，網站的預覽和下載會沿用該檔案
 - **更新日期**：每次修改內容後，更新下列日期：
   - [index.html](./index.html) 頁面上的「最後更新」與頁尾日期
   - [index.html](./index.html) `<head>` 的 `article:modified_time`，以及結構化資料的 `dateModified`
