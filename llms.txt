@@ -10,7 +10,7 @@
 - Telegram 官方語言清單沒有中文；繁體中文介面需透過社群翻譯語言包套用，免費且不需安裝其他程式。
 - 設定方式：在已登入 Telegram 的裝置上開啟 https://t.me/setlanguage/taiwan ，於彈出視窗按 Change（或 Apply）。
 - 語言包選擇：「台灣繁體」（t.me/setlanguage/taiwan）較穩定，建議一般使用者；「繁體中文 Beta」（t.me/setlanguage/zh-hant-beta）新功能翻譯較快，但可能未翻完。
-- 官方下載：Android https://telegram.org/android ；iPhone／iPad https://telegram.org/dl/ios ；macOS https://macos.telegram.org/ ；Windows／Mac／Linux https://desktop.telegram.org/ ；網頁版 WebK https://telegram.org/dl/webk
+- 官方下載：Android https://play.google.com/store/apps/details?id=org.telegram.messenger ；iPhone／iPad https://apps.apple.com/tw/app/telegram-messenger/id686449807 ；macOS https://apps.apple.com/us/app/telegram/id747648890?mt=12 ；Windows／Mac／Linux https://desktop.telegram.org/ ；網頁版 WebK https://telegram.org/dl/webk
 - 台灣號碼登入：國碼 +886，去掉手機號碼開頭的 0（0912-345-678 → +886 912 345 678），再輸入驗證碼；電腦版與網頁版可用已登入手機掃 QR Code。
 - 換手機：一般聊天、群組、頻道存在雲端，同號碼登入即同步（含 iPhone 與 Android 互換）；私密聊天（Secret Chat）不會轉移。
 
