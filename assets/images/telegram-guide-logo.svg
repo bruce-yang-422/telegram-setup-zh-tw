@@ -14,12 +14,6 @@
     </linearGradient>
 
     
-    <linearGradient id="plane-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D2EBF7" />
-      <stop offset="100%" stop-color="#B0D9EE" />
-    </linearGradient>
-
-    
     <linearGradient id="badge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFD166" />
       <stop offset="100%" stop-color="#F59E0B" />
@@ -54,16 +48,22 @@
 
   
   <g filter="url(#drop-shadow)">
-    <path d="M177 270 L210 260 L234 288 L194 318 C187 323 177 318 177 309 Z" fill="#9ACCE6" />
-    <path d="M148 242 L346 168 C354 165 362 172 359 180 L306 322 C303 330 293 333 286 328 L234 288 L177 272 L148 258 C140 254 140 245 148 242 Z" fill="#FFFFFF" />
-    <path d="M177 272 L328 192 L234 288 Z" fill="url(#plane-shadow)" />
+    <path transform="translate(84.5 60) scale(1.5)" fill-rule="evenodd" fill="#FFFFFF"
+      d="M54.3,118.8c35-15.2,58.3-25.3,70-30.2
+         c33.3-13.9,40.3-16.3,44.8-16.4c1,0,3.2,0.2,4.7,1.4c1.2,1,1.5,2.3,1.7,3.3
+         s0.4,3.1,0.2,4.7c-1.8,19-9.6,65.1-13.6,86.3c-1.7,9-5,12-8.2,12.3
+         c-7,0.6-12.3-4.6-19-9c-10.6-6.9-16.5-11.2-26.8-18c-11.9-7.8-4.2-12.1,2.6-19.1
+         c1.8-1.8,32.5-29.8,33.1-32.3c0.1-0.3,0.1-1.5-0.6-2.1c-0.7-0.6-1.7-0.4-2.5-0.2
+         c-1.1,0.2-17.9,11.4-50.6,33.5c-4.8,3.3-9.1,4.9-13,4.8c-4.3-0.1-12.5-2.4-18.7-4.4
+         c-7.5-2.4-13.5-3.7-13-7.9C45.7,123.3,48.7,121.1,54.3,118.8z" />
   </g>
 
   
   <circle cx="388" cy="128" r="46" fill="url(#badge-grad)" stroke="#FFFFFF" stroke-width="10" filter="url(#drop-shadow)" />
-  <path d="M388 100
-       C388 116 396 128 412 128
-       C396 128 388 140 388 156
-       C388 140 380 128 364 128
-       C380 128 388 116 388 100 Z" fill="#FFFFFF" />
+  <path d="M388 101 V136
+       M373 121 L388 136 L403 121
+       M362 139 V149 Q362 155 368 155 H408 Q414 155 414 149 V139"
+       fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="418" y="442" fill="#FFFFFF" text-anchor="middle" font-family="Arial, sans-serif"
+        font-size="53" font-weight="700" letter-spacing="2">TW</text>
 </svg>

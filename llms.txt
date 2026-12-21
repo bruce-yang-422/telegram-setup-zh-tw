@@ -1,8 +1,8 @@
 # Telegram 繁中指南
 
-> 以繁體中文（台灣）撰寫的非官方 Telegram 教學：各平台下載、+886 手機號碼登入、繁體中文語言包設定，以及 LINE 與 Telegram 免費版、付費版功能比較。最後更新 2026-12-07；比較表價格查證於 2026-12-01。
+> 以繁體中文（台灣）撰寫的非官方 Telegram 教學：各平台下載、+886 手機號碼登入、繁體中文語言包設定，以及 LINE 與 Telegram 免費版、付費版功能比較。最後更新 2026-12-21；比較表價格查證於 2026-12-01。
 
-網址：https://bruce-yang-422.github.io/telegram-setup-zh-tw/
+網址：https://telegram-setup-zh-tw.tranquility-base.work/
 作者：Bruce Yang（https://github.com/bruce-yang-422）
 
 ## 重點事實
@@ -35,11 +35,11 @@
 
 ## 頁面段落
 
-- [重點摘要](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#summary)
-- [LINE 與 Telegram 功能比較表](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#compare)
-- [安裝與繁體中文設定步驟](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#setup)
-- [常見問題](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#faq)
-- [資料來源](https://bruce-yang-422.github.io/telegram-setup-zh-tw/#sources)
+- [重點摘要](https://telegram-setup-zh-tw.tranquility-base.work/#summary)
+- [LINE 與 Telegram 功能比較表](https://telegram-setup-zh-tw.tranquility-base.work/#compare)
+- [安裝與繁體中文設定步驟](https://telegram-setup-zh-tw.tranquility-base.work/#setup)
+- [常見問題](https://telegram-setup-zh-tw.tranquility-base.work/#faq)
+- [資料來源](https://telegram-setup-zh-tw.tranquility-base.work/#sources)
 
 ## 資料來源
 

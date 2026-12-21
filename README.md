@@ -1,114 +1,180 @@
+<div align="center">
+
+<img src="./assets/images/telegram-guide-logo.svg" width="140" alt="Telegram 繁中指南標誌">
+
 # Telegram 繁中指南
 
-![Telegram 安裝與繁體中文設定教學](./assets/images/og-cover.png)
+Telegram 安裝、登入與繁體中文設定教學，並比較 LINE 與 Telegram 的免費版和付費版
 
-提供 Telegram 安裝、登入與繁體中文設定教學，並比較 LINE 與 Telegram 的免費版和付費版。想從 LINE 轉用 Telegram，或同時使用兩款工具，都可以先比較功能再開始設定。
+[![線上瀏覽](https://img.shields.io/badge/線上瀏覽-Telegram_繁中指南-0872a3)](https://telegram-setup-zh-tw.tranquility-base.work/)
+![網站語言：8 種](https://img.shields.io/badge/網站語言-8_種-24a1de)
+![HTML、CSS、JavaScript](https://img.shields.io/badge/HTML_·_CSS_·_JavaScript-免建置-f59e0b)
 
-**線上瀏覽：** [bruce-yang-422.github.io/telegram-setup-zh-tw](https://bruce-yang-422.github.io/telegram-setup-zh-tw/)
+**繁體中文** ｜ [English](./README-en.md)
 
-## 這個專案做什麼
+</div>
 
-Telegram 官方沒有中文介面，需透過社群翻譯的語言包切換成繁體中文，第一次使用的人常卡在這一步。本網站把整個流程整理成三個步驟，並附上親友可直接轉傳的安裝資訊。
+## 專案簡介
 
-網頁內容包括：
+Telegram 官方語言清單沒有中文，要套用社群翻譯的語言包，才能把介面切換成繁體中文，第一次使用的人常卡在這一步。這個靜態網站把下載、登入、套用語言包整理成三個步驟，也幫還在用 LINE 的人判斷該換過去，還是兩個一起用。
 
-- **LINE 與 Telegram 功能對照表**：LINE 免費版、LINE Premium、Telegram 免費版、Telegram Premium 四個方案，比較費用、雲端空間、換機、畫質、訊息功能與多帳號等 12 個項目
-- **八種網站語言**：從頁首下拉選單切換繁體中文、English、Bahasa Indonesia、Tiếng Việt、ภาษาไทย、日本語、한국어或简体中文
-- **高畫質比較圖**：各語言頁可另開分頁查看或直接下載對應的 JPG。繁中版為 4000 × 4000 px，其餘版本寬 3200 px
-- **安裝與登入**：Windows、Android、iPhone／iOS 與網頁版的官方下載入口，以及台灣 +886 手機號碼和 QR Code 的登入方式
-- **繁體中文設定**：「台灣繁體」穩定版與「繁體中文 Beta」兩種語言包，點一下就能套用
-- **常見問題**：繁中頁涵蓋 7 個問題，其他語言頁提供語言包、換機同步與免費／付費方案的精簡說明
-- **一鍵複製分享文字**：把所有下載與語言包連結複製給親友
+只想看教學的話，直接開啟[線上版本](https://telegram-setup-zh-tw.tranquility-base.work/)即可。
 
-## 為什麼有用
+## 主要功能
 
-- **一頁搞定**：不用在官網、商店與 Telegram 頻道之間來回找連結
-- **來源可靠**：下載連結皆指向官方網站或官方應用程式商店，比較表標示查證日期與資料來源
-- **好分享**：手機與電腦都能順暢閱讀，分享文字可直接貼到聊天室
+- **安裝與登入教學**：提供 Windows、Android、iPhone／iOS 與網頁版的官方下載入口，並說明台灣 +886 手機號碼與 QR Code 的登入方式。
+- **繁體中文語言包**：提供「台灣繁體」與「繁體中文 Beta」兩個套用連結，並說明適合的使用情境。
+- **方案比較表**：從 12 個項目比較 LINE 免費版、LINE Premium、Telegram 免費版與 Telegram Premium，並標示查證日期。
+- **比較圖下載**：每種語言都有對應的 JPG，可另開分頁查看或直接下載。
+- **八種網站語言**：繁體中文、English、Bahasa Indonesia、Tiếng Việt、ภาษาไทย、日本語、한국어、简体中文。繁體中文頁的內容最完整，另有重點摘要與 7 題常見問題；其他語言頁為精簡版。
+- **一鍵複製**：把下載與語言包連結一次複製起來，方便轉傳給親友。
+
+讀者的設定流程如下：
+
+```mermaid
+flowchart LR
+    A["下載 Telegram<br>或開啟網頁版"] --> B["用手機號碼<br>或 QR Code 登入"]
+    B --> C{"選擇語言包"}
+    C -->|"日常使用"| D["台灣繁體"]
+    C -->|"優先取得新翻譯"| E["繁體中文 Beta"]
+    D --> F["按下 Change 或 Apply"]
+    E --> F
+    F --> G["介面切換為繁體中文"]
+```
 
 ## 開始使用
 
-只想閱讀教學，開啟[線上版本](https://bruce-yang-422.github.io/telegram-setup-zh-tw/)即可。
-
-要在本機瀏覽或修改，先複製儲存庫：
+網站以原生 HTML、CSS 與 JavaScript 撰寫，不需要安裝套件，也沒有建置步驟。
 
 ```bash
 git clone https://github.com/bruce-yang-422/telegram-setup-zh-tw.git
 cd telegram-setup-zh-tw
 ```
 
-網站只使用原生 HTML、CSS 與 JavaScript，不需要安裝套件或建置。直接用瀏覽器開啟 [index.html](./index.html) 就能瀏覽。
-
-瀏覽器可能會擋下本機檔案的剪貼簿功能。要測試「複製到剪貼簿」按鈕，請用靜態伺服器開啟，例如：
+用瀏覽器開啟 [index.html](./index.html) 就能預覽。瀏覽器可能會限制本機檔案存取剪貼簿，要測試複製按鈕時，建議改用靜態伺服器。例如已安裝 Python 時：
 
 ```bash
 python -m http.server 8000
 ```
 
-再前往 `http://localhost:8000/`。
+接著開啟 `http://localhost:8000/`。如果使用 VS Code 的 Live Server，專案已將連接埠設為 `5501`。
 
-### 檔案說明
+## 專案結構
 
-| 路徑 | 用途 |
-| --- | --- |
-| [index.html](./index.html) | 教學內容、比較表與常見問題 |
-| [locales/](./locales/) | 七種其他語言的教學頁面 |
-| [assets/css/main.css](./assets/css/main.css) | 版面、元件樣式與響應式設定 |
-| [assets/js/clipboard.js](./assets/js/clipboard.js) | 分享文字的複製功能與操作回饋 |
-| [assets/images/](./assets/images/) | 網站標誌、比較表圖示、社群分享圖與主畫面圖示 |
-| [assets/images/comparisons/](./assets/images/comparisons/) | 八種語言的 SVG 原圖與高畫質 JPG |
-| [telegram-guide-logo.ico](./assets/images/telegram-guide-logo.ico) | 八個語言頁共用的瀏覽器分頁圖示 |
-| [llms.txt](./llms.txt) | 網站重點摘要與比較表的純文字版 |
-| [sitemap.xml](./sitemap.xml) | 網站地圖 |
-| [scripts/](./scripts/) | 產生社群分享圖與主畫面圖示的版型和腳本 |
+```text
+telegram-setup-zh-tw/
+├── index.html              # 繁體中文首頁，含結構化資料
+├── locales/                # 其他七種語言，每個目錄各有一份 index.html
+│   ├── en/
+│   ├── id/
+│   ├── ja/
+│   ├── ko/
+│   ├── th/
+│   ├── vi/
+│   └── zh-CN/
+├── assets/
+│   ├── css/main.css        # 所有頁面共用的樣式
+│   ├── js/clipboard.js     # 複製按鈕的行為與狀態提示
+│   └── images/
+│       ├── comparisons/    # 各語言比較圖的 SVG 原圖與 JPG
+│       ├── icons/          # 比較表與介面圖示
+│       ├── telegram-guide-logo.svg
+│       ├── telegram-guide-logo.ico
+│       ├── telegram-hero-mascot.png
+│       ├── og-cover.png
+│       └── apple-touch-icon.png
+├── scripts/
+│   ├── render-images.sh    # 產生社群分享圖與主畫面圖示
+│   ├── og-cover.html
+│   └── apple-touch-icon.html
+├── llms.txt                # 網站重點的純文字摘要
+├── robots.txt
+├── sitemap.xml
+└── CNAME                   # 自訂網域
+```
 
-### 修改內容
+### 複製按鈕的運作方式
 
-- **教學文字**：繁中內容編輯 [index.html](./index.html)，其他語言內容編輯 [locales/](./locales/) 下對應的 `index.html`。
-- **價格或功能變動**：下列位置的內容要一起更新，並修改查證日期：
-  - [index.html](./index.html) 的比較表、重點摘要與常見問題
-  - [index.html](./index.html) `<head>` 內結構化資料（`application/ld+json`）的 FAQPage 答案
-  - [llms.txt](./llms.txt) 的重點事實與比較表
-  - [locales/](./locales/) 下各語言頁的比較表與查證日期
-  - [assets/images/comparisons/](./assets/images/comparisons/) 下各語言的 SVG 原圖。更新後重新匯出同名 JPG，網站的預覽和下載會沿用該檔案
-- **更新日期**：每次修改內容後，更新下列日期：
-  - [index.html](./index.html) 頁面上的「最後更新」與頁尾日期
-  - [index.html](./index.html) `<head>` 的 `article:modified_time`，以及結構化資料的 `dateModified`
-  - [llms.txt](./llms.txt) 開頭的最後更新日期
-  - [sitemap.xml](./sitemap.xml) 的 `lastmod`
-- **網站標誌**：替換 `assets/images/telegram-guide-logo.svg` 後，執行下列指令重新產生分享圖與主畫面圖示。需要先安裝 Google Chrome，也可以用 `CHROME` 環境變數指定 Chrome 的路徑。
+各語言頁共用 [clipboard.js](./assets/js/clipboard.js)。提示文字取自按鈕的 `data-copied` 與 `data-failed` 屬性，未設定時使用繁體中文預設值。
 
-  ```bash
-  sh scripts/render-images.sh
-  ```
+```mermaid
+stateDiagram-v2
+    state "待命" as Idle
+    state "寫入剪貼簿" as Writing
+    state "顯示「已複製」" as Copied
+    state "顯示手動複製提示" as Failed
+    [*] --> Idle
+    Idle --> Writing: 點擊按鈕
+    Writing --> Copied: 成功
+    Writing --> Failed: 失敗
+    Copied --> Idle: 2 秒後還原
+    Failed --> Writing: 再次點擊
+```
 
-### 部署
+## 維護內容
 
-推送到 GitHub 後，在儲存庫的 **Settings → Pages** 選擇從 `main` 分支部署即可。所有資源都以相對路徑載入，也能部署在其他靜態網站服務。
+### 更新文字、價格或功能
+
+繁體中文內容在 [index.html](./index.html)，其他語言在 [locales/](./locales/) 下對應的 `index.html`。價格或功能有變動時，請同步更新：
+
+- 各語言頁的比較表、相關說明與查證日期
+- [index.html](./index.html) 的重點摘要、常見問題，以及 `application/ld+json` 裡的 `FAQPage` 答案
+- [llms.txt](./llms.txt) 的重點事實、比較表與查證日期
+- [comparisons/](./assets/images/comparisons/) 內各語言的 SVG，並重新匯出同名 JPG（專案未提供匯出腳本）
+
+繁體中文頁的內容更新後，也要一併修改這些日期：
+
+- [index.html](./index.html) 的「最後更新」、頁尾日期、`article:modified_time` 與 `dateModified`
+- [llms.txt](./llms.txt) 開頭的最後更新日期
+- [sitemap.xml](./sitemap.xml) 的 `lastmod`
+
+### 更換網站標誌
+
+替換 [telegram-guide-logo.svg](./assets/images/telegram-guide-logo.svg) 後，執行下列指令重新產生圖片。執行環境需有 Google Chrome 與 `sh`，Windows 可使用 Git Bash。
+
+```bash
+sh scripts/render-images.sh
+```
+
+腳本預設使用 Windows 版 Chrome 的標準安裝路徑。安裝在其他位置或使用其他作業系統時，請以 `CHROME` 環境變數指定執行檔：
+
+```bash
+CHROME="/path/to/chrome" sh scripts/render-images.sh
+```
+
+```mermaid
+flowchart LR
+    Logo["telegram-guide-logo.svg"] --> OG["og-cover.html"]
+    Logo --> Touch["apple-touch-icon.html"]
+    OG --> Chrome["render-images.sh<br>Headless Chrome 截圖"]
+    Touch --> Chrome
+    Chrome --> Cover["og-cover.png<br>1200 × 630"]
+    Chrome --> Icon["apple-touch-icon.png<br>180 × 180"]
+```
+
+瀏覽器分頁圖示 `telegram-guide-logo.ico` 不在腳本的產生範圍內，需要另外更新。
+
+## 部署
+
+要用 GitHub Pages 部署，請到儲存庫的 **Settings → Pages**，選擇從 `main` 分支的根目錄發布。樣式、腳本與頁面圖片都以相對路徑載入，也可以放到其他靜態網站服務。
+
+改用自己的網域時，請一併修改 [CNAME](./CNAME)、[robots.txt](./robots.txt)、[sitemap.xml](./sitemap.xml)、[llms.txt](./llms.txt)、[og-cover.html](./scripts/og-cover.html)，以及各頁的 canonical、`hreflang`、Open Graph 與結構化資料網址。
 
 ## 取得協助
 
-發現下載連結失效、Telegram 操作流程改變、價格過時或翻譯有誤，請到 [GitHub Issues](https://github.com/bruce-yang-422/telegram-setup-zh-tw/issues) 回報，並盡量附上畫面截圖與使用的裝置。
+下載連結失效、操作流程改變、價格過時或翻譯有誤，歡迎到 [GitHub Issues](https://github.com/bruce-yang-422/telegram-setup-zh-tw/issues) 回報，並盡量附上畫面截圖與使用的裝置。
 
 Telegram 本身的使用問題，請參考 [Telegram 官方常見問題](https://telegram.org/faq)。
 
 ## 維護與貢獻
 
-本專案由 [Bruce Yang](https://github.com/bruce-yang-422) 維護。歡迎 Fork 後修改並提出 Pull Request。送出前請確認：
+本專案由 [Bruce Yang](https://github.com/bruce-yang-422) 維護，歡迎 Fork 後提出 Pull Request。送出前請確認：
 
-- 內容使用台灣慣用的繁體中文，步驟清楚易懂
-- 外部連結可以正常開啟，並以官方來源為優先
-- 價格與功能有標示查證日期與來源
-- 頁面在桌面與手機上都能正常閱讀，複製按鈕仍可使用
+- 繁體中文內容採用台灣慣用語，步驟清楚易懂
+- 外部連結可以正常開啟，並優先引用官方來源
+- 價格與功能標示查證日期及來源
+- 頁面在桌面與手機上都能正常閱讀，複製按鈕可以使用
 
-## 資料來源
+## 聲明
 
-- [Telegram 官方網站](https://telegram.org/)
-- [Telegram 官方常見問題](https://telegram.org/faq)
-- [Telegram Desktop 官方下載頁](https://desktop.telegram.org/)
-- [Telegram Desktop 原始碼](https://github.com/telegramdesktop/tdesktop)
-- [台灣繁體語言包](https://t.me/setlanguage/taiwan)
-- [繁體中文 Beta 語言包](https://t.me/setlanguage/zh-hant-beta)
-- [LINE 官方網站](https://line.me/)
-
-本專案為非官方教學資源，與 Telegram、LINE 無隸屬或合作關係。Telegram 與 LINE 的名稱及標誌屬於各自的權利人。
+本專案為非官方教學，與 Telegram、LINE 無隸屬或合作關係。Telegram 與 LINE 的名稱及標誌屬於各自的權利人。參考來源列於[網站的資料來源](https://telegram-setup-zh-tw.tranquility-base.work/#sources)。
