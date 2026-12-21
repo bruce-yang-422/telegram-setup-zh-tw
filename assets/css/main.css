@@ -19,8 +19,9 @@ h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { line-height: 1.25; }
 h1 { font-size: clamp(2.15rem, 5.5vw, 4.3rem); letter-spacing: -.045em; }
 h2 { font-size: clamp(1.65rem, 3.3vw, 2.55rem); }
-h3 { font-size: 1.2rem; }
+h3, #sources-title { font-size: 1.2rem; }
 p { color: var(--muted); }
+#sources, .site-footer { font-size: .875rem; }
 .shell { width: min(72rem, calc(100% - 2rem)); margin-inline: auto; }
 .skip-link { position: absolute; top: .5rem; left: .5rem; padding: .5rem 1rem; background: var(--surface); }
 .skip-link:not(:focus) { clip-path: inset(50%); }
@@ -94,6 +95,8 @@ nav a { color: var(--ink); }
   cursor: pointer;
 }
 .button:hover { text-decoration: underline; }
+.download-button { gap: .45rem; }
+.download-button img { flex: 0 0 20px; }
 .primary { background: #086b9a; color: #fff; border-color: #086b9a; }
 .secondary { background: var(--surface); color: var(--ink); border-color: var(--edge); }
 
@@ -146,8 +149,17 @@ nav a { color: var(--ink); }
 }
 .steps { display: grid; gap: .8rem; padding-left: 1.7rem; margin-top: 1.25rem; }
 .steps li::marker { color: var(--accent); font-weight: 800; }
-.steps .actions { margin-top: .85rem; }
-pre { padding: 1rem; border-radius: .65rem; background: var(--canvas); white-space: pre-wrap; overflow-wrap: anywhere; }
+.steps .actions, #share .actions { margin-top: .85rem; }
+.share-message {
+  margin: .85rem 0 0;
+  padding: 1rem;
+  border-radius: .65rem;
+  background: var(--canvas);
+  font: .9rem/1.65 ui-monospace, Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.share-message code { font: inherit; }
 .site-footer { border-top: 1px solid var(--edge); padding-bottom: 2rem; }
 
 @media (max-width: 40rem) {

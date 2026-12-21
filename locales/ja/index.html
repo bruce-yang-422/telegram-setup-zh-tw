@@ -196,10 +196,11 @@
         <li class="card">
           <h3>端末を選ぶ</h3><p>公式サイトやアプリストアから入手できます。Telegram Webはブラウザーですぐ使えます。</p>
           <div class="actions">
-            <a class="button secondary" href="https://desktop.telegram.org/">Windows</a>
-            <a class="button secondary" href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Android</a>
-            <a class="button secondary" href="https://apps.apple.com/app/telegram-messenger/id686449807">iPhone / iOS</a>
-            <a class="button secondary" href="https://web.telegram.org/">Telegram Web</a>
+            <a class="button secondary download-button" href="https://telegram.org/android"><img src="../../assets/images/icons/android.svg" width="20" height="20" alt="">Android</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/ios"><img src="../../assets/images/icons/mobile-devices.svg" width="20" height="20" alt="">iPhone / iPad</a>
+            <a class="button secondary download-button" href="https://macos.telegram.org/"><img src="../../assets/images/icons/apple.svg" width="20" height="20" alt="">macOS</a>
+            <a class="button secondary download-button" href="https://desktop.telegram.org/"><img src="../../assets/images/icons/desktop.svg" width="20" height="20" alt="">Windows / Mac / Linux</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/webk"><img src="../../assets/images/icons/globe.svg" width="20" height="20" alt="">Telegram WebK</a>
           </div>
         </li>
         <li class="card"><h3>ログインする</h3><p>国番号付きの電話番号を入力し、画面の案内に従って認証します。台湾の番号は +886 を付け、先頭の0を省きます。QRコードが表示された場合はログイン済みのスマートフォンで読み取れます。</p></li>
@@ -221,16 +222,11 @@
       </div>
     </section>
     <section id="share" class="section card" aria-labelledby="share-title">
-      <h2 id="share-title">インストールリンクを共有</h2>
-      <pre id="quickShareText">Telegramのダウンロード
-Windows: https://desktop.telegram.org/
-Android: https://play.google.com/store/apps/details?id=org.telegram.messenger
-iPhone / iOS: https://apps.apple.com/app/telegram-messenger/id686449807
-Telegram Web: https://web.telegram.org/
+      <h2 id="share-title">このガイドを共有</h2>
+      <pre id="quickShareText" class="share-message"><code>Telegramは、チャットやファイル共有、コミュニティへの参加に使える無料アプリです。スマホとパソコンで同じチャットを続けたいときや、大きなファイルの共有、チャンネルでのお知らせの配信に便利です。家族や友人との連絡には、引き続きLINEも使えます。
 
-繁体字中国語の言語パック
-台湾向け繁体字中国語: https://t.me/setlanguage/taiwan
-繁体字中国語 Beta: https://t.me/setlanguage/zh-hant-beta</pre>
+Telegramのインストールと繁体字中国語の設定ガイド
+<a href="https://lihi1.me/1SCVW">https://lihi1.me/1SCVW</a></code></pre>
       <div class="actions">
         <button class="button primary" id="copyShareButton" type="button" data-copied="コピーしました" data-failed="コピーできませんでした。テキストを選択して手動でコピーしてください。">クリップボードにコピー</button>
         <span id="copyStatus" role="status"></span>

@@ -196,10 +196,11 @@
         <li class="card">
           <h3>选择设备</h3><p>通过官方网站或应用商店下载 Telegram。网页版可直接在浏览器中使用。</p>
           <div class="actions">
-            <a class="button secondary" href="https://desktop.telegram.org/">Windows</a>
-            <a class="button secondary" href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Android</a>
-            <a class="button secondary" href="https://apps.apple.com/app/telegram-messenger/id686449807">iPhone / iOS</a>
-            <a class="button secondary" href="https://web.telegram.org/">Telegram 网页版</a>
+            <a class="button secondary download-button" href="https://telegram.org/android"><img src="../../assets/images/icons/android.svg" width="20" height="20" alt="">Android</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/ios"><img src="../../assets/images/icons/mobile-devices.svg" width="20" height="20" alt="">iPhone / iPad</a>
+            <a class="button secondary download-button" href="https://macos.telegram.org/"><img src="../../assets/images/icons/apple.svg" width="20" height="20" alt="">macOS</a>
+            <a class="button secondary download-button" href="https://desktop.telegram.org/"><img src="../../assets/images/icons/desktop.svg" width="20" height="20" alt="">Windows / Mac / Linux</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/webk"><img src="../../assets/images/icons/globe.svg" width="20" height="20" alt="">Telegram WebK</a>
           </div>
         </li>
         <li class="card"><h3>登录</h3><p>输入带国家或地区代码的手机号，按提示验证。台湾地区号码使用 +886，并去掉开头的 0。如果显示二维码，可用已登录的手机扫码。</p></li>
@@ -221,16 +222,11 @@
       </div>
     </section>
     <section id="share" class="section card" aria-labelledby="share-title">
-      <h2 id="share-title">分享安装链接</h2>
-      <pre id="quickShareText">Telegram 下载
-Windows: https://desktop.telegram.org/
-Android: https://play.google.com/store/apps/details?id=org.telegram.messenger
-iPhone / iOS: https://apps.apple.com/app/telegram-messenger/id686449807
-Telegram 网页版: https://web.telegram.org/
+      <h2 id="share-title">把指南分享给亲友</h2>
+      <pre id="quickShareText" class="share-message"><code>Telegram 是免费的通讯软件，可以聊天、分享文件和加入社群。推荐它是因为普通聊天会在手机和电脑上同步，发送大文件也方便，还能用频道发布公告。亲友平时用 LINE 的话，两个 App 可以一起用。
 
-繁体中文语言包
-台湾繁体: https://t.me/setlanguage/taiwan
-繁体中文 Beta: https://t.me/setlanguage/zh-hant-beta</pre>
+Telegram 安装与繁体中文设置指南
+<a href="https://lihi1.me/1SCVW">https://lihi1.me/1SCVW</a></code></pre>
       <div class="actions">
         <button class="button primary" id="copyShareButton" type="button" data-copied="已复制" data-failed="复制失败，请手动选中文本并复制。">复制到剪贴板</button>
         <span id="copyStatus" role="status"></span>

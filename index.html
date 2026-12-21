@@ -94,7 +94,7 @@
             "@type": "HowToStep",
             "position": 1,
             "name": "下載並安裝 Telegram",
-            "text": "Windows 從 desktop.telegram.org 下載；Android 從 Google Play；iPhone 從 App Store；也可直接開啟網頁版 web.telegram.org。",
+            "text": "選擇 Android、iPhone／iPad、macOS 或 Windows／Mac／Linux 的官方版本，也可直接在瀏覽器開啟 Telegram WebK。",
             "url": "https://telegram-setup-zh-tw.tranquility-base.work/#step-install"
           },
           {
@@ -207,7 +207,7 @@
       <h2 id="summary-heading">重點摘要</h2>
       <ul>
         <li><strong>Telegram 沒有官方中文介面</strong>，但可免費套用社群翻譯的語言包：登入後開啟 <a href="https://t.me/setlanguage/taiwan">t.me/setlanguage/taiwan</a>，按下 <span lang="en">Change</span> 就會變成繁體中文。</li>
-        <li><strong>下載：</strong>Windows 用 <a href="https://desktop.telegram.org/">desktop.telegram.org</a>，Android 用 Google Play，iPhone 用 App Store，或直接開 <a href="https://web.telegram.org/">網頁版</a>。</li>
+        <li><strong>下載：</strong>依裝置選擇<a href="#step-install">官方版本</a>，或直接開啟 <a href="https://telegram.org/dl/webk">Telegram WebK</a>。</li>
         <li><strong>台灣號碼登入：</strong>國碼 +886，手機號碼去掉開頭的 0，再輸入驗證碼。</li>
         <li><strong>Telegram 免費版</strong>就有無限雲端空間、單檔 2GB、檔案不過期、可編輯已傳訊息；Premium 約 NT$150～160／月，LINE Premium 為 NT$165／月。</li>
         <li><strong>怎麼選：</strong>需要跨裝置傳大檔或經營社群選 Telegram；親友都在 LINE 就保留 LINE，兩個並用。</li>
@@ -397,10 +397,11 @@
           <h3>選擇裝置並下載</h3>
           <p>從對應的商店或官方網站取得 Telegram。網頁版可直接在瀏覽器使用，不需安裝。</p>
           <div class="actions">
-            <a class="button secondary" href="https://desktop.telegram.org/">Windows</a>
-            <a class="button secondary" href="https://play.google.com/store/apps/details?id=org.telegram.messenger">Android</a>
-            <a class="button secondary" href="https://apps.apple.com/app/telegram-messenger/id686449807">iPhone／iOS</a>
-            <a class="button secondary" href="https://web.telegram.org/">Web 版</a>
+            <a class="button secondary download-button" href="https://telegram.org/android"><img src="./assets/images/icons/android.svg" width="20" height="20" alt="">Android</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/ios"><img src="./assets/images/icons/mobile-devices.svg" width="20" height="20" alt="">iPhone / iPad</a>
+            <a class="button secondary download-button" href="https://macos.telegram.org/"><img src="./assets/images/icons/apple.svg" width="20" height="20" alt="">macOS</a>
+            <a class="button secondary download-button" href="https://desktop.telegram.org/"><img src="./assets/images/icons/desktop.svg" width="20" height="20" alt="">Windows / Mac / Linux</a>
+            <a class="button secondary download-button" href="https://telegram.org/dl/webk"><img src="./assets/images/icons/globe.svg" width="20" height="20" alt="">Telegram WebK</a>
           </div>
         </li>
         <li class="card" id="step-login">
@@ -454,16 +455,11 @@
     </section>
 
     <section id="share" class="section card" aria-labelledby="share-title">
-      <h2 id="share-title">把安裝資訊分享給親友</h2>
-      <pre id="quickShareText">Telegram 下載：
-Windows：https://desktop.telegram.org/
-Android：https://play.google.com/store/apps/details?id=org.telegram.messenger
-iPhone / iOS：https://apps.apple.com/app/telegram-messenger/id686449807
-Web：https://web.telegram.org/
+      <h2 id="share-title">把指南分享給親友</h2>
+      <pre id="quickShareText" class="share-message"><code>Telegram 是免費的通訊軟體，可以聊天、分享檔案和加入社群。推薦它是因為一般聊天會在手機和電腦同步，傳大檔也方便，還能用頻道發布公告。親友平常用 LINE 的話，兩個 App 可以一起用。
 
-繁體中文：
-https://t.me/setlanguage/taiwan
-https://t.me/setlanguage/zh-hant-beta</pre>
+Telegram 安裝與繁中設定指南
+<a href="https://lihi1.me/1SCVW">https://lihi1.me/1SCVW</a></code></pre>
       <div class="actions">
         <button class="button primary" id="copyShareButton" type="button">複製到剪貼簿</button>
         <span id="copyStatus" role="status"></span>
