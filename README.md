@@ -84,9 +84,8 @@ telegram-setup-zh-tw/
 │       ├── og-cover.png
 │       └── apple-touch-icon.png
 ├── scripts/
-│   ├── render-images.sh    # 產生社群分享圖與主畫面圖示
-│   ├── og-cover.html
-│   └── apple-touch-icon.html
+│   ├── og-cover.html       # 社群分享圖的版型
+│   └── apple-touch-icon.html  # 主畫面圖示的版型
 ├── llms.txt                # 網站重點的純文字摘要
 ├── robots.txt
 ├── sitemap.xml
@@ -127,32 +126,6 @@ stateDiagram-v2
 - [index.html](./index.html) 的「最後更新」、頁尾日期、`article:modified_time` 與 `dateModified`
 - [llms.txt](./llms.txt) 開頭的最後更新日期
 - [sitemap.xml](./sitemap.xml) 的 `lastmod`
-
-### 更換網站標誌
-
-替換 [telegram-guide-logo.svg](./assets/images/telegram-guide-logo.svg) 後，執行下列指令重新產生圖片。執行環境需有 Google Chrome 與 `sh`，Windows 可使用 Git Bash。
-
-```bash
-sh scripts/render-images.sh
-```
-
-腳本預設使用 Windows 版 Chrome 的標準安裝路徑。安裝在其他位置或使用其他作業系統時，請以 `CHROME` 環境變數指定執行檔：
-
-```bash
-CHROME="/path/to/chrome" sh scripts/render-images.sh
-```
-
-```mermaid
-flowchart LR
-    Logo["telegram-guide-logo.svg"] --> OG["og-cover.html"]
-    Logo --> Touch["apple-touch-icon.html"]
-    OG --> Chrome["render-images.sh<br>Headless Chrome 截圖"]
-    Touch --> Chrome
-    Chrome --> Cover["og-cover.png<br>1200 × 630"]
-    Chrome --> Icon["apple-touch-icon.png<br>180 × 180"]
-```
-
-瀏覽器分頁圖示 `telegram-guide-logo.ico` 不在腳本的產生範圍內，需要另外更新。
 
 ## 部署
 

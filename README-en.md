@@ -84,9 +84,8 @@ telegram-setup-zh-tw/
 │       ├── og-cover.png
 │       └── apple-touch-icon.png
 ├── scripts/
-│   ├── render-images.sh    # Renders the social preview and touch icon
-│   ├── og-cover.html
-│   └── apple-touch-icon.html
+│   ├── og-cover.html       # Social preview template
+│   └── apple-touch-icon.html  # Touch icon template
 ├── llms.txt                # Plain-text summary of the site
 ├── robots.txt
 ├── sitemap.xml
@@ -127,32 +126,6 @@ After changing the Traditional Chinese page, update these dates too:
 - The visible "last updated" and footer dates, `article:modified_time`, and `dateModified` in [index.html](./index.html)
 - The last updated date at the top of [llms.txt](./llms.txt)
 - `lastmod` in [sitemap.xml](./sitemap.xml)
-
-### Change the logo
-
-Replace [telegram-guide-logo.svg](./assets/images/telegram-guide-logo.svg), then run the script below to regenerate the images that use it. You need Google Chrome and `sh`; on Windows, Git Bash works.
-
-```bash
-sh scripts/render-images.sh
-```
-
-The script looks for Chrome in its standard Windows install location. If yours is elsewhere, or you're on another operating system, set `CHROME` to the path of the executable:
-
-```bash
-CHROME="/path/to/chrome" sh scripts/render-images.sh
-```
-
-```mermaid
-flowchart LR
-    Logo["telegram-guide-logo.svg"] --> OG["og-cover.html"]
-    Logo --> Touch["apple-touch-icon.html"]
-    OG --> Chrome["render-images.sh<br>Headless Chrome screenshots"]
-    Touch --> Chrome
-    Chrome --> Cover["og-cover.png<br>1200 × 630"]
-    Chrome --> Icon["apple-touch-icon.png<br>180 × 180"]
-```
-
-The script doesn't generate the favicon, `telegram-guide-logo.ico`, so update that file separately.
 
 ## Deployment
 
