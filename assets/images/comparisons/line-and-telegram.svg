@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 116" role="img" aria-labelledby="title desc" xml:lang="zh-Hant-TW">
+  <title id="title">LINE 與 Telegram 並用</title>
+  <desc id="desc">LINE 保留日常聯絡，Telegram 用於社群與專案。</desc>
+
+  <defs>
+    <linearGradient id="panels">
+      <stop stop-color="#EDF8F0" />
+      <stop offset="1" stop-color="#ECF7FE" />
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="319" height="115" rx="13" fill="url(#panels)" stroke="#D1E5F1" />
+  <path d="M106 43h42m24 0h42" stroke="#729AAA" stroke-width="2" />
+  <circle cx="81" cy="43" r="23" fill="#18784D" />
+  <circle cx="160" cy="43" r="12" fill="#FFFFFF" stroke="#BED7DF" />
+  <circle cx="239" cy="43" r="23" fill="#0872A3" />
+
+  <path d="M81 32c7 0 12 4 12 9.5S88 51 81 51h-1l-5 3 1-4c-4-1.5-7-4.5-7-8.5 0-5.5 5-9.5 12-9.5Z" fill="#FFFFFF" />
+  <g fill="#18784D">
+    <circle cx="76" cy="42" r="1.4" />
+    <circle cx="81" cy="42" r="1.4" />
+    <circle cx="86" cy="42" r="1.4" />
+  </g>
+  <path d="M155 43h10m-5-5v10" stroke="#4D819F" stroke-width="2" stroke-linecap="round" />
+  <path d="m227 42 24-9-5 20-8-6-4 3-1-6Z" fill="#FFFFFF" />
+  <path d="m233 44 13-8-8 11-4 3Z" fill="#BDE5F6" />
+
+  <g font-family="system-ui, 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="81" y="93" fill="#175839">LINE 日常聯絡</text>
+    <text x="239" y="93" fill="#075982">Telegram 社群與專案</text>
+  </g>
+</svg>
