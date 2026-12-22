@@ -27,7 +27,7 @@ If you just want the guide, read it [online in English](https://telegram-setup-z
 - **Plan comparison:** LINE Free, LINE Premium, Telegram Free, and Telegram Premium compared across 12 features, using Taiwan pricing and showing the date the information was checked.
 - **Downloadable comparison charts:** A JPG in each site language to open in a new tab or download.
 - **Eight site languages:** Traditional Chinese, English, Indonesian, Vietnamese, Thai, Japanese, Korean, and Simplified Chinese. The Traditional Chinese page is the most complete, with a summary and a seven-question FAQ. The other pages are shorter.
-- **One-click sharing:** Copy a brief introduction to Telegram and a short link to the guide.
+- **One-click sharing:** Copy a brief introduction to Telegram and the full URL for the guide in your language.
 
 Here is the setup process readers follow:
 
